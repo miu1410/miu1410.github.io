@@ -25,7 +25,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       photosBadge: "Photos",
       metaLabels: {
         nameRole: "Engineer & Current Title",
-        location: "Origin",
+        location: "Origin & Current Domicile",
         education: "Academic Degree",
         qhse: "QHSE & ISO Credentials"
       },
@@ -112,7 +112,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         "Field supervision, geotechnical quality control, &amp; infrastructure engineering.",
       summary:
         "Bachelor of Engineering in Civil Engineering from Sultan Agung Islamic University (GPA 3.26/4.00; completed in 3.5 years), currently serving as a Junior Engineer at PT Geo-Fondasi Multi Konsultan. Experienced in field supervision and Quality Control (QC) for toll road landslide mitigation projects—covering spun pile foundations, sheet piles, capping beams, gabion structures, and subdrain systems—alongside earthwork volume measurement, S-Curve progress tracking, project document control, and QHSE Management System implementation (ISO 9001, 14001, 45001, 31000). Proficient in AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, and MS Project, supported by published scientific research in flood control structures.",
-      location: "Blitar, East Java",
+      location: "Blitar, East Java · Currently in Semarang, Central Java",
       educationShort: "B.Eng (S.T.) Civil Engineering — UNISSULA (3.5 Yrs · GPA 3.26)",
       availability: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
       email: "mmiftahuddinzuhri@gmail.com",
@@ -650,17 +650,6 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://wa.me/6282132766428"
       },
       {
-        label: "Instagram",
-        handle: "@miiiftahh",
-        url: "https://instagram.com/miiiftahh"
-      },
-      {
-        label: "CAD Working Drawings (PDF)",
-        handle: "12 Final Project Sheets",
-        url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
-        downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
-      },
-      {
         label: "Official ATS CV — English",
         handle: "CV_ATS_ENGLISH.pdf",
         url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf",
@@ -671,6 +660,12 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         handle: "CV_ATS_INDO.pdf",
         url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf",
         downloadName: "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "CAD Working Drawings (PDF)",
+        handle: "12 Final Project Sheets",
+        url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
+        downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
       }
     ]
   },
@@ -695,7 +690,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       photosBadge: "Foto",
       metaLabels: {
         nameRole: "Nama & Jabatan Saat Ini",
-        location: "Asal",
+        location: "Asal & Domisili Saat Ini",
         education: "Gelar Akademik",
         qhse: "Sertifikasi QHSE & ISO"
       },
@@ -782,7 +777,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         "Supervisi lapangan, kendali mutu geoteknik, &amp; rekayasa infrastruktur.",
       summary:
         "Sarjana Teknik Sipil (S.T.) dari Universitas Islam Sultan Agung (IPK 3,26/4,00; lulus dalam 3,5 tahun), saat ini bertugas sebagai Junior Engineer di PT Geo-Fondasi Multi Konsultan. Berpengalaman dalam supervisi lapangan dan Quality Control (QC) proyek mitigasi longsor jalan tol—mencakup pondasi spun pile, sheet pile, capping beam, struktur bronjong (gabion), dan sistem subdrain—serta pengukuran volume galian-timbunan (opname), pemantauan progres Kurva-S, pengendalian dokumen proyek, dan penerapan Sistem Manajemen QHSE (ISO 9001, 14001, 45001, 31000). Mahir menggunakan AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, dan MS Project, didukung publikasi riset ilmiah pada struktur pengendali banjir.",
-      location: "Blitar, Jawa Timur",
+      location: "Blitar, Jawa Timur · Domisili Semarang, Jawa Tengah",
       educationShort: "S.T. Teknik Sipil — UNISSULA (Lulus 3,5 Tahun · IPK 3,26)",
       availability: "Tersertifikasi ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
       email: "mmiftahuddinzuhri@gmail.com",
@@ -1320,17 +1315,6 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://wa.me/6282132766428"
       },
       {
-        label: "Instagram",
-        handle: "@miiiftahh",
-        url: "https://instagram.com/miiiftahh"
-      },
-      {
-        label: "Lampiran Gambar Kerja CAD",
-        handle: "12 Lembar PDF Resmi",
-        url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
-        downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
-      },
-      {
         label: "CV ATS Resmi — Indonesia",
         handle: "CV_ATS_INDO.pdf",
         url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf",
@@ -1341,6 +1325,12 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         handle: "CV_ATS_ENGLISH.pdf",
         url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf",
         downloadName: "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Lampiran Gambar Kerja CAD",
+        handle: "12 Lembar PDF Resmi",
+        url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
+        downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
       }
     ]
   }
