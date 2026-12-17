@@ -60,8 +60,8 @@
     document.documentElement.setAttribute("lang", currentLang);
     document.title =
       currentLang === "en"
-        ? `${p.name}, S.T. — Civil Engineering Portfolio & CV`
-        : `${p.name}, S.T. — Portofolio Teknik Sipil & CV`;
+        ? `${p.name}, S.T. — Junior Civil Engineer | Portfolio & CV`
+        : `${p.name}, S.T. — Junior Civil Engineer | Portofolio & CV`;
 
     document.getElementById("brand-monogram").textContent = p.monogram;
     document.getElementById("brand-short-role").textContent = p.shortRole;
@@ -78,8 +78,6 @@
     document.getElementById("mnav-pendidikan").textContent = ui.nav.education;
     document.getElementById("mnav-keahlian").textContent = ui.nav.skills;
     document.getElementById("mnav-kontak").textContent = ui.nav.contact;
-    const mobCvLbl = document.getElementById("mobile-cv-label");
-    if (mobCvLbl) mobCvLbl.textContent = `${ui.ctaDownloadCv} ↓`;
 
     document.getElementById("lang-toggle-label").textContent =
       currentLang === "en" ? "EN · ID" : "ID · EN";
@@ -103,6 +101,35 @@
         currentLang === "en" ? "ATS CV · EN (PDF)" : "CV ATS · ID (PDF)";
     }
 
+    const portfolioHref =
+      currentLang === "en"
+        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
+        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf";
+    const portfolioDl =
+      currentLang === "en"
+        ? "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
+        : "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf";
+    const ctaPortfolio = document.getElementById("cta-download-portfolio");
+    if (ctaPortfolio) {
+      ctaPortfolio.setAttribute("href", portfolioHref);
+      ctaPortfolio.setAttribute("download", portfolioDl);
+    }
+    const ctaPortfolioLbl = document.getElementById("cta-portfolio-label");
+    if (ctaPortfolioLbl) {
+      ctaPortfolioLbl.textContent =
+        currentLang === "en" ? "Portfolio Book · EN (PDF)" : "Buku Portofolio · ID (PDF)";
+    }
+    const mobPortfolioBtn = document.getElementById("mobile-portfolio-pdf-btn");
+    if (mobPortfolioBtn) {
+      mobPortfolioBtn.setAttribute("href", portfolioHref);
+      mobPortfolioBtn.setAttribute("download", portfolioDl);
+    }
+    const mobPortfolioLbl = document.getElementById("mobile-portfolio-label");
+    if (mobPortfolioLbl) {
+      mobPortfolioLbl.textContent =
+        currentLang === "en" ? "Portfolio Book · EN (PDF) ↓" : "Buku Portofolio · ID (PDF) ↓";
+    }
+
     const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
     document.getElementById("theme-toggle-label").textContent =
       currentTheme === "dark" ? ui.themeDarkLabel : ui.themeLightLabel;
@@ -112,11 +139,9 @@
     document.getElementById("hero-summary").textContent = p.summary;
     document.getElementById("cta-explore-label").textContent = ui.ctaExplore;
     const enCvLbl = document.getElementById("cta-download-en-label");
-    if (enCvLbl) enCvLbl.textContent = currentLang === "en" ? "CV English (PDF)" : "CV English (PDF)";
+    if (enCvLbl) enCvLbl.textContent = "CV English (PDF)";
     const idCvLbl = document.getElementById("cta-download-id-label");
-    if (idCvLbl) idCvLbl.textContent = currentLang === "en" ? "CV Indonesia (PDF)" : "CV Indonesia (PDF)";
-    document.getElementById("cta-print-label").textContent =
-      currentLang === "en" ? "Print Web CV" : "Cetak Web CV";
+    if (idCvLbl) idCvLbl.textContent = "CV Indonesia (PDF)";
 
     const heroImg = document.getElementById("hero-portrait-img");
     if (heroImg && p.heroImage) heroImg.src = p.heroImage;
@@ -193,8 +218,8 @@
       currentLang === "en" ? "Verified Certificate Vault" : "Brankas Sertifikat Terverifikasi";
     document.getElementById("edu-right-tag").textContent =
       currentLang === "en"
-        ? "Ordered: AutoCAD 2D → 6× QHSE ISO → Field & Academic Credentials"
-        : "Urutan: AutoCAD 2D → 6× QHSE ISO → Kerja Praktek & Akademik";
+        ? "Ordered: AutoCAD 2D → 6 QHSE & ISO Training Certificates → Field & Academic Credentials"
+        : "Urutan: AutoCAD 2D → 6 Sertifikat Pelatihan QHSE & ISO → Kerja Praktek & Akademik";
     document.getElementById("cert-filter-all").textContent =
       currentLang === "en" ? "All (15)" : "Semua (15)";
     document.getElementById("cert-filter-qhse").textContent =
@@ -800,7 +825,10 @@
       showToast(next === "dark" ? "Obsidian dark theme active" : "Alabaster light theme active");
     });
 
-    document.getElementById("cta-print-cv").addEventListener("click", () => window.print());
+    const printCvBtn = document.getElementById("cta-print-cv");
+    if (printCvBtn) {
+      printCvBtn.addEventListener("click", () => window.print());
+    }
 
     const mobileBtn = document.getElementById("mobile-menu-toggle");
     const mobilePanel = document.getElementById("mobile-nav-panel");

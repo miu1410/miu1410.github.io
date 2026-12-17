@@ -397,6 +397,12 @@ button:active,
   font-size: 0.78rem;
 }
 
+#mobile-portfolio-pdf-btn {
+  justify-content: center;
+  padding: 0.68rem 0.75rem;
+  font-size: 0.78rem;
+}
+
 /* ==========================================================================
    01 / HERO & PROFILE SUMMARY
    ========================================================================== */
@@ -2421,5 +2427,16 @@ button:active,
   .reveal {
     opacity: 1 !important;
     transform: none !important;
+  }
+
+  .ledger-row,
+  .project-card,
+  .edu-card,
+  .cert-vault-card,
+  .skill-pillar,
+  .cv-meta-item,
+  .metric-cell {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 }

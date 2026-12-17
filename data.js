@@ -18,7 +18,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       themeDarkLabel: "Light",
       themeLightLabel: "Dark",
       downloadPdfBtn: "ATS CV (PDF)",
-      heroKicker: "Civil & Geotechnical Engineer",
+      heroKicker: "Junior Civil Engineer | Geotechnical Field Supervision & QC",
       ctaExplore: "Explore Field Projects",
       ctaDownloadCv: "Download Official CV (PDF)",
       ctaPrintCv: "View Full ATS CV",
@@ -27,7 +27,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         nameRole: "Engineer & Current Title",
         location: "Origin & Current Domicile",
         education: "Academic Degree",
-        qhse: "QHSE & ISO Credentials"
+        qhse: "QHSE & ISO Training"
       },
       expSection: {
         index: "Experience",
@@ -44,7 +44,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         index: "Project Portfolio",
         titleHtml: "Selected Engineering Projects",
         subtitle:
-          "Authentic on-site photography from Batang–Semarang Toll Road KM 409 B, BSB City Club House & Driving Range, UNISSULA hydraulic flume trials, and structural CAD/QHSE studies. Click thumbnails, inspect fullscreen, or open Technical Dossier.",
+          "Authentic on-site photography from Batang–Semarang Toll Road KM 409 B, BSB City Club House & Driving Range, UNISSULA hydraulic flume trials, and AutoCAD/QHSE training studies. Click thumbnails, inspect fullscreen, or open Technical Dossier.",
         filters: {
           all: "All",
           geotech: "Toll & Geotechnical",
@@ -57,17 +57,17 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         index: "Academic & Credentials",
         titleHtml: "Academic &amp; Professional Credentials",
         subtitle:
-          "Formal civil engineering degree (3.5 years), 6× ISO/QHSE management certificates, AutoCAD 2D structural drafting, English proficiency, and academic honors.",
+          "Formal civil engineering degree (3.5 years), 6 QHSE & ISO training certificates, AutoCAD 2D structural drafting, English proficiency, and academic honors.",
         leftHeading: "Formal Education",
         leftTag: "ACADEMIC",
-        rightHeading: "Trainings & Certifications",
+        rightHeading: "Training & Academic Certificates",
         rightTag: "VERIFIED"
       },
       skillSection: {
         index: "Skills & Software",
         titleHtml: "Software, Field Controls &amp; Languages",
         subtitle:
-          "Proficiency across structural/BIM software, field QC & project control workflows, ISO QHSE standards, and professional communication.",
+          "Software proficiency across structural/BIM tools, field QC & project control workflows, QHSE & ISO management training, and team communication.",
         langLabel: "LANGUAGES & SOFT SKILLS",
         langNote: "Leadership · Problem Solving · Time Management · Teamwork · Adaptability"
       },
@@ -77,7 +77,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         statementHtml:
           "Committed to engineering precision, field quality, &amp; resilient infrastructure.",
         lead:
-          "Open for Civil Engineer, Site Engineer, Geotechnical/QC Supervisor, Project Control, and QHSE opportunities. Click below to copy email directly.",
+          "Open for Junior Civil Engineer, Site Engineer, Geotechnical/QC Supervisor, Project Control, and QHSE opportunities. Click below to copy email directly.",
         copyBtn: "Copy Email",
         copiedBtn: "Copied ✓",
         formHeading: "DIRECT ENGINEERING INQUIRY",
@@ -86,7 +86,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         formEmail: "Email Address",
         formEmailPh: "name@company.com",
         formSubject: "Subject",
-        formSubjectPh: "Civil / Site / QC Engineer Opportunity",
+        formSubjectPh: "Junior Civil / Site / QC Engineer Opportunity",
         formMessage: "Message",
         formMessagePh: "Share brief details regarding the project, role, or engineering discussion...",
         formSubmit: "Send Message"
@@ -106,15 +106,15 @@ window.PORTFOLIO_BILINGUAL_DATA = {
     profile: {
       name: "M. Miftahuddin Zuhri",
       monogram: "M. Miftahuddin Zuhri",
-      shortRole: "Civil & Geotechnical Engineer",
-      role: "Junior Civil Engineer — Field Supervision, QC & Document Control",
+      shortRole: "Junior Civil Engineer",
+      role: "Junior Civil Engineer | Geotechnical Field Supervision & QC",
       headlineHtml:
         "Field supervision, geotechnical quality control, &amp; infrastructure engineering.",
       summary:
-        "Bachelor of Engineering in Civil Engineering from Sultan Agung Islamic University (GPA 3.26/4.00; completed in 3.5 years), currently serving as a Junior Engineer at PT Geo-Fondasi Multi Konsultan. Experienced in field supervision and Quality Control (QC) for toll road landslide mitigation projects—covering spun pile foundations, sheet piles, capping beams, gabion structures, and subdrain systems—alongside earthwork volume measurement, S-Curve progress tracking, project document control, and QHSE Management System implementation (ISO 9001, 14001, 45001, 31000). Proficient in AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, and MS Project, supported by published scientific research in flood control structures.",
+        "Bachelor of Engineering in Civil Engineering from Sultan Agung Islamic University (GPA 3.26/4.00; completed in 3.5 years), currently serving as a Junior Engineer at PT Geo-Fondasi Multi Konsultan. Experienced in field supervision and Quality Control (QC) for toll road landslide mitigation projects—covering spun pile foundations, sheet piles, capping beams, gabion structures, and subdrain systems—alongside earthwork volume measurement, S-Curve progress tracking, project document control, and QHSE Management System training (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan). Familiar with AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, and MS Project, supported by final project research in flood control structures.",
       location: "Blitar, East Java · Currently in Semarang, Central Java",
       educationShort: "B.Eng (S.T.) Civil Engineering — UNISSULA (3.5 Yrs · GPA 3.26)",
-      availability: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
+      availability: "6 QHSE & ISO Training Certificates (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan)",
       email: "mmiftahuddinzuhri@gmail.com",
       phone: "+62 821-3276-6428",
       heroImage: "assets/real-hero-portrait.jpg",
@@ -133,8 +133,8 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         label: "Batang–Semarang Toll Road Landslide Mitigation Supervision & QC"
       },
       {
-        number: "6× QHSE",
-        label: "ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan Certified"
+        number: "6 Certs",
+        label: "6 QHSE & ISO Training Certificates (ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan)"
       },
       {
         number: "10+ Tools",
@@ -353,15 +353,15 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         category: "research",
         categoryLabel: "Structural CAD & QHSE",
         year: "JUN — AUG 2026",
-        title: "2-Story Residential Structural CAD Study & 6× ISO QHSE Credentials",
+        title: "2-Story Residential AutoCAD 2D Study & 6 QHSE & ISO Training Certificates",
         client: "Langen Teknik Satria & PT Inspirasi Duta Energi Abadi (IDEA)",
-        role: "Certified AutoCAD 2D Drafter & QHSE Practitioner",
+        role: "AutoCAD 2D & QHSE Management System Training",
         image: "assets/cert-autocad-main.jpg",
         isDocumentGallery: true,
         gallery: [
           {
             src: "assets/cert-autocad-main.jpg",
-            caption: "AutoCAD 2D Certificate — 2-Story Residential Building Case Study (Langen Teknik Satria)"
+            caption: "AutoCAD 2D Training Certificate — 2-Story Residential Building Case Study (Langen Teknik Satria)"
           },
           {
             src: "assets/cert-autocad-modules.jpg",
@@ -369,38 +369,38 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-qhse-iso9001.jpg",
-            caption: "QHSE 1/6 — ISO 9001 : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
+            caption: "QHSE 1/6 — ISO 9001 Training Certificate : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso14001.jpg",
-            caption: "QHSE 2/6 — ISO 14001 : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
+            caption: "QHSE 2/6 — ISO 14001 Training Certificate : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso45001.jpg",
-            caption: "QHSE 3/6 — ISO 45001 : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
+            caption: "QHSE 3/6 — ISO 45001 Training Certificate : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso31000.jpg",
-            caption: "QHSE 4/6 — ISO 31000 : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
+            caption: "QHSE 4/6 — ISO 31000 Training Certificate : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-loto.jpg",
-            caption: "QHSE 5/6 — Lock Out Tag Out (LOTO) Safety System (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
+            caption: "QHSE 5/6 — Lock Out Tag Out (LOTO) Safety Training Certificate (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-hseplan.jpg",
-            caption: "QHSE 6/6 — HSE Plan Formulation Certificate (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
+            caption: "QHSE 6/6 — HSE Plan Formulation Training Certificate (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
           }
         ],
         summary:
-          "Intensive AutoCAD 2D structural & architectural detailing for a 2-story residential building paired with 6 certified QHSE pillars (ISO 9001, ISO 14001, ISO 45001, ISO 31000, LOTO & HSE Plan).",
-        tags: ["AutoCAD 2D Certified", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
+          "Intensive AutoCAD 2D structural & architectural detailing for a 2-story residential building paired with 6 QHSE & ISO training certificates (ISO 9001, ISO 14001, ISO 45001, ISO 31000, LOTO & HSE Plan).",
+        tags: ["AutoCAD 2D Training", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
         challenge:
-          "Combining high-accuracy 2D structural/architectural working drawing production with comprehensive international Quality, Occupational Health & Safety (K3), Environmental, and Risk Management compliance.",
+          "Combining accurate 2D structural/architectural working drawing drafting with foundational Quality, Occupational Health & Safety (K3), Environmental, and Risk Management training.",
         solution:
-          "Completed intensive 2-story building drafting & layout scaling under Langen Teknik Satria alongside 360-minute multi-standard QHSE training under PT Inspirasi Duta Energi Abadi covering 4 ISO standards, LOTO, and HSE Plan formulation.",
+          "Completed intensive 2-story building drafting & layout scaling under Langen Teknik Satria alongside multi-standard QHSE training under PT Inspirasi Duta Energi Abadi covering 4 ISO frameworks, LOTO, and HSE Plan preparation.",
         impact:
-          "Directly empowers daily shop drawing verification, pouring permit safety inspections, and ISO-aligned document control on major toll road infrastructure."
+          "Supports daily shop drawing verification, pouring permit safety checks, and structured document control on toll road infrastructure."
       }
     ],
 
@@ -456,61 +456,61 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         id: "c-iso9001",
         cat: "qhse",
         year: "22 AUG 2026",
-        title: "ISO 9001 — Quality Management System",
+        title: "ISO 9001 — Quality Management System (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso9001.jpg",
-        detail: "Certified Quality Management System implementation for construction & engineering projects."
+        detail: "Training certificate in Quality Management System principles for construction & engineering projects."
       },
       {
         id: "c-iso14001",
         cat: "qhse",
         year: "22 AUG 2026",
-        title: "ISO 14001 — Environment Management System",
+        title: "ISO 14001 — Environment Management System (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso14001.jpg",
-        detail: "Environmental compliance, waste control, and sustainable site supervision."
+        detail: "Training certificate in environmental compliance, waste control, and sustainable site supervision."
       },
       {
         id: "c-iso45001",
         cat: "qhse",
         year: "22 AUG 2026",
-        title: "ISO 45001 — Safety Management System (K3/OHS)",
+        title: "ISO 45001 — Safety Management System / OHS (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso45001.jpg",
-        detail: "Occupational Health & Safety (K3) hazard prevention and field safety audits."
+        detail: "Training certificate in Occupational Health & Safety (K3) hazard prevention and field safety."
       },
       {
         id: "c-iso31000",
         cat: "qhse",
         year: "22 AUG 2026",
-        title: "ISO 31000 — Risk Management Standard",
+        title: "ISO 31000 — Risk Management Standard (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso31000.jpg",
-        detail: "Systematic construction risk identification, assessment, and mitigation planning."
+        detail: "Training certificate in systematic construction risk identification, assessment, and mitigation."
       },
       {
         id: "c-loto",
         cat: "qhse",
         year: "22 AUG 2026",
-        title: "Lock Out Tag Out (LOTO) Safety Certification",
+        title: "Lock Out Tag Out (LOTO) Safety Training Certificate",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026",
         image: "assets/cert-qhse-loto.jpg",
-        detail: "Hazardous energy isolation and heavy equipment operational safety protocols."
+        detail: "Training certificate in hazardous energy isolation and heavy equipment operational safety protocols."
       },
       {
         id: "c-hseplan",
         cat: "qhse",
         year: "22 AUG 2026",
-        title: "HSE Plan Formulation Certificate",
+        title: "HSE Plan Formulation Training Certificate",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026",
         image: "assets/cert-qhse-hseplan.jpg",
-        detail: "Comprehensive Health, Safety, and Environment (HSE) project plan authoring."
+        detail: "Training certificate in Health, Safety, and Environment (HSE) project plan preparation."
       },
       {
         id: "c-kp",
@@ -610,14 +610,14 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         ]
       },
       {
-        index: "QHSE & Professional Skills",
-        title: "ISO QHSE Management & Professional Skills",
+        index: "QHSE Training & Professional Skills",
+        title: "QHSE & ISO Training & Professional Skills",
         description:
-          "Multi-standard quality, safety, environmental, and risk frameworks combined with field team coordination.",
+          "Multi-standard quality, safety, environmental, and risk training frameworks combined with field team coordination.",
         items: [
-          { name: "ISO 9001 (Quality) & ISO 14001 (Environment)", level: "Certified", percent: 92 },
-          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Certified", percent: 93 },
-          { name: "ISO 31000 (Risk Management) & Tech Documentation", level: "Certified", percent: 90 },
+          { name: "ISO 9001 (Quality) & ISO 14001 (Environment)", level: "Trained", percent: 92 },
+          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Trained", percent: 93 },
+          { name: "ISO 31000 (Risk Management) & Tech Documentation", level: "Trained", percent: 90 },
           { name: "Leadership, Problem Solving, Adaptability & Attention to Detail", level: "Strong", percent: 95 }
         ]
       }
@@ -648,6 +648,18 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         label: "WhatsApp / Phone",
         handle: "+62 821-3276-6428",
         url: "https://wa.me/6282132766428"
+      },
+      {
+        label: "Engineering Portfolio Book — English (PDF)",
+        handle: "6 A4 Pages · Field Photos & CAD",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Engineering Portfolio Book — Indonesia (PDF)",
+        handle: "6 Halaman A4 · Dokumentasi Proyek",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Official ATS CV — English",
@@ -683,7 +695,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       themeDarkLabel: "Terang",
       themeLightLabel: "Gelap",
       downloadPdfBtn: "CV ATS (PDF)",
-      heroKicker: "Civil & Geotechnical Engineer",
+      heroKicker: "Junior Civil Engineer | Geotechnical Field Supervision & QC",
       ctaExplore: "Lihat Dokumentasi Proyek",
       ctaDownloadCv: "Unduh CV Resmi (PDF)",
       ctaPrintCv: "Lihat Lembar CV ATS",
@@ -692,7 +704,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         nameRole: "Nama & Jabatan Saat Ini",
         location: "Asal & Domisili Saat Ini",
         education: "Gelar Akademik",
-        qhse: "Sertifikasi QHSE & ISO"
+        qhse: "Pelatihan QHSE & ISO"
       },
       expSection: {
         index: "Pengalaman",
@@ -709,7 +721,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         index: "Portofolio Proyek",
         titleHtml: "Proyek Teknik Sipil &amp; Riset",
         subtitle:
-          "Dokumentasi foto asli di lapangan pada Proyek Mitigasi Longsor Tol Batang–Semarang KM 409 B, Club House & Driving Range BSB City, uji flume hidraulika UNISSULA, serta studi AutoCAD & QHSE ISO. Klik thumbnail, perbesar layar penuh, atau buka Detail Teknis.",
+          "Dokumentasi foto asli di lapangan pada Proyek Mitigasi Longsor Tol Batang–Semarang KM 409 B, Club House & Driving Range BSB City, uji flume hidraulika UNISSULA, serta studi AutoCAD & pelatihan QHSE/ISO. Klik thumbnail, perbesar layar penuh, atau buka Detail Teknis.",
         filters: {
           all: "Semua",
           geotech: "Tol & Geoteknik",
@@ -719,20 +731,20 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         caseBtn: "Detail Teknis"
       },
       eduSection: {
-        index: "Pendidikan & Sertifikasi",
+        index: "Pendidikan & Pelatihan",
         titleHtml: "Pendidikan &amp; Kredensial Profesional",
         subtitle:
-          "Pendidikan Sarjana Teknik Sipil (3,5 tahun), 6 sertifikat sistem manajemen QHSE ISO, pelatihan AutoCAD 2D bangunan 2 lantai, EPT 520, dan seminar nasional.",
+          "Pendidikan Sarjana Teknik Sipil (3,5 tahun), 6 sertifikat pelatihan QHSE & ISO, pelatihan AutoCAD 2D bangunan 2 lantai, EPT 520, dan seminar nasional.",
         leftHeading: "Pendidikan Formal",
         leftTag: "AKADEMIK",
-        rightHeading: "Pelatihan & Sertifikasi",
+        rightHeading: "Pelatihan & Sertifikat",
         rightTag: "TERVERIFIKASI"
       },
       skillSection: {
         index: "Keahlian & Perangkat Lunak",
         titleHtml: "Perangkat Lunak, Kontrol Lapangan &amp; Bahasa",
         subtitle:
-          "Penguasaan software BIM/CAD & analisis struktur, supervisi & kendali mutu lapangan, sistem K3/QHSE standar ISO, serta komunikasi tim.",
+          "Penguasaan software BIM/CAD & analisis struktur, supervisi & kendali mutu lapangan, pemahaman K3/QHSE & ISO, serta komunikasi tim.",
         langLabel: "BAHASA & SOFT SKILLS",
         langNote: "Kepemimpinan · Pemecahan Masalah · Manajemen Waktu · Kerja Tim · Ketelitian"
       },
@@ -742,7 +754,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         statementHtml:
           "Berkomitmen menghadirkan presisi rekayasa &amp; mutu konstruksi terbaik.",
         lead:
-          "Terbuka untuk posisi Civil Engineer, Site Engineer, Project Engineer, QC/Geotechnical Supervisor, maupun QHSE. Klik alamat email di bawah untuk menyalin langsung.",
+          "Terbuka untuk posisi Junior Civil Engineer, Site Engineer, QC/Geotechnical Supervisor, Project Control, maupun QHSE. Klik alamat email di bawah untuk menyalin langsung.",
         copyBtn: "Salin Email",
         copiedBtn: "Tersalin ✓",
         formHeading: "KIRIM PESAN LANGSUNG",
@@ -751,7 +763,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         formEmail: "Alamat Email",
         formEmailPh: "nama@perusahaan.com",
         formSubject: "Perihal",
-        formSubjectPh: "Peluang Civil / Site / QC Engineer",
+        formSubjectPh: "Peluang Junior Civil / Site / QC Engineer",
         formMessage: "Isi Pesan",
         formMessagePh: "Tuliskan informasi singkat terkait posisi atau proyek yang ingin didiskusikan...",
         formSubmit: "Kirim Pesan"
@@ -771,15 +783,15 @@ window.PORTFOLIO_BILINGUAL_DATA = {
     profile: {
       name: "M. Miftahuddin Zuhri",
       monogram: "M. Miftahuddin Zuhri",
-      shortRole: "Civil & Geotechnical Engineer",
-      role: "Junior Civil Engineer — Field Supervision, QC & Document Control",
+      shortRole: "Junior Civil Engineer",
+      role: "Junior Civil Engineer | Geotechnical Field Supervision & QC",
       headlineHtml:
         "Supervisi lapangan, kendali mutu geoteknik, &amp; rekayasa infrastruktur.",
       summary:
-        "Sarjana Teknik Sipil (S.T.) dari Universitas Islam Sultan Agung (IPK 3,26/4,00; lulus dalam 3,5 tahun), saat ini bertugas sebagai Junior Engineer di PT Geo-Fondasi Multi Konsultan. Berpengalaman dalam supervisi lapangan dan Quality Control (QC) proyek mitigasi longsor jalan tol—mencakup pondasi spun pile, sheet pile, capping beam, struktur bronjong (gabion), dan sistem subdrain—serta pengukuran volume galian-timbunan (opname), pemantauan progres Kurva-S, pengendalian dokumen proyek, dan penerapan Sistem Manajemen QHSE (ISO 9001, 14001, 45001, 31000). Mahir menggunakan AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, dan MS Project, didukung publikasi riset ilmiah pada struktur pengendali banjir.",
+        "Sarjana Teknik Sipil (S.T.) dari Universitas Islam Sultan Agung (IPK 3,26/4,00; lulus dalam 3,5 tahun), saat ini bertugas sebagai Junior Engineer di PT Geo-Fondasi Multi Konsultan. Berpengalaman dalam supervisi lapangan dan Quality Control (QC) proyek mitigasi longsor jalan tol—mencakup pondasi spun pile, sheet pile, capping beam, struktur bronjong (gabion), dan sistem subdrain—serta pengukuran volume galian-timbunan (opname), pemantauan progres Kurva-S, pengendalian dokumen proyek, dan pelatihan Sistem Manajemen QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan). Mampu menggunakan AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, dan MS Project, didukung penelitian tugas akhir pada struktur pengendali banjir.",
       location: "Blitar, Jawa Timur · Domisili Semarang, Jawa Tengah",
       educationShort: "S.T. Teknik Sipil — UNISSULA (Lulus 3,5 Tahun · IPK 3,26)",
-      availability: "Tersertifikasi ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
+      availability: "6 Sertifikat Pelatihan QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan)",
       email: "mmiftahuddinzuhri@gmail.com",
       phone: "+62 821-3276-6428",
       heroImage: "assets/real-hero-portrait.jpg",
@@ -798,8 +810,8 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         label: "Supervisi & QC Mitigasi Longsor Tol Batang–Semarang Jalur B"
       },
       {
-        number: "6× QHSE",
-        label: "Tersertifikasi ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan"
+        number: "6 Sertif",
+        label: "6 Sertifikat Pelatihan QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan)"
       },
       {
         number: "10+ Tools",
@@ -1018,15 +1030,15 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         category: "research",
         categoryLabel: "CAD Struktur & QHSE",
         year: "JUN — AGU 2026",
-        title: "Studi AutoCAD 2D Rumah Tinggal 2 Lantai & 6× Sertifikasi QHSE ISO",
+        title: "Studi AutoCAD 2D Rumah Tinggal 2 Lantai & 6 Sertifikat Pelatihan QHSE & ISO",
         client: "Langen Teknik Satria & PT Inspirasi Duta Energi Abadi (IDEA)",
-        role: "Drafter Struktur AutoCAD 2D & Praktisi QHSE Tersertifikasi",
+        role: "Pelatihan AutoCAD 2D & Sistem Manajemen QHSE",
         image: "assets/cert-autocad-main.jpg",
         isDocumentGallery: true,
         gallery: [
           {
             src: "assets/cert-autocad-main.jpg",
-            caption: "Sertifikat AutoCAD 2D — Studi Kasus Rumah Tinggal 2 Lantai (Langen Teknik Satria)"
+            caption: "Sertifikat Pelatihan AutoCAD 2D — Studi Kasus Rumah Tinggal 2 Lantai (Langen Teknik Satria)"
           },
           {
             src: "assets/cert-autocad-modules.jpg",
@@ -1034,38 +1046,38 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-qhse-iso9001.jpg",
-            caption: "QHSE 1/6 — ISO 9001 : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
+            caption: "QHSE 1/6 — Sertifikat Pelatihan ISO 9001 : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso14001.jpg",
-            caption: "QHSE 2/6 — ISO 14001 : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
+            caption: "QHSE 2/6 — Sertifikat Pelatihan ISO 14001 : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso45001.jpg",
-            caption: "QHSE 3/6 — ISO 45001 : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
+            caption: "QHSE 3/6 — Sertifikat Pelatihan ISO 45001 : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso31000.jpg",
-            caption: "QHSE 4/6 — ISO 31000 : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
+            caption: "QHSE 4/6 — Sertifikat Pelatihan ISO 31000 : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-loto.jpg",
-            caption: "QHSE 5/6 — Sertifikasi Lock Out Tag Out / LOTO (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
+            caption: "QHSE 5/6 — Sertifikat Pelatihan Lock Out Tag Out / LOTO (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-hseplan.jpg",
-            caption: "QHSE 6/6 — Sertifikasi Penyusunan HSE Plan (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
+            caption: "QHSE 6/6 — Sertifikat Pelatihan Penyusunan HSE Plan (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
           }
         ],
         summary:
-          "Penggambaran detail struktur & arsitektur bangunan rumah tinggal 2 lantai menggunakan AutoCAD 2D yang dipadukan dengan 6 sertifikasi QHSE (ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan).",
-        tags: ["AutoCAD 2D Certified", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
+          "Penggambaran detail struktur & arsitektur bangunan rumah tinggal 2 lantai menggunakan AutoCAD 2D yang dipadukan dengan 6 sertifikat pelatihan QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan).",
+        tags: ["Pelatihan AutoCAD 2D", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
         challenge:
-          "Menyatukan ketelitian produksi gambar kerja struktur 2D dengan standar internasional Mutu, K3, Lingkungan, dan Manajemen Risiko di proyek konstruksi modern.",
+          "Menyatukan ketelitian produksi gambar kerja struktur 2D dengan pemahaman prinsip Mutu, K3, Lingkungan, dan Manajemen Risiko di proyek konstruksi.",
         solution:
-          "Menyelesaikan studi intensif detail struktur & layout skala rumah 2 lantai di Langen Teknik Satria serta pelatihan komprehensif 360 menit sistem manajemen QHSE multi-ISO, LOTO, dan HSE Plan di PT Inspirasi Duta Energi Abadi.",
+          "Menyelesaikan studi intensif detail struktur & layout skala rumah 2 lantai di Langen Teknik Satria serta pelatihan komprehensif 360 menit sistem manajemen QHSE & ISO, LOTO, dan HSE Plan di PT Inspirasi Duta Energi Abadi.",
         impact:
-          "Mendukung langsung ketajaman verifikasi shop drawing, pemeriksaan keselamatan ijin pengecoran (pouring permit), dan sistem pengendalian dokumen di proyek jalan tol."
+          "Mendukung ketelitian verifikasi shop drawing, pemeriksaan keselamatan ijin pengecoran (pouring permit), dan sistem pengendalian dokumen di proyek jalan tol."
       }
     ],
 
@@ -1121,61 +1133,61 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         id: "c-iso9001",
         cat: "qhse",
         year: "22 AGU 2026",
-        title: "ISO 9001 — Quality Management System",
+        title: "ISO 9001 — Quality Management System (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso9001.jpg",
-        detail: "Sertifikasi Sistem Manajemen Mutu pada pengawasan dan pelaksanaan konstruksi."
+        detail: "Sertifikat pelatihan Sistem Manajemen Mutu pada pengawasan dan pelaksanaan konstruksi."
       },
       {
         id: "c-iso14001",
         cat: "qhse",
         year: "22 AGU 2026",
-        title: "ISO 14001 — Environment Management System",
+        title: "ISO 14001 — Environment Management System (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso14001.jpg",
-        detail: "Manajemen lingkungan proyek, pengendalian dampak, dan kepatuhan regulasi."
+        detail: "Sertifikat pelatihan manajemen lingkungan proyek, pengendalian dampak, dan kepatuhan K3L."
       },
       {
         id: "c-iso45001",
         cat: "qhse",
         year: "22 AGU 2026",
-        title: "ISO 45001 — Safety Management System (K3/OHS)",
+        title: "ISO 45001 — Safety Management System / K3 (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso45001.jpg",
-        detail: "Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) di lingkungan proyek."
+        detail: "Sertifikat pelatihan Sistem Manajemen Keselamatan dan Kesehatan Kerja (K3) di proyek."
       },
       {
         id: "c-iso31000",
         cat: "qhse",
         year: "22 AGU 2026",
-        title: "ISO 31000 — Risk Management Standard",
+        title: "ISO 31000 — Risk Management Standard (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026",
         image: "assets/cert-qhse-iso31000.jpg",
-        detail: "Identifikasi, analisis, dan mitigasi risiko teknis maupun operasional konstruksi."
+        detail: "Sertifikat pelatihan identifikasi, analisis, dan mitigasi risiko teknis konstruksi."
       },
       {
         id: "c-loto",
         cat: "qhse",
         year: "22 AGU 2026",
-        title: "Sertifikasi Lock Out Tag Out (LOTO)",
+        title: "Sertifikat Pelatihan Lock Out Tag Out (LOTO)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026",
         image: "assets/cert-qhse-loto.jpg",
-        detail: "Prosedur isolasi energi berbahaya dan keselamatan pengoperasian alat berat."
+        detail: "Sertifikat pelatihan prosedur isolasi energi berbahaya dan keselamatan pengoperasian alat."
       },
       {
         id: "c-hseplan",
         cat: "qhse",
         year: "22 AGU 2026",
-        title: "Sertifikasi Penyusunan HSE Plan",
+        title: "Sertifikat Pelatihan Penyusunan HSE Plan",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026",
         image: "assets/cert-qhse-hseplan.jpg",
-        detail: "Perumusan dokumen rencana K3L (HSE Plan) proyek konstruksi secara menyeluruh."
+        detail: "Sertifikat pelatihan perumusan dokumen rencana K3L (HSE Plan) proyek konstruksi."
       },
       {
         id: "c-kp",
@@ -1275,14 +1287,14 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         ]
       },
       {
-        index: "Manajemen QHSE & Kepemimpinan",
-        title: "Sistem Manajemen QHSE ISO & Soft Skills",
+        index: "Pelatihan QHSE & Kepemimpinan",
+        title: "Pelatihan Sistem Manajemen QHSE & Soft Skills",
         description:
-          "Penerapan standar mutu, K3, lingkungan, dan manajemen risiko yang dipadukan dengan koordinasi tim lapangan.",
+          "Pemahaman standar mutu, K3, lingkungan, dan manajemen risiko yang dipadukan dengan koordinasi tim lapangan.",
         items: [
-          { name: "ISO 9001 (Mutu) & ISO 14001 (Lingkungan)", level: "Tersertifikasi", percent: 92 },
-          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Tersertifikasi", percent: 93 },
-          { name: "ISO 31000 (Manajemen Risiko) & Dokumentasi Teknis", level: "Tersertifikasi", percent: 90 },
+          { name: "ISO 9001 (Mutu) & ISO 14001 (Lingkungan)", level: "Pelatihan", percent: 92 },
+          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Pelatihan", percent: 93 },
+          { name: "ISO 31000 (Manajemen Risiko) & Dokumentasi Teknis", level: "Pelatihan", percent: 90 },
           { name: "Leadership, Problem Solving, Adaptability & Ketelitian", level: "Kuat", percent: 95 }
         ]
       }
@@ -1313,6 +1325,18 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         label: "WhatsApp / Telepon",
         handle: "+62 821-3276-6428",
         url: "https://wa.me/6282132766428"
+      },
+      {
+        label: "Buku Portofolio Proyek — Indonesia (PDF)",
+        handle: "6 Halaman A4 · Dokumentasi & CAD",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Engineering Portfolio Book — English (PDF)",
+        handle: "6 A4 Pages · Field Photos & CAD",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "CV ATS Resmi — Indonesia",
