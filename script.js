@@ -72,12 +72,14 @@
     document.getElementById("nav-keahlian").textContent = ui.nav.skills;
     document.getElementById("nav-kontak").textContent = ui.nav.contact;
 
-    document.getElementById("mnav-profil").textContent = `01 / ${ui.nav.profile}`;
-    document.getElementById("mnav-pengalaman").textContent = `02 / ${ui.nav.experience}`;
-    document.getElementById("mnav-karya").textContent = `03 / ${ui.nav.projects}`;
-    document.getElementById("mnav-pendidikan").textContent = `04 / ${ui.nav.education}`;
-    document.getElementById("mnav-keahlian").textContent = `05 / ${ui.nav.skills}`;
-    document.getElementById("mnav-kontak").textContent = `06 / ${ui.nav.contact}`;
+    document.getElementById("mnav-profil").textContent = ui.nav.profile;
+    document.getElementById("mnav-pengalaman").textContent = ui.nav.experience;
+    document.getElementById("mnav-karya").textContent = ui.nav.projects;
+    document.getElementById("mnav-pendidikan").textContent = ui.nav.education;
+    document.getElementById("mnav-keahlian").textContent = ui.nav.skills;
+    document.getElementById("mnav-kontak").textContent = ui.nav.contact;
+    const mobCvLbl = document.getElementById("mobile-cv-label");
+    if (mobCvLbl) mobCvLbl.textContent = `${ui.ctaDownloadCv} ↓`;
 
     document.getElementById("lang-toggle-label").textContent =
       currentLang === "en" ? "EN · ID" : "ID · EN";
