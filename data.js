@@ -655,9 +655,22 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://instagram.com/miiiftahh"
       },
       {
-        label: "Official ATS CV (PDF)",
-        handle: "Download Original PDF",
-        url: "assets/CV_M_Miftahuddin_Zuhri.pdf"
+        label: "CAD Working Drawings (PDF)",
+        handle: "12 Final Project Sheets",
+        url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
+        downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Official ATS CV — English",
+        handle: "CV_ATS_ENGLISH.pdf",
+        url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Official ATS CV — Indonesia",
+        handle: "CV_ATS_INDO.pdf",
+        url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
       }
     ]
   },
@@ -1312,9 +1325,22 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://instagram.com/miiiftahh"
       },
       {
-        label: "Unduh CV ATS Resmi (PDF)",
+        label: "Lampiran Gambar Kerja CAD",
+        handle: "12 Lembar PDF Resmi",
+        url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
+        downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "CV ATS Resmi — Indonesia",
+        handle: "CV_ATS_INDO.pdf",
+        url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "CV ATS Resmi — English",
         handle: "CV_ATS_ENGLISH.pdf",
-        url: "assets/CV_M_Miftahuddin_Zuhri.pdf"
+        url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
       }
     ]
   }

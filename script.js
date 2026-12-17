@@ -83,7 +83,25 @@
 
     document.getElementById("lang-toggle-label").textContent =
       currentLang === "en" ? "EN · ID" : "ID · EN";
-    document.getElementById("header-cv-label").textContent = ui.downloadPdfBtn;
+
+    const hdrCvBtn = document.getElementById("download-cv-header-btn");
+    const hdrCvLabel = document.getElementById("header-cv-label");
+    if (hdrCvBtn) {
+      const targetPdf =
+        currentLang === "en"
+          ? "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+          : "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf";
+      const targetDlName =
+        currentLang === "en"
+          ? "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+          : "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf";
+      hdrCvBtn.setAttribute("href", targetPdf);
+      hdrCvBtn.setAttribute("download", targetDlName);
+    }
+    if (hdrCvLabel) {
+      hdrCvLabel.textContent =
+        currentLang === "en" ? "ATS CV · EN (PDF)" : "CV ATS · ID (PDF)";
+    }
 
     const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
     document.getElementById("theme-toggle-label").textContent =
@@ -93,7 +111,10 @@
     document.getElementById("hero-headline").innerHTML = p.headlineHtml;
     document.getElementById("hero-summary").textContent = p.summary;
     document.getElementById("cta-explore-label").textContent = ui.ctaExplore;
-    document.getElementById("cta-download-label").textContent = ui.ctaDownloadCv;
+    const enCvLbl = document.getElementById("cta-download-en-label");
+    if (enCvLbl) enCvLbl.textContent = currentLang === "en" ? "CV English (PDF)" : "CV English (PDF)";
+    const idCvLbl = document.getElementById("cta-download-id-label");
+    if (idCvLbl) idCvLbl.textContent = currentLang === "en" ? "CV Indonesia (PDF)" : "CV Indonesia (PDF)";
     document.getElementById("cta-print-label").textContent =
       currentLang === "en" ? "Print Web CV" : "Cetak Web CV";
 
@@ -220,7 +241,9 @@
 
     document.getElementById("footer-copyright").textContent =
       `© 2026 ${p.name}, S.T.`;
-    document.getElementById("back-to-top-link").textContent = ui.footerTop;
+    const bttLbl = document.getElementById("back-to-top-label");
+    if (bttLbl) bttLbl.textContent = ui.footerTop;
+    else document.getElementById("back-to-top-link").textContent = ui.footerTop;
   }
 
   function renderMetrics(data) {
@@ -508,8 +531,9 @@
     document.getElementById("social-links-list").innerHTML = data.socials
       .map((s, idx) => {
         const isDownload = s.url.endsWith(".pdf");
+        const dlName = s.downloadName || "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf";
         const attrs = isDownload
-          ? `download="CV_ATS_M_Miftahuddin_Zuhri.pdf"`
+          ? `download="${escapeHtml(dlName)}"`
           : `target="_blank" rel="noopener noreferrer"`;
         return `
         <a
@@ -596,7 +620,10 @@
       .map((t) => `<span class="tech-tag">${escapeHtml(t)}</span>`)
       .join("");
 
-    document.getElementById("case-study-modal").classList.add("open");
+    const modalBackdrop = document.getElementById("case-study-modal");
+    const modalBox = modalBackdrop.querySelector(".case-modal");
+    if (modalBox) modalBox.scrollTop = 0;
+    modalBackdrop.classList.add("open");
     document.body.style.overflow = "hidden";
   }
 
@@ -743,7 +770,18 @@
     } catch (_) {}
   }
 
+  function scrollToPageTop(e) {
+    if (e) e.preventDefault();
+    window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+  }
+
   function bindEvents() {
+    // Reliable Back to Top & Brand Logo scroll-to-top
+    const backToTopBtn = document.getElementById("back-to-top-link");
+    if (backToTopBtn) backToTopBtn.addEventListener("click", scrollToPageTop);
+    const brandLink = document.getElementById("nav-brand-link");
+    if (brandLink) brandLink.addEventListener("click", scrollToPageTop);
+
     document.getElementById("lang-toggle-btn").addEventListener("click", () => {
       currentLang = currentLang === "en" ? "id" : "en";
       try {
@@ -766,14 +804,38 @@
 
     const mobileBtn = document.getElementById("mobile-menu-toggle");
     const mobilePanel = document.getElementById("mobile-nav-panel");
+    const closeMobileMenu = () => {
+      mobilePanel.classList.remove("open");
+      mobileBtn.setAttribute("aria-expanded", "false");
+    };
     mobileBtn.addEventListener("click", () => {
       const isOpen = mobilePanel.classList.toggle("open");
       mobileBtn.setAttribute("aria-expanded", String(isOpen));
     });
-    document.querySelectorAll(".mobile-nav-item").forEach((link) => {
-      link.addEventListener("click", () => {
-        mobilePanel.classList.remove("open");
-        mobileBtn.setAttribute("aria-expanded", "false");
+    document.querySelectorAll("#mobile-nav-panel a").forEach((link) => {
+      link.addEventListener("click", closeMobileMenu);
+    });
+    document.addEventListener("click", (e) => {
+      if (mobilePanel.classList.contains("open") && !e.target.closest("#site-header")) {
+        closeMobileMenu();
+      }
+    });
+
+    // Smooth Sticky-Header-Aware Section Anchor Navigation
+    document.querySelectorAll('a[href^="#"]:not(#nav-brand-link)').forEach((anchor) => {
+      anchor.addEventListener("click", (e) => {
+        const hash = anchor.getAttribute("href");
+        if (!hash || hash === "#" || hash === "#top") {
+          scrollToPageTop(e);
+          return;
+        }
+        const target = document.querySelector(hash);
+        if (!target) return;
+        e.preventDefault();
+        const headerEl = document.getElementById("site-header");
+        const headerOffset = (headerEl ? headerEl.offsetHeight : 64) + 10;
+        const targetTop = Math.max(0, target.getBoundingClientRect().top + window.scrollY - headerOffset);
+        window.scrollTo({ top: targetTop, left: 0, behavior: "smooth" });
       });
     });
 
@@ -808,10 +870,8 @@
       });
     });
 
-    // Certificate Vault Inspection Lightbox
-    document.getElementById("certifications-list").addEventListener("click", (e) => {
-      const trigger = e.target.closest("[data-open-cert]");
-      if (!trigger) return;
+    // Certificate Vault Inspection Lightbox (Click + Enter/Space)
+    const openCertFromTrigger = (trigger) => {
       const idx = Number(trigger.getAttribute("data-open-cert"));
       const filteredCerts = getCurrentDataset().certifications.filter((c) =>
         activeCertFilter === "all" ? true : c.cat === activeCertFilter
@@ -822,6 +882,18 @@
         caption: `${c.title} — ${c.issuer} (${c.regNo || c.year})`
       }));
       openLightboxCollection(items, idx);
+    };
+    document.getElementById("certifications-list").addEventListener("click", (e) => {
+      const trigger = e.target.closest("[data-open-cert]");
+      if (trigger) openCertFromTrigger(trigger);
+    });
+    document.getElementById("certifications-list").addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const trigger = e.target.closest("[data-open-cert]");
+      if (trigger) {
+        e.preventDefault();
+        openCertFromTrigger(trigger);
+      }
     });
 
     // Interactive 12-Sheet CAD Blueprint Explorer Controls
@@ -839,7 +911,12 @@
     document.querySelectorAll("[data-cad-zoom]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const z = btn.getAttribute("data-cad-zoom");
-        document.getElementById("cad-viewport").setAttribute("data-zoom", z);
+        const vp = document.getElementById("cad-viewport");
+        vp.setAttribute("data-zoom", z);
+        if (z === "100") {
+          vp.scrollTop = 0;
+          vp.scrollLeft = 0;
+        }
         document
           .querySelectorAll("[data-cad-zoom]")
           .forEach((b) => b.classList.toggle("active", b === btn));
@@ -868,7 +945,7 @@
       renderCadExplorer();
     });
 
-    document.getElementById("cad-fullscreen-btn").addEventListener("click", () => {
+    const openCadFullscreen = () => {
       const sheets = getFilteredCadSheets();
       const items = sheets.map((s) => ({
         src: s.src,
@@ -876,9 +953,16 @@
         caption: currentLang === "en" ? s.en : s.id
       }));
       openLightboxCollection(items, activeCadIdx);
+    };
+    document.getElementById("cad-fullscreen-btn").addEventListener("click", openCadFullscreen);
+    document.getElementById("cad-active-img").addEventListener("click", () => {
+      const vp = document.getElementById("cad-viewport");
+      if (!vp || vp.getAttribute("data-zoom") === "100") {
+        openCadFullscreen();
+      }
     });
 
-    // Project Cards & Case Study Modal
+    // Project Cards & Case Study Modal (Click + Enter/Space)
     document.getElementById("projects-grid").addEventListener("click", (e) => {
       const zoomBtn = e.target.closest("[data-zoom-proj]");
       if (zoomBtn) {
@@ -899,6 +983,14 @@
       }
       const trigger = e.target.closest("[data-open-case]");
       if (trigger) {
+        openCaseModal(trigger.getAttribute("data-open-case"));
+      }
+    });
+    document.getElementById("projects-grid").addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const trigger = e.target.closest('[data-open-case][role="button"]');
+      if (trigger) {
+        e.preventDefault();
         openCaseModal(trigger.getAttribute("data-open-case"));
       }
     });
@@ -926,6 +1018,33 @@
       if (e.target.id === "photo-lightbox" || e.target.id === "lightbox-stage") closeLightbox();
     });
 
+    // Mobile Touch Swipe Left / Right inside Fullscreen Lightbox
+    let touchStartX = 0;
+    let touchStartY = 0;
+    const lightboxEl = document.getElementById("photo-lightbox");
+    lightboxEl.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.touches && e.touches.length === 1) {
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        }
+      },
+      { passive: true }
+    );
+    lightboxEl.addEventListener(
+      "touchend",
+      (e) => {
+        if (!lightboxItems.length || !e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+          stepLightbox(dx < 0 ? 1 : -1);
+        }
+      },
+      { passive: true }
+    );
+
     document.getElementById("close-case-modal-btn").addEventListener("click", closeCaseModal);
     document.getElementById("case-study-modal").addEventListener("click", (e) => {
       if (e.target.id === "case-study-modal") closeCaseModal();
@@ -938,7 +1057,10 @@
         else if (e.key === "ArrowRight") stepLightbox(1);
         return;
       }
-      if (e.key === "Escape") closeCaseModal();
+      if (e.key === "Escape") {
+        closeCaseModal();
+        closeMobileMenu();
+      }
     });
 
     document.getElementById("copy-email-btn").addEventListener("click", async () => {
@@ -965,6 +1087,7 @@
     document.getElementById("contact-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const senderName = document.getElementById("sender-name").value.trim();
+      const senderEmail = document.getElementById("sender-email").value.trim();
       const subject = document.getElementById("sender-subject").value.trim();
       const body = document.getElementById("sender-message").value.trim();
       const targetEmail = getCurrentDataset().profile.email;
@@ -974,10 +1097,15 @@
           ? `Thank you ${senderName}, opening email draft...`
           : `Terima kasih ${senderName}, membuka draf email...`
       );
+      const formattedBody = `${body}\n\n— ${senderName}\nEmail: ${senderEmail}`;
       const mailtoUrl = `mailto:${encodeURIComponent(targetEmail)}?subject=${encodeURIComponent(
         subject
-      )}&body=${encodeURIComponent(`${body}\n\n— ${senderName}`)}`;
-      window.open(mailtoUrl, "_self");
+      )}&body=${encodeURIComponent(formattedBody)}`;
+      const mailLink = document.createElement("a");
+      mailLink.href = mailtoUrl;
+      document.body.appendChild(mailLink);
+      mailLink.click();
+      document.body.removeChild(mailLink);
       e.target.reset();
     });
   }

@@ -81,11 +81,12 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div id="top" aria-hidden="true"></div>
   <!-- Subtle Tactile Film Grain -->
   <div class="grain-overlay" aria-hidden="true"></div>
 
   <!-- Sticky Editorial Header -->
-  <header class="site-header" id="top">
+  <header class="site-header" id="site-header">
     <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
     <div class="container nav-inner">
       <a href="#top" class="brand-mark" id="nav-brand-link">
@@ -122,12 +123,12 @@
           <span id="theme-toggle-label">Light</span>
         </button>
         <a
-          href="assets/CV_M_Miftahuddin_Zuhri.pdf"
-          download="CV_ATS_M_Miftahuddin_Zuhri.pdf"
+          href="assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+          download="CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
           class="utility-btn utility-btn-primary hide-mobile"
           id="download-cv-header-btn"
         >
-          <span id="header-cv-label">ATS CV (PDF)</span>
+          <span id="header-cv-label">ATS CV · EN (PDF)</span>
         </a>
         <button
           type="button"
@@ -150,14 +151,24 @@
         <a href="#pendidikan" class="mobile-nav-item" id="mnav-pendidikan">Credentials</a>
         <a href="#keahlian" class="mobile-nav-item" id="mnav-keahlian">Skills</a>
         <a href="#kontak" class="mobile-nav-item" id="mnav-kontak">Contact</a>
-        <a
-          href="assets/CV_M_Miftahuddin_Zuhri.pdf"
-          download="CV_ATS_M_Miftahuddin_Zuhri.pdf"
-          class="btn-editorial"
-          id="mobile-cv-download-btn"
-        >
-          <span id="mobile-cv-label">Download Official CV (PDF) ↓</span>
-        </a>
+        <div class="mobile-cv-grid">
+          <a
+            href="assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+            download="CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+            class="btn-editorial"
+            id="mobile-cv-en-btn"
+          >
+            <span>CV English (PDF) ↓</span>
+          </a>
+          <a
+            href="assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
+            download="CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
+            class="btn-editorial-outline"
+            id="mobile-cv-id-btn"
+          >
+            <span>CV Indonesia (PDF) ↓</span>
+          </a>
+        </div>
       </nav>
     </div>
   </header>
@@ -188,15 +199,26 @@
                 <span id="cta-explore-label">Explore Field Projects</span>
                 <span class="arrow" aria-hidden="true">→</span>
               </a>
-              <a
-                href="assets/CV_M_Miftahuddin_Zuhri.pdf"
-                download="CV_ATS_M_Miftahuddin_Zuhri.pdf"
-                class="btn-editorial-outline"
-                id="cta-download-pdf"
-              >
-                <span id="cta-download-label">Download Official CV (PDF)</span>
-                <span aria-hidden="true">↓</span>
-              </a>
+              <div class="cv-dual-btns">
+                <a
+                  href="assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+                  download="CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
+                  class="btn-editorial-outline"
+                  id="cta-download-pdf-en"
+                >
+                  <span id="cta-download-en-label">CV English (PDF)</span>
+                  <span aria-hidden="true">↓</span>
+                </a>
+                <a
+                  href="assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
+                  download="CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
+                  class="btn-editorial-outline"
+                  id="cta-download-pdf-id"
+                >
+                  <span id="cta-download-id-label">CV Indonesia (PDF)</span>
+                  <span aria-hidden="true">↓</span>
+                </a>
+              </div>
               <button type="button" class="btn-editorial-outline" id="cta-print-cv">
                 <span id="cta-print-label">Print Web CV</span>
               </button>
@@ -595,7 +617,9 @@
       <span class="mono-label" id="footer-copyright">
         © 2026 M. Miftahuddin Zuhri, S.T.
       </span>
-      <a href="#top" class="mono-label accent-text" id="back-to-top-link">BACK TO TOP ↑</a>
+      <button type="button" class="back-to-top-btn" id="back-to-top-link">
+        <span id="back-to-top-label">BACK TO TOP ↑</span>
+      </button>
     </div>
   </footer>
 
