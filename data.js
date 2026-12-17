@@ -653,18 +653,6 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://wa.me/6282132766428"
       },
       {
-        label: "Engineering Portfolio Book — English (PDF)",
-        handle: "6 A4 Pages · Field Photos & CAD",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
-        downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
-      },
-      {
-        label: "Engineering Portfolio Book — Indonesia (PDF)",
-        handle: "6 Halaman A4 · Dokumentasi Proyek",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
-        downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
-      },
-      {
         label: "Official ATS CV — English",
         handle: "CV_ATS_ENGLISH.pdf",
         url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf",
@@ -677,8 +665,20 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         downloadName: "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
       },
       {
-        label: "CAD Working Drawings (PDF)",
-        handle: "12 Final Project Sheets",
+        label: "Portfolio Book — English",
+        handle: "Engineering_Portfolio.pdf",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Portfolio Book — Indonesia",
+        handle: "Portofolio_Teknik_Sipil.pdf",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "CAD Working Drawings",
+        handle: "Lampiran_CAD_Tugas_Akhir.pdf",
         url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
         downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
       }
@@ -1333,18 +1333,6 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://wa.me/6282132766428"
       },
       {
-        label: "Buku Portofolio Proyek — Indonesia (PDF)",
-        handle: "6 Halaman A4 · Dokumentasi & CAD",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
-        downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
-      },
-      {
-        label: "Engineering Portfolio Book — English (PDF)",
-        handle: "6 A4 Pages · Field Photos & CAD",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
-        downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
-      },
-      {
         label: "CV ATS Resmi — Indonesia",
         handle: "CV_ATS_INDO.pdf",
         url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf",
@@ -1357,8 +1345,20 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         downloadName: "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
       },
       {
+        label: "Buku Portofolio — Indonesia",
+        handle: "Portofolio_Teknik_Sipil.pdf",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
+        label: "Buku Portofolio — English",
+        handle: "Engineering_Portfolio.pdf",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
+        downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
+      },
+      {
         label: "Lampiran Gambar Kerja CAD",
-        handle: "12 Lembar PDF Resmi",
+        handle: "Lampiran_CAD_Tugas_Akhir.pdf",
         url: "assets/Lampiran_CAD_Tugas_Akhir.pdf",
         downloadName: "Lampiran_CAD_Tugas_Akhir_M_Miftahuddin_Zuhri.pdf"
       }

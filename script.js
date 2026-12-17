@@ -576,8 +576,11 @@
           class="social-row"
           id="social-link-${idx}"
         >
-          <span>${escapeHtml(s.label)} <small style="color: var(--text-muted);">(${escapeHtml(s.handle)})</small></span>
-          <span aria-hidden="true">${isDownload ? "↓" : "↗"}</span>
+          <span class="social-row-text">
+            <span class="social-row-title">${escapeHtml(s.label)}</span>
+            <span class="social-row-sub">${escapeHtml(s.handle)}</span>
+          </span>
+          <span class="social-row-icon" aria-hidden="true">${isDownload ? "↓" : "↗"}</span>
         </a>`;
       })
       .join("");
