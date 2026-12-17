@@ -1,0 +1,1337 @@
+/* ==========================================================================
+   M. MIFTAHUDDIN ZUHRI, S.T. — COMPLETE PORTFOLIO & CURRICULUM VITAE DATA
+   100% Authentic Field Photos (KM 409 B Toll Road + BSB City + UNISSULA Lab),
+   Real Studio Portrait, CAD/3D Plates, & Verified Certificates.
+   ========================================================================== */
+
+window.PORTFOLIO_BILINGUAL_DATA = {
+  en: {
+    ui: {
+      nav: {
+        profile: "Profile",
+        experience: "Experience",
+        projects: "Projects",
+        education: "Credentials",
+        skills: "Skills",
+        contact: "Contact"
+      },
+      themeDarkLabel: "Light",
+      themeLightLabel: "Dark",
+      downloadPdfBtn: "ATS CV (PDF)",
+      heroKicker: "Civil & Geotechnical Engineer",
+      ctaExplore: "Explore Field Projects",
+      ctaDownloadCv: "Download Official CV (PDF)",
+      ctaPrintCv: "View Full ATS CV",
+      photosBadge: "Photos",
+      metaLabels: {
+        nameRole: "Engineer & Current Title",
+        location: "Origin",
+        education: "Academic Degree",
+        qhse: "QHSE & ISO Credentials"
+      },
+      expSection: {
+        index: "Experience",
+        titleHtml: "Work &amp; Research Experience",
+        subtitle:
+          "Field supervision, geotechnical quality control, project document control, and experimental 1:1 scale hydraulic flood control research.",
+        filters: {
+          all: "All",
+          work: "Field Engineering",
+          research: "Research & Academic"
+        }
+      },
+      projSection: {
+        index: "Project Portfolio",
+        titleHtml: "Selected Engineering Projects",
+        subtitle:
+          "Authentic on-site photography from Batang–Semarang Toll Road KM 409 B, BSB City Club House & Driving Range, UNISSULA hydraulic flume trials, and structural CAD/QHSE studies. Click thumbnails, inspect fullscreen, or open Technical Dossier.",
+        filters: {
+          all: "All",
+          geotech: "Toll & Geotechnical",
+          building: "Building Construction",
+          research: "Hydraulics & CAD"
+        },
+        caseBtn: "Technical Dossier"
+      },
+      eduSection: {
+        index: "Academic & Credentials",
+        titleHtml: "Academic &amp; Professional Credentials",
+        subtitle:
+          "Formal civil engineering degree (3.5 years), 6× ISO/QHSE management certificates, AutoCAD 2D structural drafting, English proficiency, and academic honors.",
+        leftHeading: "Formal Education",
+        leftTag: "ACADEMIC",
+        rightHeading: "Trainings & Certifications",
+        rightTag: "VERIFIED"
+      },
+      skillSection: {
+        index: "Skills & Software",
+        titleHtml: "Software, Field Controls &amp; Languages",
+        subtitle:
+          "Proficiency across structural/BIM software, field QC & project control workflows, ISO QHSE standards, and professional communication.",
+        langLabel: "LANGUAGES & SOFT SKILLS",
+        langNote: "Leadership · Problem Solving · Time Management · Teamwork · Adaptability"
+      },
+      contactSection: {
+        index: "Contact",
+        titleHtml: "Contact &amp; Direct Inquiry",
+        statementHtml:
+          "Committed to engineering precision, field quality, &amp; resilient infrastructure.",
+        lead:
+          "Open for Civil Engineer, Site Engineer, Geotechnical/QC Supervisor, Project Control, and QHSE opportunities. Click below to copy email directly.",
+        copyBtn: "Copy Email",
+        copiedBtn: "Copied ✓",
+        formHeading: "DIRECT ENGINEERING INQUIRY",
+        formName: "Full Name / Organization",
+        formNamePh: "e.g. Recruitment Team — Engineering Consultant",
+        formEmail: "Email Address",
+        formEmailPh: "name@company.com",
+        formSubject: "Subject",
+        formSubjectPh: "Civil / Site / QC Engineer Opportunity",
+        formMessage: "Message",
+        formMessagePh: "Share brief details regarding the project, role, or engineering discussion...",
+        formSubmit: "Send Message"
+      },
+      modal: {
+        close: "Close ✕",
+        clientLabel: "Organization / Project Owner",
+        roleLabel: "Engineering Role",
+        yearLabel: "Timeline",
+        sec1: "01 / Project Context & Engineering Scope",
+        sec2: "02 / Field Execution, Methodology & Quality Control",
+        sec3: "03 / Deliverables & Technical Outcomes"
+      },
+      footerTop: "BACK TO TOP ↑"
+    },
+
+    profile: {
+      name: "M. Miftahuddin Zuhri",
+      monogram: "M. Miftahuddin Zuhri",
+      shortRole: "Civil & Geotechnical Engineer",
+      role: "Junior Civil Engineer — Field Supervision, QC & Document Control",
+      headlineHtml:
+        "Field supervision, geotechnical quality control, &amp; infrastructure engineering.",
+      summary:
+        "Bachelor of Engineering in Civil Engineering from Sultan Agung Islamic University (GPA 3.26/4.00; completed in 3.5 years), currently serving as a Junior Engineer at PT Geo-Fondasi Multi Konsultan. Experienced in field supervision and Quality Control (QC) for toll road landslide mitigation projects—covering spun pile foundations, sheet piles, capping beams, gabion structures, and subdrain systems—alongside earthwork volume measurement, S-Curve progress tracking, project document control, and QHSE Management System implementation (ISO 9001, 14001, 45001, 31000). Proficient in AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, and MS Project, supported by published scientific research in flood control structures.",
+      location: "Blitar, East Java",
+      educationShort: "B.Eng (S.T.) Civil Engineering — UNISSULA (3.5 Yrs · GPA 3.26)",
+      availability: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
+      email: "mmiftahuddinzuhri@gmail.com",
+      phone: "+62 821-3276-6428",
+      heroImage: "assets/real-hero-portrait.jpg",
+      cvPdfUrl: "assets/CV_M_Miftahuddin_Zuhri.pdf",
+      heroCaptionLeft: "M. Miftahuddin Zuhri, S.T.",
+      heroCaptionRight: "Civil Engineering"
+    },
+
+    metrics: [
+      {
+        number: "3.5 Yrs",
+        label: "Completed B.Eng (S.T.) in Civil Engineering at UNISSULA (GPA 3.26/4.00)"
+      },
+      {
+        number: "KM 409–410",
+        label: "Batang–Semarang Toll Road Landslide Mitigation Supervision & QC"
+      },
+      {
+        number: "6× QHSE",
+        label: "ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan Certified"
+      },
+      {
+        number: "10+ Tools",
+        label: "AutoCAD, Civil 3D, Revit 2023, ETABS, SAP2000, SketchUp & MS Project"
+      }
+    ],
+
+    experience: [
+      {
+        id: "exp-geofondasi",
+        type: "work",
+        typeLabel: "Field Supervision & QC",
+        period: "OCTOBER 2026 — PRESENT",
+        role: "Junior Engineer",
+        company: "PT Geo-Fondasi Multi Konsultan",
+        projectTitle: "Batang–Semarang Toll Road Landslide Mitigation Project KM 409 & KM 410 Lane B",
+        location: "Semarang, Central Java, Indonesia",
+        highlights: [
+          "Conduct daily field supervision and Quality Control (QC) for geotechnical reinforcement and slope stability works, including spun pile driving and calendering tests, sheet pile installation, capping beams, gabions, and subdrain systems.",
+          "Perform pre-concreting inspections (pouring permits), reinforcement and formwork verification, slump tests, and concrete cylinder sampling for structural concrete (including lean concrete and pile caps).",
+          "Verify construction compliance against approved shop drawings, measure cut-and-fill earthwork volumes (opname), and execute field coordinate mapping using Garmin GPS.",
+          "Compile daily and weekly planned-versus-actual progress reports (S-Curve), and develop internal Document Control Standard Operating Procedures (SOP), Master Document Lists, and Transmittal templates.",
+          "Facilitate technical coordination among supervisory consultants, site contractors, and the project owner (JMTM) to maintain schedule and quality targets."
+        ],
+        tags: [
+          "Geotechnical QC",
+          "Spun Pile & Calendering",
+          "Sheet Pile & Gabion",
+          "Pouring Permit & Slump Test",
+          "S-Curve & Document Control",
+          "Garmin GPS"
+        ]
+      },
+      {
+        id: "exp-silkar",
+        type: "work",
+        typeLabel: "Construction Internship",
+        period: "MARCH 2025 — JUNE 2025",
+        role: "Internship – Civil Engineering",
+        company: "PT Silkar National",
+        projectTitle: "Club House & Driving Range Construction Project, BSB City Semarang",
+        location: "Semarang, Central Java, Indonesia",
+        highlights: [
+          "Supervised daily construction activities for the BSB City Club House & Driving Range Construction Project, ensuring compliance with 2D working drawings and technical specifications.",
+          "Monitored and documented daily project progress, compiled field notes and progress logs to support accurate project reporting and monitoring.",
+          "Interpreted AutoCAD 2D architectural and structural drawings to verify field execution accuracy and prevent spatial/structural discrepancies on-site.",
+          "Performed quantity checking and verified completed construction work results to maintain material control and engineering standards.",
+          "Coordinated directly with the Site Engineer, Deputy Site Manager, and field team to streamline communication and ensure smooth project execution."
+        ],
+        tags: [
+          "Building Supervision",
+          "AutoCAD 2D Shop Drawings",
+          "Quantity Checking",
+          "Progress Logging",
+          "Site Coordination"
+        ]
+      },
+      {
+        id: "exp-research",
+        type: "research",
+        typeLabel: "Scientific Research",
+        period: "SEPTEMBER 2025 — FEBRUARY 2026",
+        role: "Final Project Researcher – Flood Control Structures",
+        company: "Universitas Islam Sultan Agung (UNISSULA)",
+        projectTitle: "Final Project – 1:1 Physical Model Test of Series Retaining Basin Flood Control System",
+        location: "Semarang, Central Java, Indonesia",
+        highlights: [
+          "Conducted 1:1 scale physical laboratory testing in a hydraulic flume on clay bed foundation, utilizing 18 kg paving block ballast, 30-liter water fill per modular basin, and plasticine joint seals.",
+          "Modeled 2D working drawings in AutoCAD and 3D modular configurations in SketchUp (single-tier, vertical stack, and series tandem) prior to laboratory trials.",
+          "Calculated and analyzed structural safety factors against sliding, overturning, joint leakage (crossing), and foundation piping erosion under incremental hydrostatic pressure—validated by real-world residential doorway trials and published scientific research."
+        ],
+        tags: [
+          "1:1 Hydraulic Flume Test",
+          "AutoCAD & SketchUp 3D",
+          "Sliding, Overturning & Piping",
+          "Clay Soil Mechanics",
+          "Published Research"
+        ]
+      }
+    ],
+
+    projects: [
+      {
+        id: "proj-toll",
+        index: "01",
+        category: "geotech",
+        categoryLabel: "Toll & Geotechnical",
+        year: "OCT 2026 — PRESENT",
+        title: "Batang–Semarang Toll Road Landslide Mitigation (KM 409 & KM 410 Lane B)",
+        client: "PT Geo-Fondasi Multi Konsultan · Project Owner: JMTM",
+        role: "Junior Engineer — Supervision, QC & Document Control",
+        image: "assets/real-km409-pancang.jpg",
+        gallery: [
+          {
+            src: "assets/real-km409-pancang.jpg",
+            caption: "01 / Spun Pile Hoisting & Diesel Hammer Driving Rig along KM 409 Lane B"
+          },
+          {
+            src: "assets/real-km409-kalender.jpg",
+            caption: "02 / On-Site Spun Pile Calendering Test & Final Set Rebound Measurement"
+          },
+          {
+            src: "assets/real-km409-pilehead.jpg",
+            caption: "03 / Driven Spun Pile Cut-Off Heads & Starter Rebar Cage Alignment"
+          },
+          {
+            src: "assets/real-km409-rebar-full.jpg",
+            caption: "04 / Full-Length Capping Beam Structural Rebar Cage on Lean Concrete (KM 409–410)"
+          },
+          {
+            src: "assets/real-km409-formwork-dusk.jpg",
+            caption: "05 / Capping Beam Timber Formwork Assembly Ready for Pouring Permit Inspection"
+          },
+          {
+            src: "assets/real-km409-capping.jpg",
+            caption: "06 / Capping Beam Final Reinforcement & Formwork Alignment Check at KM 409 B"
+          },
+          {
+            src: "assets/real-km409-slump.jpg",
+            caption: "07 / Pre-Concreting Slump Cone Measurement & Structural Concrete Pouring QC"
+          },
+          {
+            src: "assets/real-km409-ccsp.jpg",
+            caption: "08 / Corrugated Concrete Sheet Pile (CCSP) Retaining Wall & Subdrain Outlet"
+          },
+          {
+            src: "assets/real-km409-bronjong.jpg",
+            caption: "09 / Cast Capping Beam, Highway Drainage & Gabion (Bronjong) Wire Basket Staging"
+          }
+        ],
+        summary:
+          "Daily field supervision and geotechnical Quality Control (QC) along KM 409 & KM 410 Lane B of the Batang–Semarang Toll Road—covering spun pile driving & calendering, CCSP sheet piles, capping beams, gabion (bronjong) baskets, and subdrain systems.",
+        tags: ["Spun Pile & Calendering", "Capping Beam & Slump QC", "CCSP & Gabion", "S-Curve & SOP"],
+        challenge:
+          "Stabilizing active landslide-prone highway slopes along KM 409 & KM 410 Lane B of the Batang–Semarang Toll Road while enforcing strict pile-driving tolerances, concrete quality control, earthwork volume accuracy, and multi-party document traceability.",
+        solution:
+          "Supervised spun pile driving and calendering tests, CCSP sheet pile and subdrain installation, capping beam rebar/formwork checks, pouring permits, slump tests, cylinder sampling, Garmin GPS coordinate mapping, and cut-and-fill opname—backed by custom Document Control SOPs, Master Document Lists, and Transmittals.",
+        impact:
+          "Ensured full field compliance with approved shop drawings and structural specs while delivering accurate weekly planned-vs-actual S-Curve progress tracking across consultants, contractors, and JMTM."
+      },
+      {
+        id: "proj-bsb",
+        index: "02",
+        category: "building",
+        categoryLabel: "Building Construction",
+        year: "MAR — JUN 2025",
+        title: "Club House & Driving Range Construction, BSB City Semarang",
+        client: "PT Silkar National · BSB City Semarang",
+        role: "Civil Engineering Supervision Intern",
+        image: "assets/real-bsb-site.jpg",
+        gallery: [
+          {
+            src: "assets/real-bsb-site.jpg",
+            caption: "01 / BSB City Club House & Driving Range Site Team & Structural Frame Execution"
+          },
+          {
+            src: "assets/cert-kp-silkar.jpg",
+            caption: "02 / Official Internship Completion Certificate — PT Silkar National (Mar – Jun 2025)"
+          }
+        ],
+        summary:
+          "On-site structural and architectural construction supervision for BSB City's Club House & Driving Range, verifying AutoCAD 2D working drawings, quantity checking, and daily field progress logs.",
+        tags: ["Structural Supervision", "AutoCAD 2D Verification", "Quantity Checking", "Site Coordination"],
+        challenge:
+          "Maintaining strict dimensional and structural compliance between 2D working drawings and rapid daily construction across the multi-bay Club House building and high-mast Driving Range towers.",
+        solution:
+          "Interpreted AutoCAD 2D structural and architectural drawings directly on-site to verify reinforcement and spatial accuracy, executed completed-work quantity checks for material control, and coordinated daily progress logs with the Site Engineer and Deputy Site Manager.",
+        impact:
+          "Prevented on-site structural discrepancies, upheld engineering material standards, and earned official recognition from PT Silkar National site leadership."
+      },
+      {
+        id: "proj-flood",
+        index: "03",
+        category: "research",
+        categoryLabel: "Hydraulics & Research",
+        year: "SEP 2025 — FEB 2026",
+        title: "1:1 Physical Model of Series Retaining Basin Flood Control System",
+        client: "Sultan Agung Islamic University (UNISSULA) · Hydraulics Lab",
+        role: "Lead Researcher — Published Scientific Research",
+        image: "assets/real-flood-flume.jpg",
+        gallery: [
+          {
+            src: "assets/real-flood-flume.jpg",
+            caption: "01 / 1:1 Scale Hydraulic Flume Testing on Clay Foundation Bed — UNISSULA Lab"
+          },
+          {
+            src: "assets/cad-ta-04.jpg",
+            caption: "02 / AutoCAD 2D Force Schema & Hydrostatic Sliding/Overturning Analysis"
+          },
+          {
+            src: "assets/cad-ta-06.jpg",
+            caption: "03 / 3D SketchUp Isometric & Multi-View Modular Retaining Basin Geometry"
+          },
+          {
+            src: "assets/cad-ta-11.jpg",
+            caption: "04 / Experimental Setup: 18 kg Paving Ballast, 30L Water Fill & Plasticine Joint Seals"
+          },
+          {
+            src: "assets/real-flood-onsite.jpg",
+            caption: "05 / Real-World Residential Doorway Flood Protection & Portability Validation"
+          }
+        ],
+        summary:
+          "Full-scale (1:1) laboratory hydraulic flume testing, AutoCAD/SketchUp 3D modeling, and residential doorway field validation of a modular series retaining basin flood barrier system.",
+        tags: ["1:1 Flume Experiment", "AutoCAD & SketchUp 3D", "Sliding & Piping Analysis", "Published Research"],
+        challenge:
+          "Designing an economical, portable 1:1 modular flood retaining basin capable of resisting hydrostatic sliding, overturning, joint crossing leakage, and clay-bed piping erosion during overtopping flood events.",
+        solution:
+          "Modeled single-tier, vertical-stacked, and tandem configurations in AutoCAD 2D & SketchUp 3D; tested physical modules on a compacted clay flume bed loaded with 6 paving blocks (18 kg) and 30L water ballast sealed with plasticine; and validated real-world installation across residential house doorways.",
+        impact:
+          "Identified the optimal stable modular configuration against flood overtopping, resulting in published scientific research and accelerated 3.5-year B.Eng graduation."
+      },
+      {
+        id: "proj-cad-qhse",
+        index: "04",
+        category: "research",
+        categoryLabel: "Structural CAD & QHSE",
+        year: "JUN — AUG 2026",
+        title: "2-Story Residential Structural CAD Study & 6× ISO QHSE Credentials",
+        client: "Langen Teknik Satria & PT Inspirasi Duta Energi Abadi (IDEA)",
+        role: "Certified AutoCAD 2D Drafter & QHSE Practitioner",
+        image: "assets/cert-autocad-main.jpg",
+        isDocumentGallery: true,
+        gallery: [
+          {
+            src: "assets/cert-autocad-main.jpg",
+            caption: "AutoCAD 2D Certificate — 2-Story Residential Building Case Study (Langen Teknik Satria)"
+          },
+          {
+            src: "assets/cert-autocad-modules.jpg",
+            caption: "AutoCAD 2D Technical Syllabus — Structural Detailing, Architectural Plans & Layout Scaling"
+          },
+          {
+            src: "assets/cert-qhse-iso9001.jpg",
+            caption: "QHSE 1/6 — ISO 9001 : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-iso14001.jpg",
+            caption: "QHSE 2/6 — ISO 14001 : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-iso45001.jpg",
+            caption: "QHSE 3/6 — ISO 45001 : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-iso31000.jpg",
+            caption: "QHSE 4/6 — ISO 31000 : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-loto.jpg",
+            caption: "QHSE 5/6 — Lock Out Tag Out (LOTO) Safety System (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-hseplan.jpg",
+            caption: "QHSE 6/6 — HSE Plan Formulation Certificate (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
+          }
+        ],
+        summary:
+          "Intensive AutoCAD 2D structural & architectural detailing for a 2-story residential building paired with 6 certified QHSE pillars (ISO 9001, ISO 14001, ISO 45001, ISO 31000, LOTO & HSE Plan).",
+        tags: ["AutoCAD 2D Certified", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
+        challenge:
+          "Combining high-accuracy 2D structural/architectural working drawing production with comprehensive international Quality, Occupational Health & Safety (K3), Environmental, and Risk Management compliance.",
+        solution:
+          "Completed intensive 2-story building drafting & layout scaling under Langen Teknik Satria alongside 360-minute multi-standard QHSE training under PT Inspirasi Duta Energi Abadi covering 4 ISO standards, LOTO, and HSE Plan formulation.",
+        impact:
+          "Directly empowers daily shop drawing verification, pouring permit safety inspections, and ISO-aligned document control on major toll road infrastructure."
+      }
+    ],
+
+    education: [
+      {
+        period: "SEPTEMBER 2022 — MARCH 2026",
+        degree: "Bachelor of Engineering (S.T.) in Civil Engineering",
+        institution: "Sultan Agung Islamic University (UNISSULA) — Semarang, Central Java",
+        detail:
+          "Completed degree in 3.5 years. Focus on technical structural analysis, AutoCAD working drawing interpretation, quantity checking, and 1:1 physical hydraulic research on series retaining basin flood control.",
+        badge: "GPA: 3.26 / 4.00 · Completed in 3.5 Years"
+      },
+      {
+        period: "2019 — 2022",
+        degree: "Mathematics & Natural Sciences (MIPA)",
+        institution: "SMAN 1 Mojo — East Java",
+        detail:
+          "Focused on fundamental sciences, applied mathematics, and analytical problem-solving.",
+        badge: "Average Score: 86 / 100"
+      },
+      {
+        period: "2017 — 2019",
+        degree: "PDCI Acceleration Program (2-Year Fast Track)",
+        institution: "MTsN 1 Blitar — East Java",
+        detail:
+          "Completed intensive accelerated academic curriculum alongside student organization leadership.",
+        badge: "Average Score: 87 / 100 · Accelerated"
+      }
+    ],
+
+    certifications: [
+      {
+        id: "c-autocad",
+        cat: "eng",
+        year: "10 JUN 2026",
+        title: "AutoCAD 2D (2-Story Residential Building Study)",
+        issuer: "Langen Teknik Satria (360 Minutes Intensive)",
+        regNo: "Cert ID: 033/AUTOCAD-2D/LTS/VI/2026",
+        image: "assets/cert-autocad-main.jpg",
+        detail: "Structural detailing, architectural floor plans, fast modification, and scale layouting."
+      },
+      {
+        id: "c-autocad-modules",
+        cat: "eng",
+        year: "10 JUN 2026",
+        title: "AutoCAD 2D — Course Modules & Verification Transcript",
+        issuer: "Langen Teknik Satria (LTS)",
+        regNo: "5 Core Modules · Structural & Architectural Drafting",
+        image: "assets/cert-autocad-modules.jpg",
+        detail: "Verified syllabus covering Draw/Modify, Structural Details, Architectural Plans, and Scale Layouting."
+      },
+      {
+        id: "c-iso9001",
+        cat: "qhse",
+        year: "22 AUG 2026",
+        title: "ISO 9001 — Quality Management System",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso9001.jpg",
+        detail: "Certified Quality Management System implementation for construction & engineering projects."
+      },
+      {
+        id: "c-iso14001",
+        cat: "qhse",
+        year: "22 AUG 2026",
+        title: "ISO 14001 — Environment Management System",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso14001.jpg",
+        detail: "Environmental compliance, waste control, and sustainable site supervision."
+      },
+      {
+        id: "c-iso45001",
+        cat: "qhse",
+        year: "22 AUG 2026",
+        title: "ISO 45001 — Safety Management System (K3/OHS)",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso45001.jpg",
+        detail: "Occupational Health & Safety (K3) hazard prevention and field safety audits."
+      },
+      {
+        id: "c-iso31000",
+        cat: "qhse",
+        year: "22 AUG 2026",
+        title: "ISO 31000 — Risk Management Standard",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso31000.jpg",
+        detail: "Systematic construction risk identification, assessment, and mitigation planning."
+      },
+      {
+        id: "c-loto",
+        cat: "qhse",
+        year: "22 AUG 2026",
+        title: "Lock Out Tag Out (LOTO) Safety Certification",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-loto.jpg",
+        detail: "Hazardous energy isolation and heavy equipment operational safety protocols."
+      },
+      {
+        id: "c-hseplan",
+        cat: "qhse",
+        year: "22 AUG 2026",
+        title: "HSE Plan Formulation Certificate",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-hseplan.jpg",
+        detail: "Comprehensive Health, Safety, and Environment (HSE) project plan authoring."
+      },
+      {
+        id: "c-kp",
+        cat: "eng",
+        year: "10 JUN 2025",
+        title: "Civil Engineering Internship Certificate (BSB City)",
+        issuer: "PT Silkar National — Semarang",
+        regNo: "Club House & Driving Range Project (10 Mar – 10 Jun 2025)",
+        image: "assets/cert-kp-silkar.jpg",
+        detail: "Official completion certificate signed by Deputy Site Manager Didit Haryanto."
+      },
+      {
+        id: "c-semnas",
+        cat: "eng",
+        year: "24 OCT 2025",
+        title: "National Seminar: Infrastructure Project Management",
+        issuer: "Faculty of Engineering UNISSULA",
+        regNo: "No. 776/A1/SA-T/X/2025",
+        image: "assets/cert-semnas-ft.jpg",
+        detail: "Healthy Competition & Efficiency in Project Management in Indonesia's Infrastructure Modernization Era."
+      },
+      {
+        id: "c-cilad",
+        cat: "acad",
+        year: "16 FEB 2026",
+        title: "English Proficiency Test Score Report (Score: 520)",
+        issuer: "CILAD — Sultan Agung Islamic University",
+        regNo: "Cert No: B4203/69/II/2026 (Valid until Feb 2028)",
+        image: "assets/cert-cilad-ept520.jpg",
+        detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
+      },
+      {
+        id: "c-titiknol",
+        cat: "acad",
+        year: "10 MAY 2026",
+        title: "English Starter Certificate (Overall Grade: B / Good)",
+        issuer: "Titik Nol English Course",
+        regNo: "No. 908/SERT-COMP.OF/TNEC/V/2026",
+        image: "assets/cert-titiknol-en.jpg",
+        detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
+      },
+      {
+        id: "c-tdia",
+        cat: "acad",
+        year: "FEB 2023",
+        title: "Academic Digital Information Technology — TDIA (Grade: A / Istimewa)",
+        issuer: "UPTSI — Sultan Agung Islamic University",
+        regNo: "No. 2883/UPTSI/IT/I/GANJIL/2022",
+        image: "assets/cert-tdia-unissula.jpg",
+        detail: "Graduated with Cum Laude / Istimewa distinction in technical spreadsheets, documents, & ICT."
+      },
+      {
+        id: "c-pesantren",
+        cat: "acad",
+        year: "16 JUL 2024",
+        title: "Sultan Agung Student Boarding Program (Grade: A)",
+        issuer: "LKPI — Universitas Islam Sultan Agung",
+        regNo: "SK Rektor No. 7852/E.1/SA/VIII/2022",
+        image: "assets/cert-pesantren-unissula.jpg",
+        detail: "Character building, discipline, and Islamic academic leadership program."
+      },
+      {
+        id: "c-quran",
+        cat: "acad",
+        year: "16 JUL 2024",
+        title: "Qur'an Learning Center Tutorial Certificate (Grade: AB)",
+        issuer: "LKPI — Universitas Islam Sultan Agung",
+        regNo: "SK Rektor No. 2176/A.3/SA/VII/1997",
+        image: "assets/cert-quran-unissula.jpg",
+        detail: "Completed university tutorial mentoring and practical worship evaluation."
+      }
+    ],
+
+    skills: [
+      {
+        index: "Software & BIM",
+        title: "Engineering, CAD, Structural & Geospatial Tools",
+        description:
+          "Drafting, 3D BIM modeling, structural analysis, project scheduling, and field GPS mapping tools.",
+        items: [
+          { name: "AutoCAD 2D & Civil 3D", level: "Proficient", percent: 95 },
+          { name: "Autodesk Revit 2023 & SketchUp 3D", level: "Proficient", percent: 89 },
+          { name: "ETABS & SAP2000 (Structural Analysis)", level: "Proficient", percent: 86 },
+          { name: "MS Project, MS Office, Garmin BaseCamp & Google Earth Pro", level: "Proficient", percent: 94 }
+        ]
+      },
+      {
+        index: "Field QC & Project Control",
+        title: "Supervision, Quality Control & Project Control",
+        description:
+          "End-to-end on-site construction verification, concrete & geotechnical QC, volume measurement, and S-Curve reporting.",
+        items: [
+          { name: "Field Supervision, QC & Pouring Permits", level: "Core", percent: 96 },
+          { name: "Quantity Checking, Volume Opname & RAB (Cost Est.)", level: "Core", percent: 92 },
+          { name: "S-Curve Progress Monitoring & Project Management", level: "Core", percent: 93 },
+          { name: "Document Control (SOP, Master List, Transmittals)", level: "Core", percent: 94 }
+        ]
+      },
+      {
+        index: "QHSE & Professional Skills",
+        title: "ISO QHSE Management & Professional Skills",
+        description:
+          "Multi-standard quality, safety, environmental, and risk frameworks combined with field team coordination.",
+        items: [
+          { name: "ISO 9001 (Quality) & ISO 14001 (Environment)", level: "Certified", percent: 92 },
+          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Certified", percent: 93 },
+          { name: "ISO 31000 (Risk Management) & Tech Documentation", level: "Certified", percent: 90 },
+          { name: "Leadership, Problem Solving, Adaptability & Attention to Detail", level: "Strong", percent: 95 }
+        ]
+      }
+    ],
+
+    languages: [
+      {
+        name: "Indonesian",
+        fluency: "Native Speaker"
+      },
+      {
+        name: "English",
+        fluency: "Professional Working Proficiency (EPT Score: 520)"
+      },
+      {
+        name: "Core Soft Skills",
+        fluency: "Leadership · Problem Solving · Detail-Oriented"
+      }
+    ],
+
+    socials: [
+      {
+        label: "LinkedIn",
+        handle: "linkedin.com/in/mmiftahuddinzuhri",
+        url: "https://www.linkedin.com/in/mmiftahuddinzuhri/"
+      },
+      {
+        label: "WhatsApp / Phone",
+        handle: "+62 821-3276-6428",
+        url: "https://wa.me/6282132766428"
+      },
+      {
+        label: "Instagram",
+        handle: "@miiiftahh",
+        url: "https://instagram.com/miiiftahh"
+      },
+      {
+        label: "Official ATS CV (PDF)",
+        handle: "Download Original PDF",
+        url: "assets/CV_M_Miftahuddin_Zuhri.pdf"
+      }
+    ]
+  },
+
+  id: {
+    ui: {
+      nav: {
+        profile: "Profil",
+        experience: "Pengalaman",
+        projects: "Proyek",
+        education: "Pendidikan",
+        skills: "Keahlian",
+        contact: "Kontak"
+      },
+      themeDarkLabel: "Terang",
+      themeLightLabel: "Gelap",
+      downloadPdfBtn: "CV ATS (PDF)",
+      heroKicker: "Civil & Geotechnical Engineer",
+      ctaExplore: "Lihat Dokumentasi Proyek",
+      ctaDownloadCv: "Unduh CV Resmi (PDF)",
+      ctaPrintCv: "Lihat Lembar CV ATS",
+      photosBadge: "Foto",
+      metaLabels: {
+        nameRole: "Nama & Jabatan Saat Ini",
+        location: "Asal",
+        education: "Gelar Akademik",
+        qhse: "Sertifikasi QHSE & ISO"
+      },
+      expSection: {
+        index: "Pengalaman",
+        titleHtml: "Pengalaman Kerja &amp; Riset",
+        subtitle:
+          "Supervisi lapangan, kendali mutu (QC) struktur & geoteknik, pengendalian dokumen proyek, serta uji model fisik 1:1 sistem pengendali banjir.",
+        filters: {
+          all: "Semua",
+          work: "Supervisi & Proyek",
+          research: "Riset & Akademik"
+        }
+      },
+      projSection: {
+        index: "Portofolio Proyek",
+        titleHtml: "Proyek Teknik Sipil &amp; Riset",
+        subtitle:
+          "Dokumentasi foto asli di lapangan pada Proyek Mitigasi Longsor Tol Batang–Semarang KM 409 B, Club House & Driving Range BSB City, uji flume hidraulika UNISSULA, serta studi AutoCAD & QHSE ISO. Klik thumbnail, perbesar layar penuh, atau buka Detail Teknis.",
+        filters: {
+          all: "Semua",
+          geotech: "Tol & Geoteknik",
+          building: "Konstruksi Gedung",
+          research: "Hidraulika & CAD"
+        },
+        caseBtn: "Detail Teknis"
+      },
+      eduSection: {
+        index: "Pendidikan & Sertifikasi",
+        titleHtml: "Pendidikan &amp; Kredensial Profesional",
+        subtitle:
+          "Pendidikan Sarjana Teknik Sipil (3,5 tahun), 6 sertifikat sistem manajemen QHSE ISO, pelatihan AutoCAD 2D bangunan 2 lantai, EPT 520, dan seminar nasional.",
+        leftHeading: "Pendidikan Formal",
+        leftTag: "AKADEMIK",
+        rightHeading: "Pelatihan & Sertifikasi",
+        rightTag: "TERVERIFIKASI"
+      },
+      skillSection: {
+        index: "Keahlian & Perangkat Lunak",
+        titleHtml: "Perangkat Lunak, Kontrol Lapangan &amp; Bahasa",
+        subtitle:
+          "Penguasaan software BIM/CAD & analisis struktur, supervisi & kendali mutu lapangan, sistem K3/QHSE standar ISO, serta komunikasi tim.",
+        langLabel: "BAHASA & SOFT SKILLS",
+        langNote: "Kepemimpinan · Pemecahan Masalah · Manajemen Waktu · Kerja Tim · Ketelitian"
+      },
+      contactSection: {
+        index: "Kontak",
+        titleHtml: "Kontak &amp; Korespondensi Langsung",
+        statementHtml:
+          "Berkomitmen menghadirkan presisi rekayasa &amp; mutu konstruksi terbaik.",
+        lead:
+          "Terbuka untuk posisi Civil Engineer, Site Engineer, Project Engineer, QC/Geotechnical Supervisor, maupun QHSE. Klik alamat email di bawah untuk menyalin langsung.",
+        copyBtn: "Salin Email",
+        copiedBtn: "Tersalin ✓",
+        formHeading: "KIRIM PESAN LANGSUNG",
+        formName: "Nama Lengkap / Perusahaan",
+        formNamePh: "Mis. Tim Rekrutmen — Konsultan / Kontraktor",
+        formEmail: "Alamat Email",
+        formEmailPh: "nama@perusahaan.com",
+        formSubject: "Perihal",
+        formSubjectPh: "Peluang Civil / Site / QC Engineer",
+        formMessage: "Isi Pesan",
+        formMessagePh: "Tuliskan informasi singkat terkait posisi atau proyek yang ingin didiskusikan...",
+        formSubmit: "Kirim Pesan"
+      },
+      modal: {
+        close: "Tutup ✕",
+        clientLabel: "Perusahaan / Pemilik Proyek",
+        roleLabel: "Peran Teknis",
+        yearLabel: "Periode",
+        sec1: "01 / Konteks Proyek & Lingkup Rekayasa",
+        sec2: "02 / Eksekusi Lapangan, Metodologi & Kendali Mutu (QC)",
+        sec3: "03 / Keluaran Teknis & Dampak Proyek"
+      },
+      footerTop: "KEMBALI KE ATAS ↑"
+    },
+
+    profile: {
+      name: "M. Miftahuddin Zuhri",
+      monogram: "M. Miftahuddin Zuhri",
+      shortRole: "Civil & Geotechnical Engineer",
+      role: "Junior Civil Engineer — Field Supervision, QC & Document Control",
+      headlineHtml:
+        "Supervisi lapangan, kendali mutu geoteknik, &amp; rekayasa infrastruktur.",
+      summary:
+        "Sarjana Teknik Sipil (S.T.) dari Universitas Islam Sultan Agung (IPK 3,26/4,00; lulus dalam 3,5 tahun), saat ini bertugas sebagai Junior Engineer di PT Geo-Fondasi Multi Konsultan. Berpengalaman dalam supervisi lapangan dan Quality Control (QC) proyek mitigasi longsor jalan tol—mencakup pondasi spun pile, sheet pile, capping beam, struktur bronjong (gabion), dan sistem subdrain—serta pengukuran volume galian-timbunan (opname), pemantauan progres Kurva-S, pengendalian dokumen proyek, dan penerapan Sistem Manajemen QHSE (ISO 9001, 14001, 45001, 31000). Mahir menggunakan AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, dan MS Project, didukung publikasi riset ilmiah pada struktur pengendali banjir.",
+      location: "Blitar, Jawa Timur",
+      educationShort: "S.T. Teknik Sipil — UNISSULA (Lulus 3,5 Tahun · IPK 3,26)",
+      availability: "Tersertifikasi ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
+      email: "mmiftahuddinzuhri@gmail.com",
+      phone: "+62 821-3276-6428",
+      heroImage: "assets/real-hero-portrait.jpg",
+      cvPdfUrl: "assets/CV_M_Miftahuddin_Zuhri.pdf",
+      heroCaptionLeft: "M. Miftahuddin Zuhri, S.T.",
+      heroCaptionRight: "Teknik Sipil"
+    },
+
+    metrics: [
+      {
+        number: "3,5 Thn",
+        label: "Lulus Sarjana Teknik Sipil (S.T.) UNISSULA (IPK 3,26/4,00)"
+      },
+      {
+        number: "KM 409–410",
+        label: "Supervisi & QC Mitigasi Longsor Tol Batang–Semarang Jalur B"
+      },
+      {
+        number: "6× QHSE",
+        label: "Tersertifikasi ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan"
+      },
+      {
+        number: "10+ Tools",
+        label: "AutoCAD, Civil 3D, Revit 2023, ETABS, SAP2000, SketchUp & MS Project"
+      }
+    ],
+
+    experience: [
+      {
+        id: "exp-geofondasi",
+        type: "work",
+        typeLabel: "Supervisi & QC",
+        period: "OKTOBER 2026 — SEKARANG",
+        role: "Junior Engineer",
+        company: "PT Geo-Fondasi Multi Konsultan",
+        projectTitle: "Proyek Mitigasi Longsor Jalan Tol Batang–Semarang KM 409 & KM 410 Jalur B",
+        location: "Semarang, Jawa Tengah, Indonesia",
+        highlights: [
+          "Melaksanakan supervisi lapangan harian dan Quality Control (QC) pekerjaan perkuatan geoteknik serta stabilitas lereng, meliputi pemancangan spun pile dan uji kalendering, pemasangan sheet pile, capping beam, bronjong (gabion), dan sistem subdrain.",
+          "Melakukan inspeksi pra-pengecoran (ijin cor / pouring permit), verifikasi tulangan dan bekisting, uji slump, serta pengambilan sampel silinder beton struktural (termasuk lean concrete dan pile cap).",
+          "Memverifikasi kesesuaian pelaksanaan konstruksi terhadap shop drawing tersetujui, menghitung volume pekerjaan tanah galian-timbunan (opname), dan pemetaan koordinat lapangan menggunakan Garmin GPS.",
+          "Menyusun laporan progres harian dan mingguan rencana-vs-realisasi (Kurva-S), serta merancang SOP internal Pengendalian Dokumen, Master Document List, dan format Transmittal.",
+          "Memfasilitasi koordinasi teknis antara konsultan pengawas, kontraktor pelaksana, dan pemilik proyek (JMTM) guna menjaga target mutu serta jadwal pelaksanaan."
+        ],
+        tags: [
+          "QC Geoteknik",
+          "Spun Pile & Kalendering",
+          "Sheet Pile & Bronjong",
+          "Pouring Permit & Uji Slump",
+          "Kurva-S & Document Control",
+          "Garmin GPS"
+        ]
+      },
+      {
+        id: "exp-silkar",
+        type: "work",
+        typeLabel: "Magang Konstruksi",
+        period: "MARET 2025 — JUNI 2025",
+        role: "Internship – Civil Engineering",
+        company: "PT Silkar National",
+        projectTitle: "Proyek Pembangunan Club House & Driving Range, BSB City Semarang",
+        location: "Semarang, Jawa Tengah, Indonesia",
+        highlights: [
+          "Mengawasi aktivitas konstruksi harian pada Proyek Pembangunan Club House & Driving Range BSB City agar sesuai gambar kerja 2D dan spesifikasi teknis.",
+          "Memantau serta mendokumentasikan progres harian proyek melalui catatan lapangan dan log progres untuk akurasi pelaporan.",
+          "Menginterpretasikan gambar arsitektural dan struktural AutoCAD 2D guna memverifikasi ketepatan eksekusi di lapangan serta mencegah selisih dimensi/struktur.",
+          "Melakukan pemeriksaan kuantitas (quantity checking) dan verifikasi hasil pekerjaan terpasang untuk menjaga pengendalian material serta standar rekayasa.",
+          "Berkoordinasi langsung dengan Site Engineer, Deputy Site Manager, dan tim lapangan demi kelancaran komunikasi dan eksekusi proyek."
+        ],
+        tags: [
+          "Supervisi Gedung",
+          "Shop Drawing AutoCAD 2D",
+          "Quantity Checking",
+          "Log Progres Harian",
+          "Koordinasi Lapangan"
+        ]
+      },
+      {
+        id: "exp-research",
+        type: "research",
+        typeLabel: "Riset Ilmiah",
+        period: "SEPTEMBER 2025 — FEBRUARI 2026",
+        role: "Peneliti Tugas Akhir – Sistem Pengendali Banjir",
+        company: "Universitas Islam Sultan Agung (UNISSULA)",
+        projectTitle: "Uji Model Fisik Skala 1:1 Bak Berangkai Penahan Banjir (Series Retaining Basin)",
+        location: "Semarang, Jawa Tengah, Indonesia",
+        highlights: [
+          "Melaksanakan uji fisik skala 1:1 di saluran hidraulika (flume) laboratorium di atas fondasi tanah lempung dengan beban mati 6 paving block (18 kg), pengisian air 30 liter tiap bak, dan sekat plastisin.",
+          "Menyusun gambar kerja teknik AutoCAD 2D serta pemodelan 3D SketchUp untuk skema tumpukan 1 tingkat, bertumpuk vertikal, dan posisi depan-belakang sebelum pengujian.",
+          "Menganalisis faktor keamanan terhadap gaya geser (sliding), guling (overturning), kebocoran celah (crossing), serta erosi dasar (piping), dilengkapi simulasi langsung pada pintu rumah warga dan publikasi ilmiah."
+        ],
+        tags: [
+          "Uji Flume Skala 1:1",
+          "AutoCAD & SketchUp 3D",
+          "Stabilitas Geser, Guling & Piping",
+          "Mekanika Tanah Lempung",
+          "Publikasi Ilmiah"
+        ]
+      }
+    ],
+
+    projects: [
+      {
+        id: "proj-toll",
+        index: "01",
+        category: "geotech",
+        categoryLabel: "Tol & Geoteknik",
+        year: "OKT 2026 — SEKARANG",
+        title: "Mitigasi Longsor Jalan Tol Batang–Semarang (KM 409 & KM 410 Jalur B)",
+        client: "PT Geo-Fondasi Multi Konsultan · Pemilik Proyek: JMTM",
+        role: "Junior Engineer — Supervisi, QC & Document Control",
+        image: "assets/real-km409-pancang.jpg",
+        gallery: [
+          {
+            src: "assets/real-km409-pancang.jpg",
+            caption: "01 / Pengangkatan & Pemancangan Spun Pile dengan Rig Diesel Hammer di KM 409 Jalur B"
+          },
+          {
+            src: "assets/real-km409-kalender.jpg",
+            caption: "02 / Pelaksanaan Uji Kalendering Spun Pile & Pencatatan Grafik Rebound QC"
+          },
+          {
+            src: "assets/real-km409-pilehead.jpg",
+            caption: "03 / Kepala Spun Pile Terpancang & Pembesian Tulangan Starter Capping Beam"
+          },
+          {
+            src: "assets/real-km409-rebar-full.jpg",
+            caption: "04 / Perakitan Penuh Tulangan Capping Beam di atas Lean Concrete (KM 409–410)"
+          },
+          {
+            src: "assets/real-km409-formwork-dusk.jpg",
+            caption: "05 / Pemasangan Bekisting Kayu Capping Beam Siap Pemeriksaan Ijin Cor"
+          },
+          {
+            src: "assets/real-km409-capping.jpg",
+            caption: "06 / Verifikasi Akhir Tulangan & Bekisting Capping Beam KM 409 Jalur B"
+          },
+          {
+            src: "assets/real-km409-slump.jpg",
+            caption: "07 / Pengujian Slump Beton Pra-Pengecoran (Pouring Permit & Concrete QC)"
+          },
+          {
+            src: "assets/real-km409-ccsp.jpg",
+            caption: "08 / Dinding Penahan Tanah Sheet Pile Beton (CCSP) & Pipa Outlet Subdrain"
+          },
+          {
+            src: "assets/real-km409-bronjong.jpg",
+            caption: "09 / Capping Beam Selesai Cor, Drainase Tepi Tol & Perakitan Kawat Bronjong (Gabion)"
+          }
+        ],
+        summary:
+          "Dokumentasi lapangan asli supervisi dan Quality Control (QC) perkuatan lereng di KM 409 & KM 410 Jalur B Tol Batang–Semarang—mencakup pemancangan spun pile, uji kalendering, sheet pile CCSP, capping beam, uji slump beton, subdrain, dan struktur bronjong (gabion).",
+        tags: ["Spun Pile & Kalendering", "Capping Beam & Uji Slump", "CCSP & Bronjong", "Kurva-S & SOP"],
+        challenge:
+          "Menstabilkan lereng koridor jalan tol aktif pada KM 409 & KM 410 Jalur B Tol Batang–Semarang dengan toleransi mutu pemancangan ketat, kontrol mutu pengecoran beton, akurasi opname tanah, serta ketertelusuran dokumen multi-pihak.",
+        solution:
+          "Menjalankan supervisi & QC harian pada pemancangan spun pile dan uji kalendering, instalasi sheet pile CCSP & subdrain, pemeriksaan bekisting/tulangan capping beam, pouring permit, uji slump & sampel silinder beton, pemetaan Garmin GPS, opname cut-and-fill, serta penyusunan SOP Document Control & Master Document List.",
+        impact:
+          "Menjaga kepatuhan penuh terhadap shop drawing dan spesifikasi teknis sekaligus memperlancar pelaporan progres Kurva-S mingguan antara konsultan pengawas, kontraktor, dan JMTM."
+      },
+      {
+        id: "proj-bsb",
+        index: "02",
+        category: "building",
+        categoryLabel: "Konstruksi Gedung",
+        year: "MAR — JUN 2025",
+        title: "Pembangunan Club House & Driving Range, BSB City Semarang",
+        client: "PT Silkar National · Kawasan BSB City Semarang",
+        role: "Civil Engineering Supervision Intern",
+        image: "assets/real-bsb-site.jpg",
+        gallery: [
+          {
+            src: "assets/real-bsb-site.jpg",
+            caption: "01 / Tim Lapangan PT Silkar National pada Konstruksi Struktur Club House & Menara Driving Range BSB City"
+          },
+          {
+            src: "assets/cert-kp-silkar.jpg",
+            caption: "02 / Sertifikat Resmi Kelulusan Kerja Praktek — PT Silkar National (10 Maret – 10 Juni 2025)"
+          }
+        ],
+        summary:
+          "Supervisi konstruksi struktural dan arsitektural harian pada pembangunan gedung Club House & menara Driving Range BSB City Semarang, verifikasi gambar kerja AutoCAD 2D, dan quantity checking.",
+        tags: ["Supervisi Struktur", "Verifikasi AutoCAD 2D", "Quantity Checking", "Koordinasi Site"],
+        challenge:
+          "Memastikan ketepatan dimensi dan mutu struktur antara gambar kerja 2D dengan pelaksanaan konstruksi harian pada area gedung Club House serta deretan tiang menara Driving Range.",
+        solution:
+          "Menginterpretasikan shop drawing AutoCAD 2D langsung di lokasi untuk memverifikasi tulangan dan elevasi struktur, melaksanakan quantity checking pekerjaan selesai untuk kontrol material, serta menyusun log progres harian bersama Site Engineer dan Deputy Site Manager.",
+        impact:
+          "Mencegah ketidaksesuaian struktur di lapangan, menjaga standar material konstruksi, dan menyelesaikan program kerja praktek dengan predikat sangat baik."
+      },
+      {
+        id: "proj-flood",
+        index: "03",
+        category: "research",
+        categoryLabel: "Hidraulika & Riset",
+        year: "SEP 2025 — FEB 2026",
+        title: "Uji Model Fisik Skala 1:1 Bak Berangkai Penahan Banjir",
+        client: "Universitas Islam Sultan Agung (UNISSULA) · Lab Hidraulika",
+        role: "Peneliti Utama — Publikasi Ilmiah",
+        image: "assets/real-flood-flume.jpg",
+        gallery: [
+          {
+            src: "assets/real-flood-flume.jpg",
+            caption: "01 / Pengujian Fisik Skala 1:1 di Saluran Hidraulika (Flume) Laboratorium UNISSULA"
+          },
+          {
+            src: "assets/cad-ta-04.jpg",
+            caption: "02 / Gambar Kerja AutoCAD 2D Skema Gaya Hidrostatis, Geser & Guling"
+          },
+          {
+            src: "assets/cad-ta-06.jpg",
+            caption: "03 / Pemodelan 3D SketchUp Tampak Isometri & Geometri Sambungan Bak Modular"
+          },
+          {
+            src: "assets/cad-ta-11.jpg",
+            caption: "04 / Metodologi Uji: Fondasi Lempung, Beban 6 Paving Block (18 kg), Air 30L & Sekat Plastisin"
+          },
+          {
+            src: "assets/real-flood-onsite.jpg",
+            caption: "05 / Simulasi Implementasi Nyata Penahan Banjir pada Akses Pintu Rumah Warga"
+          }
+        ],
+        summary:
+          "Riset eksperimental skala penuh (1:1) di saluran hidraulika laboratorium, pemodelan AutoCAD 2D & SketchUp 3D, serta uji aplikasi nyata sistem bak berangkai penahan banjir.",
+        tags: ["Uji Flume Skala 1:1", "AutoCAD & SketchUp 3D", "Analisis Geser & Piping", "Publikasi Ilmiah"],
+        challenge:
+          "Merancang konfigurasi bak berangkai penahan banjir skala 1:1 yang ekonomis, mudah dirakit, dan stabil menahan gaya geser, guling, rembesan celah (crossing), serta erosi dasar tanah lempung (piping).",
+        solution:
+          "Memodelkan skema konfigurasi modular di AutoCAD 2D & SketchUp 3D, menguji model fisik di atas media tanah lempung dengan pemberat 18 kg paving block + 30 liter air bersekat plastisin, serta memvalidasi pemasangan langsung di pintu hunian warga.",
+        impact:
+          "Menemukan konfigurasi modular paling stabil menahan luapan air (overtopping), menghasilkan publikasi ilmiah, dan mengantarkan kelulusan S1 Teknik Sipil dalam 3,5 tahun."
+      },
+      {
+        id: "proj-cad-qhse",
+        index: "04",
+        category: "research",
+        categoryLabel: "CAD Struktur & QHSE",
+        year: "JUN — AGU 2026",
+        title: "Studi AutoCAD 2D Rumah Tinggal 2 Lantai & 6× Sertifikasi QHSE ISO",
+        client: "Langen Teknik Satria & PT Inspirasi Duta Energi Abadi (IDEA)",
+        role: "Drafter Struktur AutoCAD 2D & Praktisi QHSE Tersertifikasi",
+        image: "assets/cert-autocad-main.jpg",
+        isDocumentGallery: true,
+        gallery: [
+          {
+            src: "assets/cert-autocad-main.jpg",
+            caption: "Sertifikat AutoCAD 2D — Studi Kasus Rumah Tinggal 2 Lantai (Langen Teknik Satria)"
+          },
+          {
+            src: "assets/cert-autocad-modules.jpg",
+            caption: "Materi Teknis AutoCAD 2D — Gambar Denah, Detail Struktur, Arsitektur & Layout Skala"
+          },
+          {
+            src: "assets/cert-qhse-iso9001.jpg",
+            caption: "QHSE 1/6 — ISO 9001 : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-iso14001.jpg",
+            caption: "QHSE 2/6 — ISO 14001 : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-iso45001.jpg",
+            caption: "QHSE 3/6 — ISO 45001 : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-iso31000.jpg",
+            caption: "QHSE 4/6 — ISO 31000 : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-loto.jpg",
+            caption: "QHSE 5/6 — Sertifikasi Lock Out Tag Out / LOTO (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
+          },
+          {
+            src: "assets/cert-qhse-hseplan.jpg",
+            caption: "QHSE 6/6 — Sertifikasi Penyusunan HSE Plan (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
+          }
+        ],
+        summary:
+          "Penggambaran detail struktur & arsitektur bangunan rumah tinggal 2 lantai menggunakan AutoCAD 2D yang dipadukan dengan 6 sertifikasi QHSE (ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan).",
+        tags: ["AutoCAD 2D Certified", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
+        challenge:
+          "Menyatukan ketelitian produksi gambar kerja struktur 2D dengan standar internasional Mutu, K3, Lingkungan, dan Manajemen Risiko di proyek konstruksi modern.",
+        solution:
+          "Menyelesaikan studi intensif detail struktur & layout skala rumah 2 lantai di Langen Teknik Satria serta pelatihan komprehensif 360 menit sistem manajemen QHSE multi-ISO, LOTO, dan HSE Plan di PT Inspirasi Duta Energi Abadi.",
+        impact:
+          "Mendukung langsung ketajaman verifikasi shop drawing, pemeriksaan keselamatan ijin pengecoran (pouring permit), dan sistem pengendalian dokumen di proyek jalan tol."
+      }
+    ],
+
+    education: [
+      {
+        period: "SEPTEMBER 2022 — MARET 2026",
+        degree: "Sarjana Teknik (S.T.) — Teknik Sipil",
+        institution: "Universitas Islam Sultan Agung (UNISSULA) — Semarang, Jawa Tengah",
+        detail:
+          "Lulus dalam 3,5 tahun. Fokus pada analisis teknis struktur, interpretasi gambar kerja AutoCAD, quantity checking, dan penelitian eksperimental bak berangkai penahan banjir skala 1:1.",
+        badge: "IPK: 3,26 / 4,00 · Lulus 3,5 Tahun"
+      },
+      {
+        period: "2019 — 2022",
+        degree: "Matematika dan Ilmu Pengetahuan Alam (MIPA)",
+        institution: "SMAN 1 Mojo — Jawa Timur",
+        detail:
+          "Fokus pada pembelajaran sains dasar, matematika terapan, dan pengembangan analisis logika.",
+        badge: "Nilai Rata-Rata: 86 / 100"
+      },
+      {
+        period: "2017 — 2019",
+        degree: "Program Akselerasi PDCI (Lulus Cepat 2 Tahun)",
+        institution: "MTsN 1 Blitar — Jawa Timur",
+        detail:
+          "Pengembangan akademik intensif, keaktifan organisasi siswa, dan pembentukan kedisiplinan.",
+        badge: "Nilai Rata-Rata: 87 / 100 · Akselerasi"
+      }
+    ],
+
+    certifications: [
+      {
+        id: "c-autocad",
+        cat: "eng",
+        year: "10 JUN 2026",
+        title: "AutoCAD 2D (Studi Kasus Rumah Tinggal 2 Lantai)",
+        issuer: "Langen Teknik Satria (Intensif 360 Menit)",
+        regNo: "Cert ID: 033/AUTOCAD-2D/LTS/VI/2026",
+        image: "assets/cert-autocad-main.jpg",
+        detail: "Gambar denah & detail struktur, gambar arsitektur, serta penskalaan layout gambar kerja."
+      },
+      {
+        id: "c-autocad-modules",
+        cat: "eng",
+        year: "10 JUN 2026",
+        title: "AutoCAD 2D — Daftar Materi & Transkrip Kompetensi",
+        issuer: "Langen Teknik Satria (LTS)",
+        regNo: "5 Modul Utama · Gambar Struktur & Arsitektur",
+        image: "assets/cert-autocad-modules.jpg",
+        detail: "Silabus resmi mencakup Draw/Modify, Detail Struktur, Denah Arsitektur, dan Layout Skala."
+      },
+      {
+        id: "c-iso9001",
+        cat: "qhse",
+        year: "22 AGU 2026",
+        title: "ISO 9001 — Quality Management System",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso9001.jpg",
+        detail: "Sertifikasi Sistem Manajemen Mutu pada pengawasan dan pelaksanaan konstruksi."
+      },
+      {
+        id: "c-iso14001",
+        cat: "qhse",
+        year: "22 AGU 2026",
+        title: "ISO 14001 — Environment Management System",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso14001.jpg",
+        detail: "Manajemen lingkungan proyek, pengendalian dampak, dan kepatuhan regulasi."
+      },
+      {
+        id: "c-iso45001",
+        cat: "qhse",
+        year: "22 AGU 2026",
+        title: "ISO 45001 — Safety Management System (K3/OHS)",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso45001.jpg",
+        detail: "Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) di lingkungan proyek."
+      },
+      {
+        id: "c-iso31000",
+        cat: "qhse",
+        year: "22 AGU 2026",
+        title: "ISO 31000 — Risk Management Standard",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-iso31000.jpg",
+        detail: "Identifikasi, analisis, dan mitigasi risiko teknis maupun operasional konstruksi."
+      },
+      {
+        id: "c-loto",
+        cat: "qhse",
+        year: "22 AGU 2026",
+        title: "Sertifikasi Lock Out Tag Out (LOTO)",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-loto.jpg",
+        detail: "Prosedur isolasi energi berbahaya dan keselamatan pengoperasian alat berat."
+      },
+      {
+        id: "c-hseplan",
+        cat: "qhse",
+        year: "22 AGU 2026",
+        title: "Sertifikasi Penyusunan HSE Plan",
+        issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
+        regNo: "Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026",
+        image: "assets/cert-qhse-hseplan.jpg",
+        detail: "Perumusan dokumen rencana K3L (HSE Plan) proyek konstruksi secara menyeluruh."
+      },
+      {
+        id: "c-kp",
+        cat: "eng",
+        year: "10 JUN 2025",
+        title: "Sertifikat Kelulusan Kerja Praktek (BSB City Semarang)",
+        issuer: "PT Silkar National — Semarang",
+        regNo: "Proyek Club House & Driving Range (10 Mar – 10 Jun 2025)",
+        image: "assets/cert-kp-silkar.jpg",
+        detail: "Disahkan langsung oleh Deputy Site Manager PT Silkar National, Didit Haryanto."
+      },
+      {
+        id: "c-semnas",
+        cat: "eng",
+        year: "24 OKT 2025",
+        title: "Seminar Nasional: Manajemen Proyek Infrastruktur",
+        issuer: "Fakultas Teknik UNISSULA",
+        regNo: "No. 776/A1/SA-T/X/2025",
+        image: "assets/cert-semnas-ft.jpg",
+        detail: "Mewujudkan Persaingan Sehat & Efisiensi Manajemen Proyek di Era Modernisasi Infrastruktur."
+      },
+      {
+        id: "c-cilad",
+        cat: "acad",
+        year: "16 FEB 2026",
+        title: "English Proficiency Test Score Report (Skor: 520)",
+        issuer: "CILAD — Universitas Islam Sultan Agung",
+        regNo: "Cert No: B4203/69/II/2026 (Berlaku s/d Feb 2028)",
+        image: "assets/cert-cilad-ept520.jpg",
+        detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
+      },
+      {
+        id: "c-titiknol",
+        cat: "acad",
+        year: "10 MEI 2026",
+        title: "English Starter Certificate (Nilai Akhir: B / Good)",
+        issuer: "Titik Nol English Course",
+        regNo: "No. 908/SERT-COMP.OF/TNEC/V/2026",
+        image: "assets/cert-titiknol-en.jpg",
+        detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
+      },
+      {
+        id: "c-tdia",
+        cat: "acad",
+        year: "FEB 2023",
+        title: "Teknologi Digital Informasi Akademik — TDIA (Nilai: A / Istimewa)",
+        issuer: "UPTSI — Universitas Islam Sultan Agung",
+        regNo: "No. 2883/UPTSI/IT/I/GANJIL/2022",
+        image: "assets/cert-tdia-unissula.jpg",
+        detail: "Lulus predikat Istimewa pada pengolahan lembar sebar teknis, dokumen, & TIK akademik."
+      },
+      {
+        id: "c-pesantren",
+        cat: "acad",
+        year: "16 JUL 2024",
+        title: "Sertifikat Program Pesantren Mahasiswa (Nilai: A)",
+        issuer: "LKPI — Universitas Islam Sultan Agung",
+        regNo: "SK Rektor No. 7852/E.1/SA/VIII/2022",
+        image: "assets/cert-pesantren-unissula.jpg",
+        detail: "Pembentukan kedisiplinan, integritas karakter, dan kepemimpinan akademik."
+      },
+      {
+        id: "c-quran",
+        cat: "acad",
+        year: "16 JUL 2024",
+        title: "Sertifikat Qur'an Learning Center (Nilai: AB)",
+        issuer: "LKPI — Universitas Islam Sultan Agung",
+        regNo: "SK Rektor No. 2176/A.3/SA/VII/1997",
+        image: "assets/cert-quran-unissula.jpg",
+        detail: "Program tutorial pembinaan dan evaluasi akademik mahasiswa UNISSULA."
+      }
+    ],
+
+    skills: [
+      {
+        index: "Software & BIM",
+        title: "Perangkat Lunak CAD, BIM, Struktur & Geospasial",
+        description:
+          "Penggambaran teknik, pemodelan BIM 3D, analisis struktur, penjadwalan proyek, dan pemetaan GPS lapangan.",
+        items: [
+          { name: "AutoCAD 2D & Civil 3D", level: "Mahir", percent: 95 },
+          { name: "Autodesk Revit 2023 & SketchUp 3D", level: "Mahir", percent: 89 },
+          { name: "ETABS & SAP2000 (Analisis Struktur)", level: "Mahir", percent: 86 },
+          { name: "MS Project, MS Office, Garmin BaseCamp & Google Earth Pro", level: "Mahir", percent: 94 }
+        ]
+      },
+      {
+        index: "Supervisi, QC & Kontrol Proyek",
+        title: "Supervisi, Quality Control & Pengendalian Proyek",
+        description:
+          "Verifikasi pelaksanaan konstruksi, QC beton & geoteknik, perhitungan volume opname, serta pemantauan Kurva-S.",
+        items: [
+          { name: "Supervisi Lapangan, QC & Pouring Permit", level: "Utama", percent: 96 },
+          { name: "Quantity Checking, Opname Volume & Estimasi RAB", level: "Utama", percent: 92 },
+          { name: "Pemantauan Kurva-S & Manajemen Proyek", level: "Utama", percent: 93 },
+          { name: "Document Control (SOP, Master List, Transmittal)", level: "Utama", percent: 94 }
+        ]
+      },
+      {
+        index: "Manajemen QHSE & Kepemimpinan",
+        title: "Sistem Manajemen QHSE ISO & Soft Skills",
+        description:
+          "Penerapan standar mutu, K3, lingkungan, dan manajemen risiko yang dipadukan dengan koordinasi tim lapangan.",
+        items: [
+          { name: "ISO 9001 (Mutu) & ISO 14001 (Lingkungan)", level: "Tersertifikasi", percent: 92 },
+          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Tersertifikasi", percent: 93 },
+          { name: "ISO 31000 (Manajemen Risiko) & Dokumentasi Teknis", level: "Tersertifikasi", percent: 90 },
+          { name: "Leadership, Problem Solving, Adaptability & Ketelitian", level: "Kuat", percent: 95 }
+        ]
+      }
+    ],
+
+    languages: [
+      {
+        name: "Bahasa Indonesia",
+        fluency: "Penutur Jati (Native)"
+      },
+      {
+        name: "Bahasa Inggris",
+        fluency: "Professional Working Proficiency (Skor EPT: 520)"
+      },
+      {
+        name: "Soft Skills Utama",
+        fluency: "Leadership · Problem Solving · Attention to Detail"
+      }
+    ],
+
+    socials: [
+      {
+        label: "LinkedIn",
+        handle: "linkedin.com/in/mmiftahuddinzuhri",
+        url: "https://www.linkedin.com/in/mmiftahuddinzuhri/"
+      },
+      {
+        label: "WhatsApp / Telepon",
+        handle: "+62 821-3276-6428",
+        url: "https://wa.me/6282132766428"
+      },
+      {
+        label: "Instagram",
+        handle: "@miiiftahh",
+        url: "https://instagram.com/miiiftahh"
+      },
+      {
+        label: "Unduh CV ATS Resmi (PDF)",
+        handle: "CV_ATS_ENGLISH.pdf",
+        url: "assets/CV_M_Miftahuddin_Zuhri.pdf"
+      }
+    ]
+  }
+};
+
+
+window.CAD_BLUEPRINT_SHEETS = [
+  { num: "01", group: "2d", src: "assets/cad-ta-01.jpg", en: "Sheet 01/12 — Series Retaining Basin Sketch: Scenarios 1, 2 & 3 on Clay Foundation (Scale 1:15)", id: "Lembar 01/12 — Sketsa Bak Berangkai Skenario 1, 2 & 3 di atas Tanah Lempung (Skala 1:15)" },
+  { num: "02", group: "2d", src: "assets/cad-ta-02.jpg", en: "Sheet 02/12 — Hydrostatic & Gravity Force Vector Diagram: Scenario 1 (Scale 1:15)", id: "Lembar 02/12 — Skema Gaya Hidrostatis & Berat Sendiri Bak Berangkai Skenario 1 (Skala 1:15)" },
+  { num: "03", group: "2d", src: "assets/cad-ta-03.jpg", en: "Sheet 03/12 — Structural Force & Overturning Moment Schema: Scenario 2 (Scale 1:15)", id: "Lembar 03/12 — Skema Gaya Geser & Momen Guling Bak Berangkai Skenario 2 (Skala 1:15)" },
+  { num: "04", group: "2d", src: "assets/cad-ta-04.jpg", en: "Sheet 04/12 — Tandem Series Force Distribution Schema: Scenario 3 (Scale 1:15)", id: "Lembar 04/12 — Skema Distribusi Gaya Konfigurasi Seri Skenario 3 (Skala 1:15)" },
+  { num: "05", group: "2d", src: "assets/cad-ta-05.jpg", en: "Sheet 05/12 — Cross-Sectional Dimensions (h = 0.3 m, b = 0.3 m) & Load Vectors (Scale 1:15)", id: "Lembar 05/12 — Detail Dimensi Penampang (h = 0,3 m, b = 0,3 m) & Vektor Beban (Skala 1:15)" },
+  { num: "06", group: "3d", src: "assets/cad-ta-06.jpg", en: "Sheet 06/12 — 3D Base Unit: Isometric, Top, Front, Rear, Left & Right Orthographic Views", id: "Lembar 06/12 — 3D Unit Dasar Bak Berangkai: Tampilan Isometri, Atas, Depan, Belakang & Samping" },
+  { num: "07", group: "3d", src: "assets/cad-ta-07.jpg", en: "Sheet 07/12 — 3D Modular Assembly Scenario 1 (Single-Tier Array Orthographic Views)", id: "Lembar 07/12 — 3D Susunan Modular Skenario 1 (1 Tingkat — Multi-Tampak)" },
+  { num: "08", group: "3d", src: "assets/cad-ta-08.jpg", en: "Sheet 08/12 — 3D Modular Assembly Scenario 2 (Double Vertical Stack Orthographic Views)", id: "Lembar 08/12 — 3D Susunan Modular Skenario 2 (Tumpukan Vertikal 2 Tingkat — Multi-Tampak)" },
+  { num: "09", group: "3d", src: "assets/cad-ta-09.jpg", en: "Sheet 09/12 — 3D Modular Assembly Scenario 3 (Front-Rear Tandem Series Views)", id: "Lembar 09/12 — 3D Susunan Modular Skenario 3 (Seri Depan-Belakang — Multi-Tampak)" },
+  { num: "10", group: "proc", src: "assets/cad-ta-10.jpg", en: "Sheet 10/12 — 3D Testing Procedure Steps 1 & 2: Clay Bed Preparation & Basin Placement", id: "Lembar 10/12 — 3D Prosedur Pengujian Langkah 1 (Alas Tanah Lempung) & Langkah 2 (Penyusunan Bak)" },
+  { num: "11", group: "proc", src: "assets/cad-ta-11.jpg", en: "Sheet 11/12 — 3D Testing Procedure Steps 3 & 4: Plasticine Joint Sealing & 18 kg Paving Ballast", id: "Lembar 11/12 — 3D Prosedur Pengujian Langkah 3 (Sekat Plastisin) & Langkah 4 (Air + Paving Block)" },
+  { num: "12", group: "proc", src: "assets/cad-ta-12.jpg", en: "Sheet 12/12 — 3D Testing Procedure Step 5: Incremental Hydraulic Flume Discharge Trial", id: "Lembar 12/12 — 3D Prosedur Pengujian Langkah 5 (Pengaliran Air Menuju Bak Berangkai di Flume)" }
+];
