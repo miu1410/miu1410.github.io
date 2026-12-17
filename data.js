@@ -294,7 +294,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
             caption: "01 / BSB City Club House & Driving Range Site Team & Structural Frame Execution"
           },
           {
-            src: "assets/cert-kp-silkar.jpg",
+            src: "assets/cert-kp-silkar.jpg?v=priv2",
             caption: "02 / Official Internship Completion Certificate — PT Silkar National (Mar – Jun 2025)"
           }
         ],
@@ -359,39 +359,39 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "2-Story Residential AutoCAD 2D Study & 6 QHSE & ISO Training Certificates",
         client: "Langen Teknik Satria & PT Inspirasi Duta Energi Abadi (IDEA)",
         role: "AutoCAD 2D & QHSE Management System Training",
-        image: "assets/cert-autocad-main.jpg",
+        image: "assets/cert-autocad-main.jpg?v=priv2",
         isDocumentGallery: true,
         gallery: [
           {
-            src: "assets/cert-autocad-main.jpg",
+            src: "assets/cert-autocad-main.jpg?v=priv2",
             caption: "AutoCAD 2D Training Certificate — 2-Story Residential Building Case Study (Langen Teknik Satria)"
           },
           {
-            src: "assets/cert-autocad-modules.jpg",
+            src: "assets/cert-autocad-modules.jpg?v=priv2",
             caption: "AutoCAD 2D Technical Syllabus — Structural Detailing, Architectural Plans & Layout Scaling"
           },
           {
-            src: "assets/cert-qhse-iso9001.jpg",
+            src: "assets/cert-qhse-iso9001.jpg?v=priv2",
             caption: "QHSE 1/6 — ISO 9001 Training Certificate : Quality Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-iso14001.jpg",
+            src: "assets/cert-qhse-iso14001.jpg?v=priv2",
             caption: "QHSE 2/6 — ISO 14001 Training Certificate : Environment Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-iso45001.jpg",
+            src: "assets/cert-qhse-iso45001.jpg?v=priv2",
             caption: "QHSE 3/6 — ISO 45001 Training Certificate : Safety Management System / K3 (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-iso31000.jpg",
+            src: "assets/cert-qhse-iso31000.jpg?v=priv2",
             caption: "QHSE 4/6 — ISO 31000 Training Certificate : Risk Management Standard (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-loto.jpg",
+            src: "assets/cert-qhse-loto.jpg?v=priv2",
             caption: "QHSE 5/6 — Lock Out Tag Out (LOTO) Safety Training Certificate (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-hseplan.jpg",
+            src: "assets/cert-qhse-hseplan.jpg?v=priv2",
             caption: "QHSE 6/6 — HSE Plan Formulation Training Certificate (Reg.No. 4272/•••/IDEA/2026)"
           }
         ],
@@ -442,7 +442,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "AutoCAD 2D (2-Story Residential Building Study)",
         issuer: "Langen Teknik Satria (360 Minutes Intensive)",
         regNo: "Cert ID: 033/•••/LTS/VI/2026 (Privacy Protected)",
-        image: "assets/cert-autocad-main.jpg",
+        image: "assets/cert-autocad-main.jpg?v=priv2",
         detail: "Structural detailing, architectural floor plans, fast modification, and scale layouting."
       },
       {
@@ -452,7 +452,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "AutoCAD 2D — Course Modules & Verification Transcript",
         issuer: "Langen Teknik Satria (LTS)",
         regNo: "5 Core Modules · Structural & Architectural Drafting",
-        image: "assets/cert-autocad-modules.jpg",
+        image: "assets/cert-autocad-modules.jpg?v=priv2",
         detail: "Verified syllabus covering Draw/Modify, Structural Details, Architectural Plans, and Scale Layouting."
       },
       {
@@ -462,7 +462,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 9001 — Quality Management System (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.A/2026 · Privacy Protected",
-        image: "assets/cert-qhse-iso9001.jpg",
+        image: "assets/cert-qhse-iso9001.jpg?v=priv2",
         detail: "Training certificate in Quality Management System principles for construction & engineering projects."
       },
       {
@@ -472,7 +472,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 14001 — Environment Management System (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.B/2026 · Privacy Protected",
-        image: "assets/cert-qhse-iso14001.jpg",
+        image: "assets/cert-qhse-iso14001.jpg?v=priv2",
         detail: "Training certificate in environmental compliance, waste control, and sustainable site supervision."
       },
       {
@@ -482,7 +482,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 45001 — Safety Management System / OHS (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.C/2026 · Privacy Protected",
-        image: "assets/cert-qhse-iso45001.jpg",
+        image: "assets/cert-qhse-iso45001.jpg?v=priv2",
         detail: "Training certificate in Occupational Health & Safety (K3) hazard prevention and field safety."
       },
       {
@@ -492,7 +492,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 31000 — Risk Management Standard (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.D/2026 · Privacy Protected",
-        image: "assets/cert-qhse-iso31000.jpg",
+        image: "assets/cert-qhse-iso31000.jpg?v=priv2",
         detail: "Training certificate in systematic construction risk identification, assessment, and mitigation."
       },
       {
@@ -502,7 +502,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Lock Out Tag Out (LOTO) Safety Training Certificate",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.E/2026 · Privacy Protected",
-        image: "assets/cert-qhse-loto.jpg",
+        image: "assets/cert-qhse-loto.jpg?v=priv2",
         detail: "Training certificate in hazardous energy isolation and heavy equipment operational safety protocols."
       },
       {
@@ -512,7 +512,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "HSE Plan Formulation Training Certificate",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.F/2026 · Privacy Protected",
-        image: "assets/cert-qhse-hseplan.jpg",
+        image: "assets/cert-qhse-hseplan.jpg?v=priv2",
         detail: "Training certificate in Health, Safety, and Environment (HSE) project plan preparation."
       },
       {
@@ -522,7 +522,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Civil Engineering Internship Certificate (BSB City)",
         issuer: "PT Silkar National — Semarang",
         regNo: "Club House & Driving Range Project (10 Mar – 10 Jun 2025)",
-        image: "assets/cert-kp-silkar.jpg",
+        image: "assets/cert-kp-silkar.jpg?v=priv2",
         detail: "Official completion certificate signed by Deputy Site Manager Didit Haryanto."
       },
       {
@@ -532,7 +532,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "National Seminar: Infrastructure Project Management",
         issuer: "Faculty of Engineering UNISSULA",
         regNo: "No. 776/•••/SA-T/X/2025",
-        image: "assets/cert-semnas-ft.jpg",
+        image: "assets/cert-semnas-ft.jpg?v=priv2",
         detail: "Healthy Competition & Efficiency in Project Management in Indonesia's Infrastructure Modernization Era."
       },
       {
@@ -542,7 +542,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "English Proficiency Test Score Report (Score: 520)",
         issuer: "CILAD — Sultan Agung Islamic University",
         regNo: "Cert No: B4203/•••/II/2026 (Valid until Feb 2028)",
-        image: "assets/cert-cilad-ept520.jpg",
+        image: "assets/cert-cilad-ept520.jpg?v=priv2",
         detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
       },
       {
@@ -552,7 +552,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "English Starter Certificate (Overall Grade: B / Good)",
         issuer: "Titik Nol English Course",
         regNo: "No. 908/•••/TNEC/V/2026",
-        image: "assets/cert-titiknol-en.jpg",
+        image: "assets/cert-titiknol-en.jpg?v=priv2",
         detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
       },
       {
@@ -562,7 +562,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Academic Digital Information Technology — TDIA (Grade: A / Istimewa)",
         issuer: "UPTSI — Sultan Agung Islamic University",
         regNo: "No. 2883/•••/UPTSI/2022 · Privacy Protected",
-        image: "assets/cert-tdia-unissula.jpg",
+        image: "assets/cert-tdia-unissula.jpg?v=priv2",
         detail: "Graduated with Cum Laude / Istimewa distinction in technical spreadsheets, documents, & ICT."
       },
       {
@@ -572,7 +572,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Sultan Agung Student Boarding Program (Grade: A)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
         regNo: "Official LKPI UNISSULA Program · Privacy Protected",
-        image: "assets/cert-pesantren-unissula.jpg",
+        image: "assets/cert-pesantren-unissula.jpg?v=priv2",
         detail: "Character building, discipline, and Islamic academic leadership program."
       },
       {
@@ -582,7 +582,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Qur'an Learning Center Tutorial Certificate (Grade: AB)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
         regNo: "Official LKPI UNISSULA Program · Privacy Protected",
-        image: "assets/cert-quran-unissula.jpg",
+        image: "assets/cert-quran-unissula.jpg?v=priv2",
         detail: "Completed university tutorial mentoring and practical worship evaluation."
       }
     ],
@@ -667,13 +667,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Portfolio Book — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv2",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Portfolio Book — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv2",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
@@ -974,7 +974,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
             caption: "01 / Tim Lapangan PT Silkar National pada Konstruksi Struktur Club House & Menara Driving Range BSB City"
           },
           {
-            src: "assets/cert-kp-silkar.jpg",
+            src: "assets/cert-kp-silkar.jpg?v=priv2",
             caption: "02 / Sertifikat Resmi Kelulusan Kerja Praktek — PT Silkar National (10 Maret – 10 Juni 2025)"
           }
         ],
@@ -1039,39 +1039,39 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Studi AutoCAD 2D Rumah Tinggal 2 Lantai & 6 Sertifikat Pelatihan QHSE & ISO",
         client: "Langen Teknik Satria & PT Inspirasi Duta Energi Abadi (IDEA)",
         role: "Pelatihan AutoCAD 2D & Sistem Manajemen QHSE",
-        image: "assets/cert-autocad-main.jpg",
+        image: "assets/cert-autocad-main.jpg?v=priv2",
         isDocumentGallery: true,
         gallery: [
           {
-            src: "assets/cert-autocad-main.jpg",
+            src: "assets/cert-autocad-main.jpg?v=priv2",
             caption: "Sertifikat Pelatihan AutoCAD 2D — Studi Kasus Rumah Tinggal 2 Lantai (Langen Teknik Satria)"
           },
           {
-            src: "assets/cert-autocad-modules.jpg",
+            src: "assets/cert-autocad-modules.jpg?v=priv2",
             caption: "Materi Teknis AutoCAD 2D — Gambar Denah, Detail Struktur, Arsitektur & Layout Skala"
           },
           {
-            src: "assets/cert-qhse-iso9001.jpg",
+            src: "assets/cert-qhse-iso9001.jpg?v=priv2",
             caption: "QHSE 1/6 — Sertifikat Pelatihan ISO 9001 : Quality Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-iso14001.jpg",
+            src: "assets/cert-qhse-iso14001.jpg?v=priv2",
             caption: "QHSE 2/6 — Sertifikat Pelatihan ISO 14001 : Environment Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-iso45001.jpg",
+            src: "assets/cert-qhse-iso45001.jpg?v=priv2",
             caption: "QHSE 3/6 — Sertifikat Pelatihan ISO 45001 : Safety Management System / K3 (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-iso31000.jpg",
+            src: "assets/cert-qhse-iso31000.jpg?v=priv2",
             caption: "QHSE 4/6 — Sertifikat Pelatihan ISO 31000 : Risk Management Standard (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-loto.jpg",
+            src: "assets/cert-qhse-loto.jpg?v=priv2",
             caption: "QHSE 5/6 — Sertifikat Pelatihan Lock Out Tag Out / LOTO (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
-            src: "assets/cert-qhse-hseplan.jpg",
+            src: "assets/cert-qhse-hseplan.jpg?v=priv2",
             caption: "QHSE 6/6 — Sertifikat Pelatihan Penyusunan HSE Plan (Reg.No. 4272/•••/IDEA/2026)"
           }
         ],
@@ -1122,7 +1122,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "AutoCAD 2D (Studi Kasus Rumah Tinggal 2 Lantai)",
         issuer: "Langen Teknik Satria (Intensif 360 Menit)",
         regNo: "Cert ID: 033/•••/LTS/VI/2026 (Data Privasi Dilindungi)",
-        image: "assets/cert-autocad-main.jpg",
+        image: "assets/cert-autocad-main.jpg?v=priv2",
         detail: "Gambar denah & detail struktur, gambar arsitektur, serta penskalaan layout gambar kerja."
       },
       {
@@ -1132,7 +1132,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "AutoCAD 2D — Daftar Materi & Transkrip Kompetensi",
         issuer: "Langen Teknik Satria (LTS)",
         regNo: "5 Modul Utama · Gambar Struktur & Arsitektur",
-        image: "assets/cert-autocad-modules.jpg",
+        image: "assets/cert-autocad-modules.jpg?v=priv2",
         detail: "Silabus resmi mencakup Draw/Modify, Detail Struktur, Denah Arsitektur, dan Layout Skala."
       },
       {
@@ -1142,7 +1142,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 9001 — Quality Management System (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.A/2026 · Privasi Dilindungi",
-        image: "assets/cert-qhse-iso9001.jpg",
+        image: "assets/cert-qhse-iso9001.jpg?v=priv2",
         detail: "Sertifikat pelatihan Sistem Manajemen Mutu pada pengawasan dan pelaksanaan konstruksi."
       },
       {
@@ -1152,7 +1152,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 14001 — Environment Management System (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.B/2026 · Privasi Dilindungi",
-        image: "assets/cert-qhse-iso14001.jpg",
+        image: "assets/cert-qhse-iso14001.jpg?v=priv2",
         detail: "Sertifikat pelatihan manajemen lingkungan proyek, pengendalian dampak, dan kepatuhan K3L."
       },
       {
@@ -1162,7 +1162,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 45001 — Safety Management System / K3 (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.C/2026 · Privasi Dilindungi",
-        image: "assets/cert-qhse-iso45001.jpg",
+        image: "assets/cert-qhse-iso45001.jpg?v=priv2",
         detail: "Sertifikat pelatihan Sistem Manajemen Keselamatan dan Kesehatan Kerja (K3) di proyek."
       },
       {
@@ -1172,7 +1172,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "ISO 31000 — Risk Management Standard (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.D/2026 · Privasi Dilindungi",
-        image: "assets/cert-qhse-iso31000.jpg",
+        image: "assets/cert-qhse-iso31000.jpg?v=priv2",
         detail: "Sertifikat pelatihan identifikasi, analisis, dan mitigasi risiko teknis konstruksi."
       },
       {
@@ -1182,7 +1182,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Sertifikat Pelatihan Lock Out Tag Out (LOTO)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.E/2026 · Privasi Dilindungi",
-        image: "assets/cert-qhse-loto.jpg",
+        image: "assets/cert-qhse-loto.jpg?v=priv2",
         detail: "Sertifikat pelatihan prosedur isolasi energi berbahaya dan keselamatan pengoperasian alat."
       },
       {
@@ -1192,7 +1192,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Sertifikat Pelatihan Penyusunan HSE Plan",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
         regNo: "Reg.No. 4272/•••/QMS.F/2026 · Privasi Dilindungi",
-        image: "assets/cert-qhse-hseplan.jpg",
+        image: "assets/cert-qhse-hseplan.jpg?v=priv2",
         detail: "Sertifikat pelatihan perumusan dokumen rencana K3L (HSE Plan) proyek konstruksi."
       },
       {
@@ -1202,7 +1202,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Sertifikat Kelulusan Kerja Praktek (BSB City Semarang)",
         issuer: "PT Silkar National — Semarang",
         regNo: "Proyek Club House & Driving Range (10 Mar – 10 Jun 2025)",
-        image: "assets/cert-kp-silkar.jpg",
+        image: "assets/cert-kp-silkar.jpg?v=priv2",
         detail: "Disahkan langsung oleh Deputy Site Manager PT Silkar National, Didit Haryanto."
       },
       {
@@ -1212,7 +1212,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Seminar Nasional: Manajemen Proyek Infrastruktur",
         issuer: "Fakultas Teknik UNISSULA",
         regNo: "No. 776/•••/SA-T/X/2025",
-        image: "assets/cert-semnas-ft.jpg",
+        image: "assets/cert-semnas-ft.jpg?v=priv2",
         detail: "Mewujudkan Persaingan Sehat & Efisiensi Manajemen Proyek di Era Modernisasi Infrastruktur."
       },
       {
@@ -1222,7 +1222,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "English Proficiency Test Score Report (Skor: 520)",
         issuer: "CILAD — Universitas Islam Sultan Agung",
         regNo: "Cert No: B4203/•••/II/2026 (Berlaku s/d Feb 2028)",
-        image: "assets/cert-cilad-ept520.jpg",
+        image: "assets/cert-cilad-ept520.jpg?v=priv2",
         detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
       },
       {
@@ -1232,7 +1232,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "English Starter Certificate (Nilai Akhir: B / Good)",
         issuer: "Titik Nol English Course",
         regNo: "No. 908/•••/TNEC/V/2026",
-        image: "assets/cert-titiknol-en.jpg",
+        image: "assets/cert-titiknol-en.jpg?v=priv2",
         detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
       },
       {
@@ -1242,7 +1242,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Teknologi Digital Informasi Akademik — TDIA (Nilai: A / Istimewa)",
         issuer: "UPTSI — Universitas Islam Sultan Agung",
         regNo: "No. 2883/•••/UPTSI/2022 · Privasi Dilindungi",
-        image: "assets/cert-tdia-unissula.jpg",
+        image: "assets/cert-tdia-unissula.jpg?v=priv2",
         detail: "Lulus predikat Istimewa pada pengolahan lembar sebar teknis, dokumen, & TIK akademik."
       },
       {
@@ -1252,7 +1252,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Sertifikat Program Pesantren Mahasiswa (Nilai: A)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
         regNo: "Program Resmi LKPI UNISSULA · Privasi Dilindungi",
-        image: "assets/cert-pesantren-unissula.jpg",
+        image: "assets/cert-pesantren-unissula.jpg?v=priv2",
         detail: "Pembentukan kedisiplinan, integritas karakter, dan kepemimpinan akademik."
       },
       {
@@ -1262,7 +1262,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         title: "Sertifikat Qur'an Learning Center (Nilai: AB)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
         regNo: "Program Resmi LKPI UNISSULA · Privasi Dilindungi",
-        image: "assets/cert-quran-unissula.jpg",
+        image: "assets/cert-quran-unissula.jpg?v=priv2",
         detail: "Program tutorial pembinaan dan evaluasi akademik mahasiswa UNISSULA."
       }
     ],
@@ -1347,13 +1347,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Buku Portofolio — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv2",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Buku Portofolio — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv2",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {

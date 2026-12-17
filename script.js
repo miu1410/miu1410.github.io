@@ -103,8 +103,8 @@
 
     const portfolioHref =
       currentLang === "en"
-        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
-        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf";
+        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv2"
+        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv2";
     const portfolioDl =
       currentLang === "en"
         ? "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
@@ -564,7 +564,7 @@
   function renderSocials(data) {
     document.getElementById("social-links-list").innerHTML = data.socials
       .map((s, idx) => {
-        const isDownload = s.url.endsWith(".pdf");
+        const isDownload = /\.pdf(\?|$)/i.test(s.url);
         const dlName = s.downloadName || "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf";
         const attrs = isDownload
           ? `download="${escapeHtml(dlName)}"`
@@ -682,6 +682,14 @@
     document.getElementById("lightbox-counter").textContent = `${lightboxIdx + 1} / ${len}`;
     document.getElementById("lightbox-project-name").textContent = slide.title || lightboxTitle;
     document.getElementById("lightbox-caption").textContent = slide.caption;
+
+    const dlBtn = document.getElementById("lightbox-download-btn");
+    if (dlBtn) {
+      dlBtn.setAttribute("href", slide.src);
+      const cleanName = slide.src.split("?")[0].split("/").pop() || "certificate-protected.jpg";
+      dlBtn.setAttribute("download", cleanName);
+      dlBtn.textContent = currentLang === "en" ? "↓ Save" : "↓ Unduh";
+    }
 
     document.getElementById("lightbox-prev-btn").style.display = len > 1 ? "inline-flex" : "none";
     document.getElementById("lightbox-next-btn").style.display = len > 1 ? "inline-flex" : "none";
