@@ -112,9 +112,12 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         "Field supervision, geotechnical quality control, &amp; infrastructure engineering.",
       summary:
         "Bachelor of Engineering in Civil Engineering from Sultan Agung Islamic University (GPA 3.26/4.00; completed in 3.5 years), currently serving as a Junior Engineer at PT Geo-Fondasi Multi Konsultan. Experienced in field supervision and Quality Control (QC) for toll road landslide mitigation projects—covering spun pile foundations, sheet piles, capping beams, gabion structures, and subdrain systems—alongside earthwork volume measurement, S-Curve progress tracking, project document control, and QHSE Management System training (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan). Familiar with AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, and MS Project, supported by final project research in flood control structures.",
-      location: "Blitar, East Java · Currently in Semarang, Central Java",
-      educationShort: "B.Eng (S.T.) Civil Engineering — UNISSULA (3.5 Yrs · GPA 3.26)",
-      availability: "6 QHSE & ISO Training Certificates (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan)",
+      location: "Blitar, East Java",
+      locationSub: "Currently in Semarang, Central Java",
+      educationShort: "Civil Engineering (S.T.) — UNISSULA",
+      educationSub: "Completed in 3.5 Years · GPA 3.26 / 4.00",
+      availability: "6 QHSE & ISO Training Certificates",
+      availabilitySub: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
       email: "mmiftahuddinzuhri@gmail.com",
       phone: "+62 821-3276-6428",
       heroImage: "assets/real-hero-portrait.jpg",
@@ -126,7 +129,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
     metrics: [
       {
         number: "3.5 Yrs",
-        label: "Completed B.Eng (S.T.) in Civil Engineering at UNISSULA (GPA 3.26/4.00)"
+        label: "Completed Civil Engineering (S.T.) at UNISSULA (GPA 3.26/4.00)"
       },
       {
         number: "KM 409–410",
@@ -345,7 +348,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         solution:
           "Modeled single-tier, vertical-stacked, and tandem configurations in AutoCAD 2D & SketchUp 3D; tested physical modules on a compacted clay flume bed loaded with 6 paving blocks (18 kg) and 30L water ballast sealed with plasticine; and validated real-world installation across residential house doorways.",
         impact:
-          "Identified the optimal stable modular configuration against flood overtopping, resulting in published scientific research and accelerated 3.5-year B.Eng graduation."
+          "Identified the optimal stable modular configuration against flood overtopping, resulting in published scientific research and 3.5-year Civil Engineering (S.T.) graduation."
       },
       {
         id: "proj-cad-qhse",
@@ -369,27 +372,27 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-qhse-iso9001.jpg",
-            caption: "QHSE 1/6 — ISO 9001 Training Certificate : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
+            caption: "QHSE 1/6 — ISO 9001 Training Certificate : Quality Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso14001.jpg",
-            caption: "QHSE 2/6 — ISO 14001 Training Certificate : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
+            caption: "QHSE 2/6 — ISO 14001 Training Certificate : Environment Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso45001.jpg",
-            caption: "QHSE 3/6 — ISO 45001 Training Certificate : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
+            caption: "QHSE 3/6 — ISO 45001 Training Certificate : Safety Management System / K3 (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso31000.jpg",
-            caption: "QHSE 4/6 — ISO 31000 Training Certificate : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
+            caption: "QHSE 4/6 — ISO 31000 Training Certificate : Risk Management Standard (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-loto.jpg",
-            caption: "QHSE 5/6 — Lock Out Tag Out (LOTO) Safety Training Certificate (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
+            caption: "QHSE 5/6 — Lock Out Tag Out (LOTO) Safety Training Certificate (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-hseplan.jpg",
-            caption: "QHSE 6/6 — HSE Plan Formulation Training Certificate (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
+            caption: "QHSE 6/6 — HSE Plan Formulation Training Certificate (Reg.No. 4272/•••/IDEA/2026)"
           }
         ],
         summary:
@@ -438,7 +441,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "10 JUN 2026",
         title: "AutoCAD 2D (2-Story Residential Building Study)",
         issuer: "Langen Teknik Satria (360 Minutes Intensive)",
-        regNo: "Cert ID: 033/AUTOCAD-2D/LTS/VI/2026",
+        regNo: "Cert ID: 033/•••/LTS/VI/2026 (Privacy Protected)",
         image: "assets/cert-autocad-main.jpg",
         detail: "Structural detailing, architectural floor plans, fast modification, and scale layouting."
       },
@@ -458,7 +461,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AUG 2026",
         title: "ISO 9001 — Quality Management System (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.A/2026 · Privacy Protected",
         image: "assets/cert-qhse-iso9001.jpg",
         detail: "Training certificate in Quality Management System principles for construction & engineering projects."
       },
@@ -468,7 +471,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AUG 2026",
         title: "ISO 14001 — Environment Management System (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.B/2026 · Privacy Protected",
         image: "assets/cert-qhse-iso14001.jpg",
         detail: "Training certificate in environmental compliance, waste control, and sustainable site supervision."
       },
@@ -478,7 +481,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AUG 2026",
         title: "ISO 45001 — Safety Management System / OHS (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.C/2026 · Privacy Protected",
         image: "assets/cert-qhse-iso45001.jpg",
         detail: "Training certificate in Occupational Health & Safety (K3) hazard prevention and field safety."
       },
@@ -488,7 +491,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AUG 2026",
         title: "ISO 31000 — Risk Management Standard (Training)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.D/2026 · Privacy Protected",
         image: "assets/cert-qhse-iso31000.jpg",
         detail: "Training certificate in systematic construction risk identification, assessment, and mitigation."
       },
@@ -498,7 +501,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AUG 2026",
         title: "Lock Out Tag Out (LOTO) Safety Training Certificate",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.E/2026 · Privacy Protected",
         image: "assets/cert-qhse-loto.jpg",
         detail: "Training certificate in hazardous energy isolation and heavy equipment operational safety protocols."
       },
@@ -508,7 +511,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AUG 2026",
         title: "HSE Plan Formulation Training Certificate",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.F/2026 · Privacy Protected",
         image: "assets/cert-qhse-hseplan.jpg",
         detail: "Training certificate in Health, Safety, and Environment (HSE) project plan preparation."
       },
@@ -528,7 +531,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "24 OCT 2025",
         title: "National Seminar: Infrastructure Project Management",
         issuer: "Faculty of Engineering UNISSULA",
-        regNo: "No. 776/A1/SA-T/X/2025",
+        regNo: "No. 776/•••/SA-T/X/2025",
         image: "assets/cert-semnas-ft.jpg",
         detail: "Healthy Competition & Efficiency in Project Management in Indonesia's Infrastructure Modernization Era."
       },
@@ -538,7 +541,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "16 FEB 2026",
         title: "English Proficiency Test Score Report (Score: 520)",
         issuer: "CILAD — Sultan Agung Islamic University",
-        regNo: "Cert No: B4203/69/II/2026 (Valid until Feb 2028)",
+        regNo: "Cert No: B4203/•••/II/2026 (Valid until Feb 2028)",
         image: "assets/cert-cilad-ept520.jpg",
         detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
       },
@@ -548,7 +551,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "10 MAY 2026",
         title: "English Starter Certificate (Overall Grade: B / Good)",
         issuer: "Titik Nol English Course",
-        regNo: "No. 908/SERT-COMP.OF/TNEC/V/2026",
+        regNo: "No. 908/•••/TNEC/V/2026",
         image: "assets/cert-titiknol-en.jpg",
         detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
       },
@@ -558,7 +561,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "FEB 2023",
         title: "Academic Digital Information Technology — TDIA (Grade: A / Istimewa)",
         issuer: "UPTSI — Sultan Agung Islamic University",
-        regNo: "No. 2883/UPTSI/IT/I/GANJIL/2022",
+        regNo: "No. 2883/•••/UPTSI/2022 · Privacy Protected",
         image: "assets/cert-tdia-unissula.jpg",
         detail: "Graduated with Cum Laude / Istimewa distinction in technical spreadsheets, documents, & ICT."
       },
@@ -568,7 +571,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "16 JUL 2024",
         title: "Sultan Agung Student Boarding Program (Grade: A)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
-        regNo: "SK Rektor No. 7852/E.1/SA/VIII/2022",
+        regNo: "Official LKPI UNISSULA Program · Privacy Protected",
         image: "assets/cert-pesantren-unissula.jpg",
         detail: "Character building, discipline, and Islamic academic leadership program."
       },
@@ -578,7 +581,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "16 JUL 2024",
         title: "Qur'an Learning Center Tutorial Certificate (Grade: AB)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
-        regNo: "SK Rektor No. 2176/A.3/SA/VII/1997",
+        regNo: "Official LKPI UNISSULA Program · Privacy Protected",
         image: "assets/cert-quran-unissula.jpg",
         detail: "Completed university tutorial mentoring and practical worship evaluation."
       }
@@ -789,9 +792,12 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         "Supervisi lapangan, kendali mutu geoteknik, &amp; rekayasa infrastruktur.",
       summary:
         "Sarjana Teknik Sipil (S.T.) dari Universitas Islam Sultan Agung (IPK 3,26/4,00; lulus dalam 3,5 tahun), saat ini bertugas sebagai Junior Engineer di PT Geo-Fondasi Multi Konsultan. Berpengalaman dalam supervisi lapangan dan Quality Control (QC) proyek mitigasi longsor jalan tol—mencakup pondasi spun pile, sheet pile, capping beam, struktur bronjong (gabion), dan sistem subdrain—serta pengukuran volume galian-timbunan (opname), pemantauan progres Kurva-S, pengendalian dokumen proyek, dan pelatihan Sistem Manajemen QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan). Mampu menggunakan AutoCAD 2D, Civil 3D, Autodesk Revit 2023, ETABS, SAP2000, dan MS Project, didukung penelitian tugas akhir pada struktur pengendali banjir.",
-      location: "Blitar, Jawa Timur · Domisili Semarang, Jawa Tengah",
-      educationShort: "S.T. Teknik Sipil — UNISSULA (Lulus 3,5 Tahun · IPK 3,26)",
-      availability: "6 Sertifikat Pelatihan QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO, HSE Plan)",
+      location: "Blitar, Jawa Timur",
+      locationSub: "Domisili Semarang, Jawa Tengah",
+      educationShort: "S.T. Teknik Sipil — UNISSULA",
+      educationSub: "Lulus 3,5 Tahun · IPK 3,26 / 4,00",
+      availability: "6 Sertifikat Pelatihan QHSE & ISO",
+      availabilitySub: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
       email: "mmiftahuddinzuhri@gmail.com",
       phone: "+62 821-3276-6428",
       heroImage: "assets/real-hero-portrait.jpg",
@@ -1046,27 +1052,27 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-qhse-iso9001.jpg",
-            caption: "QHSE 1/6 — Sertifikat Pelatihan ISO 9001 : Quality Management System (Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026)"
+            caption: "QHSE 1/6 — Sertifikat Pelatihan ISO 9001 : Quality Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso14001.jpg",
-            caption: "QHSE 2/6 — Sertifikat Pelatihan ISO 14001 : Environment Management System (Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026)"
+            caption: "QHSE 2/6 — Sertifikat Pelatihan ISO 14001 : Environment Management System (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso45001.jpg",
-            caption: "QHSE 3/6 — Sertifikat Pelatihan ISO 45001 : Safety Management System / K3 (Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026)"
+            caption: "QHSE 3/6 — Sertifikat Pelatihan ISO 45001 : Safety Management System / K3 (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso31000.jpg",
-            caption: "QHSE 4/6 — Sertifikat Pelatihan ISO 31000 : Risk Management Standard (Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026)"
+            caption: "QHSE 4/6 — Sertifikat Pelatihan ISO 31000 : Risk Management Standard (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-loto.jpg",
-            caption: "QHSE 5/6 — Sertifikat Pelatihan Lock Out Tag Out / LOTO (Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026)"
+            caption: "QHSE 5/6 — Sertifikat Pelatihan Lock Out Tag Out / LOTO (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-hseplan.jpg",
-            caption: "QHSE 6/6 — Sertifikat Pelatihan Penyusunan HSE Plan (Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026)"
+            caption: "QHSE 6/6 — Sertifikat Pelatihan Penyusunan HSE Plan (Reg.No. 4272/•••/IDEA/2026)"
           }
         ],
         summary:
@@ -1115,7 +1121,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "10 JUN 2026",
         title: "AutoCAD 2D (Studi Kasus Rumah Tinggal 2 Lantai)",
         issuer: "Langen Teknik Satria (Intensif 360 Menit)",
-        regNo: "Cert ID: 033/AUTOCAD-2D/LTS/VI/2026",
+        regNo: "Cert ID: 033/•••/LTS/VI/2026 (Data Privasi Dilindungi)",
         image: "assets/cert-autocad-main.jpg",
         detail: "Gambar denah & detail struktur, gambar arsitektur, serta penskalaan layout gambar kerja."
       },
@@ -1135,7 +1141,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AGU 2026",
         title: "ISO 9001 — Quality Management System (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.A.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.A/2026 · Privasi Dilindungi",
         image: "assets/cert-qhse-iso9001.jpg",
         detail: "Sertifikat pelatihan Sistem Manajemen Mutu pada pengawasan dan pelaksanaan konstruksi."
       },
@@ -1145,7 +1151,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AGU 2026",
         title: "ISO 14001 — Environment Management System (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.B.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.B/2026 · Privasi Dilindungi",
         image: "assets/cert-qhse-iso14001.jpg",
         detail: "Sertifikat pelatihan manajemen lingkungan proyek, pengendalian dampak, dan kepatuhan K3L."
       },
@@ -1155,7 +1161,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AGU 2026",
         title: "ISO 45001 — Safety Management System / K3 (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.C.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.C/2026 · Privasi Dilindungi",
         image: "assets/cert-qhse-iso45001.jpg",
         detail: "Sertifikat pelatihan Sistem Manajemen Keselamatan dan Kesehatan Kerja (K3) di proyek."
       },
@@ -1165,7 +1171,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AGU 2026",
         title: "ISO 31000 — Risk Management Standard (Pelatihan)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.D.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.D/2026 · Privasi Dilindungi",
         image: "assets/cert-qhse-iso31000.jpg",
         detail: "Sertifikat pelatihan identifikasi, analisis, dan mitigasi risiko teknis konstruksi."
       },
@@ -1175,7 +1181,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AGU 2026",
         title: "Sertifikat Pelatihan Lock Out Tag Out (LOTO)",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.E.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.E/2026 · Privasi Dilindungi",
         image: "assets/cert-qhse-loto.jpg",
         detail: "Sertifikat pelatihan prosedur isolasi energi berbahaya dan keselamatan pengoperasian alat."
       },
@@ -1185,7 +1191,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "22 AGU 2026",
         title: "Sertifikat Pelatihan Penyusunan HSE Plan",
         issuer: "PT Inspirasi Duta Energi Abadi (PJK3)",
-        regNo: "Reg.No. 4272/89/QMS.F.PJK3.IDEA/2026",
+        regNo: "Reg.No. 4272/•••/QMS.F/2026 · Privasi Dilindungi",
         image: "assets/cert-qhse-hseplan.jpg",
         detail: "Sertifikat pelatihan perumusan dokumen rencana K3L (HSE Plan) proyek konstruksi."
       },
@@ -1205,7 +1211,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "24 OKT 2025",
         title: "Seminar Nasional: Manajemen Proyek Infrastruktur",
         issuer: "Fakultas Teknik UNISSULA",
-        regNo: "No. 776/A1/SA-T/X/2025",
+        regNo: "No. 776/•••/SA-T/X/2025",
         image: "assets/cert-semnas-ft.jpg",
         detail: "Mewujudkan Persaingan Sehat & Efisiensi Manajemen Proyek di Era Modernisasi Infrastruktur."
       },
@@ -1215,7 +1221,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "16 FEB 2026",
         title: "English Proficiency Test Score Report (Skor: 520)",
         issuer: "CILAD — Universitas Islam Sultan Agung",
-        regNo: "Cert No: B4203/69/II/2026 (Berlaku s/d Feb 2028)",
+        regNo: "Cert No: B4203/•••/II/2026 (Berlaku s/d Feb 2028)",
         image: "assets/cert-cilad-ept520.jpg",
         detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
       },
@@ -1225,7 +1231,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "10 MEI 2026",
         title: "English Starter Certificate (Nilai Akhir: B / Good)",
         issuer: "Titik Nol English Course",
-        regNo: "No. 908/SERT-COMP.OF/TNEC/V/2026",
+        regNo: "No. 908/•••/TNEC/V/2026",
         image: "assets/cert-titiknol-en.jpg",
         detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
       },
@@ -1235,7 +1241,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "FEB 2023",
         title: "Teknologi Digital Informasi Akademik — TDIA (Nilai: A / Istimewa)",
         issuer: "UPTSI — Universitas Islam Sultan Agung",
-        regNo: "No. 2883/UPTSI/IT/I/GANJIL/2022",
+        regNo: "No. 2883/•••/UPTSI/2022 · Privasi Dilindungi",
         image: "assets/cert-tdia-unissula.jpg",
         detail: "Lulus predikat Istimewa pada pengolahan lembar sebar teknis, dokumen, & TIK akademik."
       },
@@ -1245,7 +1251,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "16 JUL 2024",
         title: "Sertifikat Program Pesantren Mahasiswa (Nilai: A)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
-        regNo: "SK Rektor No. 7852/E.1/SA/VIII/2022",
+        regNo: "Program Resmi LKPI UNISSULA · Privasi Dilindungi",
         image: "assets/cert-pesantren-unissula.jpg",
         detail: "Pembentukan kedisiplinan, integritas karakter, dan kepemimpinan akademik."
       },
@@ -1255,7 +1261,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "16 JUL 2024",
         title: "Sertifikat Qur'an Learning Center (Nilai: AB)",
         issuer: "LKPI — Universitas Islam Sultan Agung",
-        regNo: "SK Rektor No. 2176/A.3/SA/VII/1997",
+        regNo: "Program Resmi LKPI UNISSULA · Privasi Dilindungi",
         image: "assets/cert-quran-unissula.jpg",
         detail: "Program tutorial pembinaan dan evaluasi akademik mahasiswa UNISSULA."
       }

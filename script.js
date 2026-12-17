@@ -151,10 +151,18 @@
     document.getElementById("meta-label-edu").textContent = ui.metaLabels.education;
     document.getElementById("meta-label-qhse").textContent = ui.metaLabels.qhse;
 
-    document.getElementById("meta-name-role").textContent = `${p.name}, S.T. · ${p.role}`;
-    document.getElementById("meta-location").textContent = p.location;
-    document.getElementById("meta-education").textContent = p.educationShort;
-    document.getElementById("meta-availability").textContent = p.availability;
+    document.getElementById("meta-name-role").innerHTML =
+      `<span class="meta-stack-primary">${escapeHtml(p.name)}, S.T.</span>` +
+      `<span class="meta-stack-sub">${escapeHtml(p.role)}</span>`;
+    document.getElementById("meta-location").innerHTML = p.locationSub
+      ? `<span class="meta-stack-primary">${escapeHtml(p.location)}</span><span class="meta-stack-sub">${escapeHtml(p.locationSub)}</span>`
+      : escapeHtml(p.location);
+    document.getElementById("meta-education").innerHTML = p.educationSub
+      ? `<span class="meta-stack-primary">${escapeHtml(p.educationShort)}</span><span class="meta-stack-sub">${escapeHtml(p.educationSub)}</span>`
+      : escapeHtml(p.educationShort);
+    document.getElementById("meta-availability").innerHTML = p.availabilitySub
+      ? `<span class="meta-stack-primary">${escapeHtml(p.availability)}</span><span class="meta-stack-sub">${escapeHtml(p.availabilitySub)}</span>`
+      : escapeHtml(p.availability);
 
     document.getElementById("hero-caption-left").textContent = p.heroCaptionLeft;
     document.getElementById("hero-caption-right").textContent = p.heroCaptionRight;
@@ -185,8 +193,8 @@
         : "Eksplorasi Interaktif Blueprint AutoCAD & 3D — Bak Berangkai Penahan Banjir";
     document.getElementById("cad-subtitle").textContent =
       currentLang === "en"
-        ? "Drawn by M. Miftahuddin Zuhri (NIM 30.2022.00.148) · Approved by Prof. Dr. H. Slamet Imam Wahyudi, DEA — Civil Engineering UNISSULA"
-        : "Digambar oleh M. Miftahuddin Zuhri (NIM 30.2022.00.148) · Disetujui oleh Prof. Dr. H. Slamet Imam Wahyudi, DEA — Teknik Sipil UNISSULA";
+        ? "Drawn by M. Miftahuddin Zuhri · Approved by Prof. Dr. H. Slamet Imam Wahyudi, DEA — Civil Engineering UNISSULA"
+        : "Digambar oleh M. Miftahuddin Zuhri · Disetujui oleh Prof. Dr. H. Slamet Imam Wahyudi, DEA — Teknik Sipil UNISSULA";
     const cadDl = document.getElementById("cad-download-label");
     if (cadDl) {
       cadDl.textContent =
@@ -233,7 +241,8 @@
     document.getElementById("skill-section-title").innerHTML = ui.skillSection.titleHtml;
     document.getElementById("skill-section-subtitle").textContent = ui.skillSection.subtitle;
     document.getElementById("lang-strip-label").textContent = ui.skillSection.langLabel;
-    document.getElementById("lang-strip-note").textContent = ui.skillSection.langNote;
+    const langStripNote = document.getElementById("lang-strip-note");
+    if (langStripNote) langStripNote.textContent = "";
 
     document.getElementById("contact-section-index").textContent = ui.contactSection.index;
     document.getElementById("contact-section-title").innerHTML = ui.contactSection.titleHtml;
