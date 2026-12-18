@@ -669,13 +669,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Official ATS CV — English",
         handle: "CV_ATS_ENGLISH.pdf",
-        url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf?v=ats2",
+        url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf?v=ats3",
         downloadName: "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Official ATS CV — Indonesia",
         handle: "CV_ATS_INDO.pdf",
-        url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf?v=ats2",
+        url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf?v=ats3",
         downloadName: "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
       },
       {
@@ -1363,13 +1363,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "CV ATS Resmi — Indonesia",
         handle: "CV_ATS_INDO.pdf",
-        url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf?v=ats2",
+        url: "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf?v=ats3",
         downloadName: "CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "CV ATS Resmi — English",
         handle: "CV_ATS_ENGLISH.pdf",
-        url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf?v=ats2",
+        url: "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf?v=ats3",
         downloadName: "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
       },
       {
