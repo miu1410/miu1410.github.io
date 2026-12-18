@@ -1226,7 +1226,7 @@
             })
           });
         } else {
-          response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(targetEmail)}`, {
+          response = await fetch(`https://formsubmit.co/ajax/${targetEmail.trim()}`, {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
@@ -1235,7 +1235,7 @@
             body: JSON.stringify({
               name: senderName,
               email: senderEmail,
-              _replyto: senderEmail,
+              subject: subject,
               _subject: `[Portfolio Web] ${subject}`,
               message: body,
               _template: "table",
@@ -1246,17 +1246,37 @@
         }
 
         const resJson = await response.json().catch(() => ({}));
+        const rawMsg = String(resJson.message || "");
+        const needsActivation = /needs\s+activation|activate\s+form/i.test(rawMsg);
         const isOk =
           response.ok &&
           (resJson.success === true || resJson.success === "true" || !("success" in resJson));
 
+        if (needsActivation) {
+          const actMsg =
+            currentLang === "en"
+              ? `One-time activation email sent to ${targetEmail}! Open Gmail (check Inbox or Spam) and click "Activate Form" once — after that, every message arrives directly in your inbox.`
+              : `Email aktivasi 1 kali baru saja dikirim ke ${targetEmail}! Buka Gmail (cek Inbox atau folder Spam) lalu klik tombol "Activate Form" sekali saja — setelah itu semua pesan langsung masuk otomatis ke Gmail.`;
+          if (statusNote) {
+            statusNote.className = "form-status-note is-success";
+            statusNote.textContent = actMsg;
+          }
+          showToast(
+            currentLang === "en"
+              ? "Check Gmail & click 'Activate Form' once ✓"
+              : "Cek Gmail & klik 'Activate Form' 1x ✓"
+          );
+          formEl.reset();
+          return;
+        }
+
         if (!isOk) {
-          throw new Error(resJson.message || `HTTP ${response.status}`);
+          throw new Error(rawMsg || `HTTP ${response.status}`);
         }
 
         const okMsg =
           currentLang === "en"
-            ? `Thank you, ${senderName}! Your message has been delivered directly to ${targetEmail}.`
+            ? `Thank you, ${senderName}! Your message has been sent directly to ${targetEmail}.`
             : `Terima kasih, ${senderName}! Pesan Anda telah terkirim langsung ke ${targetEmail}.`;
         if (statusNote) {
           statusNote.className = "form-status-note is-success";
@@ -1268,28 +1288,20 @@
             : "Pesan berhasil dikirim langsung ✓"
         );
         formEl.reset();
-      } catch (_) {
-        const formattedBody = `${body}\n\n— ${senderName}\nEmail: ${senderEmail}`;
-        const mailtoUrl = `mailto:${encodeURIComponent(targetEmail)}?subject=${encodeURIComponent(
-          subject
-        )}&body=${encodeURIComponent(formattedBody)}`;
+      } catch (err) {
+        const detail = err && err.message ? ` (${err.message})` : "";
         if (statusNote) {
           statusNote.className = "form-status-note is-error";
           statusNote.textContent =
             currentLang === "en"
-              ? "Direct connection blocked by browser/network — opening your email app as backup..."
-              : "Koneksi langsung diblokir jaringan/browser — membuka aplikasi email sebagai cadangan...";
+              ? `Could not send message right now${detail}. Please try again in a moment or use WhatsApp / Copy Email on the left.`
+              : `Pesan belum dapat terkirim saat ini${detail}. Silakan coba sesaat lagi atau gunakan tombol WhatsApp / Salin Email di sebelah kiri.`;
         }
         showToast(
           currentLang === "en"
-            ? `Opening backup email draft to ${targetEmail}...`
-            : `Membuka draf email cadangan ke ${targetEmail}...`
+            ? "Submission failed — please retry"
+            : "Pengiriman gagal — silakan coba lagi"
         );
-        const mailLink = document.createElement("a");
-        mailLink.href = mailtoUrl;
-        document.body.appendChild(mailLink);
-        mailLink.click();
-        document.body.removeChild(mailLink);
       } finally {
         if (submitBtn) submitBtn.disabled = false;
         if (submitLabel) submitLabel.textContent = originalBtnText;
