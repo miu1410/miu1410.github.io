@@ -44,7 +44,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         index: "Project Portfolio",
         titleHtml: "Selected Engineering Projects",
         subtitle:
-          "Authentic on-site photography from Batang–Semarang Toll Road KM 409 B, BSB City Club House & Driving Range, UNISSULA hydraulic flume trials, and AutoCAD/QHSE training studies. Click thumbnails, inspect fullscreen, or open Technical Dossier.",
+          "Authentic on-site photography from Batang–Semarang Toll Road KM 409 & KM 410 Lane B, BSB City Club House & Driving Range, UNISSULA hydraulic flume trials, and AutoCAD/QHSE training studies. Click thumbnails, inspect fullscreen, or open Technical Dossier.",
         filters: {
           all: "All",
           geotech: "Toll & Geotechnical",
@@ -301,7 +301,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-kp-silkar.jpg?v=priv2",
-            caption: "02 / Official Internship Completion Certificate — PT Silkar National (Mar – Jun 2025)"
+            caption: "02 / Official Internship Completion Certificate — PT Silkar National (10 Mar – 16 Jun 2025)"
           }
         ],
         summary:
@@ -389,7 +389,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-qhse-iso45001.jpg?v=priv2",
-            caption: "QHSE 3/6 — ISO 45001 Training Certificate : Safety Management System / K3 (Reg.No. 4272/•••/IDEA/2026)"
+            caption: "QHSE 3/6 — ISO 45001 Training Certificate : Safety Management System / OHS (Reg.No. 4272/•••/IDEA/2026)"
           },
           {
             src: "assets/cert-qhse-iso31000.jpg?v=priv2",
@@ -408,7 +408,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           "Intensive AutoCAD 2D structural & architectural detailing for a 2-story residential building paired with 6 QHSE & ISO training certificates (ISO 9001, ISO 14001, ISO 45001, ISO 31000, LOTO & HSE Plan).",
         tags: ["AutoCAD 2D Training", "ISO 9001/14001/45001/31000", "Lock Out Tag Out (LOTO)", "HSE Plan"],
         challenge:
-          "Combining accurate 2D structural/architectural working drawing drafting with foundational Quality, Occupational Health & Safety (K3), Environmental, and Risk Management training.",
+          "Combining accurate 2D structural/architectural working drawing drafting with foundational Quality, Occupational Health & Safety (OHS), Environmental, and Risk Management training.",
         solution:
           "Completed intensive 2-story building drafting & layout scaling under Langen Teknik Satria alongside multi-standard QHSE training under PT Inspirasi Duta Energi Abadi covering 4 ISO frameworks, LOTO, and HSE Plan preparation.",
         impact:
@@ -527,10 +527,10 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         id: "c-kp",
         cat: "eng",
-        year: "10 JUN 2025",
+        year: "16 JUN 2025",
         title: "Civil Engineering Internship Certificate (BSB City)",
         issuer: "PT Silkar National — Semarang",
-        regNo: "Club House & Driving Range Project (10 Mar – 10 Jun 2025)",
+        regNo: "Club House & Driving Range Project (10 Mar – 16 Jun 2025)",
         image: "assets/cert-kp-silkar.jpg?v=priv2",
         detail: "Official completion certificate signed by Deputy Site Manager Didit Haryanto."
       },
@@ -568,11 +568,11 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         id: "c-tdia",
         cat: "acad",
         year: "FEB 2023",
-        title: "Academic Digital Information Technology — TDIA (Grade: A / Istimewa)",
+        title: "Academic Digital Information Technology — TDIA (Grade: A / Distinction)",
         issuer: "UPTSI — Sultan Agung Islamic University",
         regNo: "No. 2883/•••/UPTSI/2022 · Privacy Protected",
         image: "assets/cert-tdia-unissula.jpg?v=priv2",
-        detail: "Graduated with Cum Laude / Istimewa distinction in technical spreadsheets, documents, & ICT."
+        detail: "Graduated with Distinction in technical spreadsheets, documents, & ICT."
       },
       {
         id: "c-pesantren",
@@ -628,7 +628,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           "Multi-standard quality, safety, environmental, and risk training frameworks combined with field team coordination.",
         items: [
           { name: "ISO 9001 (Quality) & ISO 14001 (Environment)", level: "Trained", percent: 92 },
-          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Trained", percent: 93 },
+          { name: "ISO 45001 (OHS), LOTO & HSE Plan", level: "Trained", percent: 93 },
           { name: "ISO 31000 (Risk Management) & Tech Documentation", level: "Trained", percent: 90 },
           { name: "Leadership, Problem Solving, Adaptability & Attention to Detail", level: "Strong", percent: 95 }
         ]
@@ -681,13 +681,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Portfolio Book — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv5",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Portfolio Book — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv4",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv5",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
@@ -738,7 +738,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         index: "Portofolio Proyek",
         titleHtml: "Proyek Teknik Sipil &amp; Riset",
         subtitle:
-          "Dokumentasi foto asli di lapangan pada Proyek Mitigasi Longsor Tol Batang–Semarang KM 409 B, Club House & Driving Range BSB City, uji flume hidraulika UNISSULA, serta studi AutoCAD & pelatihan QHSE/ISO. Klik thumbnail, perbesar layar penuh, atau buka Detail Teknis.",
+          "Dokumentasi foto asli di lapangan pada Proyek Mitigasi Longsor Tol Batang–Semarang KM 409 & KM 410 Jalur B, Club House & Driving Range BSB City, uji flume hidraulika UNISSULA, serta studi AutoCAD & pelatihan QHSE/ISO. Klik thumbnail, perbesar layar penuh, atau buka Detail Teknis.",
         filters: {
           all: "Semua",
           geotech: "Tol & Geoteknik",
@@ -995,7 +995,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           },
           {
             src: "assets/cert-kp-silkar.jpg?v=priv2",
-            caption: "02 / Sertifikat Resmi Kelulusan Kerja Praktek — PT Silkar National (10 Maret – 10 Juni 2025)"
+            caption: "02 / Sertifikat Resmi Kelulusan Kerja Praktek — PT Silkar National (10 Maret – 16 Juni 2025)"
           }
         ],
         summary:
@@ -1221,10 +1221,10 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         id: "c-kp",
         cat: "eng",
-        year: "10 JUN 2025",
+        year: "16 JUN 2025",
         title: "Sertifikat Kelulusan Kerja Praktek (BSB City Semarang)",
         issuer: "PT Silkar National — Semarang",
-        regNo: "Proyek Club House & Driving Range (10 Mar – 10 Jun 2025)",
+        regNo: "Proyek Club House & Driving Range (10 Mar – 16 Jun 2025)",
         image: "assets/cert-kp-silkar.jpg?v=priv2",
         detail: "Disahkan langsung oleh Deputy Site Manager PT Silkar National, Didit Haryanto."
       },
@@ -1242,21 +1242,21 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         id: "c-cilad",
         cat: "acad",
         year: "16 FEB 2026",
-        title: "English Proficiency Test Score Report (Skor: 520)",
+        title: "Laporan Skor Tes Kemampuan Bahasa Inggris — EPT (Skor: 520)",
         issuer: "CILAD — Universitas Islam Sultan Agung",
-        regNo: "Cert No: B4203/•••/II/2026 (Berlaku s/d Feb 2028)",
+        regNo: "No: B4203/•••/II/2026 (Berlaku s/d Feb 2028)",
         image: "assets/cert-cilad-ept520.jpg?v=priv2",
-        detail: "Listening (51), Structure & Written Expression (50), Vocabulary & Reading (55)."
+        detail: "Pemahaman Mendengar (51), Struktur & Ekspresi Tulis (50), Kosakata & Membaca (55)."
       },
       {
         id: "c-titiknol",
         cat: "acad",
         year: "10 MEI 2026",
-        title: "English Starter Certificate (Nilai Akhir: B / Good)",
+        title: "Sertifikat Pelatihan Bahasa Inggris Dasar (Nilai Akhir: B / Baik)",
         issuer: "Titik Nol English Course",
         regNo: "No. 908/•••/TNEC/V/2026",
         image: "assets/cert-titiknol-en.jpg?v=priv2",
-        detail: "Speaking Practice 1 & 2 (Good), Vocabulary (Good), Grammar for Speaking (Satisfactory)."
+        detail: "Praktik Berbicara 1 & 2 (Baik), Kosakata (Baik), Tata Bahasa Percakapan (Cukup Baik)."
       },
       {
         id: "c-tdia",
@@ -1292,7 +1292,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
 
     skills: [
       {
-        index: "Software & BIM",
+        index: "Perangkat Lunak & BIM",
         title: "Perangkat Lunak CAD, BIM, Struktur & Geospasial",
         description:
           "Penggambaran teknik, pemodelan BIM 3D, analisis struktur, penjadwalan proyek, dan pemetaan GPS lapangan.",
@@ -1305,24 +1305,24 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       },
       {
         index: "Supervisi, QC & Kontrol Proyek",
-        title: "Supervisi, Quality Control & Pengendalian Proyek",
+        title: "Supervisi, Kendali Mutu (QC) & Pengendalian Proyek",
         description:
           "Verifikasi pelaksanaan konstruksi, QC beton & geoteknik, perhitungan volume opname, serta pemantauan Kurva-S.",
         items: [
-          { name: "Supervisi Lapangan, QC & Pouring Permit", level: "Utama", percent: 96 },
-          { name: "Quantity Checking, Opname Volume & Estimasi RAB", level: "Utama", percent: 92 },
+          { name: "Supervisi Lapangan, QC & Ijin Cor (Pouring Permit)", level: "Utama", percent: 96 },
+          { name: "Pemeriksaan Kuantitas, Opname Volume & Estimasi RAB", level: "Utama", percent: 92 },
           { name: "Pemantauan Kurva-S & Manajemen Proyek", level: "Utama", percent: 93 },
-          { name: "Document Control (SOP, Master List, Transmittal)", level: "Utama", percent: 94 }
+          { name: "Pengendalian Dokumen (SOP, Master List, Transmittal)", level: "Utama", percent: 94 }
         ]
       },
       {
         index: "Pelatihan QHSE & Kepemimpinan",
-        title: "Pelatihan Sistem Manajemen QHSE & Soft Skills",
+        title: "Pelatihan Sistem Manajemen QHSE & Keahlian Kerja",
         description:
           "Pemahaman standar mutu, K3, lingkungan, dan manajemen risiko yang dipadukan dengan koordinasi tim lapangan.",
         items: [
           { name: "ISO 9001 (Mutu) & ISO 14001 (Lingkungan)", level: "Pelatihan", percent: 92 },
-          { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Pelatihan", percent: 93 },
+          { name: "ISO 45001 (Sistem Manajemen K3), LOTO & HSE Plan", level: "Pelatihan", percent: 93 },
           { name: "ISO 31000 (Manajemen Risiko) & Dokumentasi Teknis", level: "Pelatihan", percent: 90 },
           { name: "Kepemimpinan, Pemecahan Masalah, Adaptabilitas & Ketelitian", level: "Kuat", percent: 95 }
         ]
@@ -1375,13 +1375,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Buku Portofolio — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv4",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv5",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Buku Portofolio — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv5",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {
