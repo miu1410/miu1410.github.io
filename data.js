@@ -115,7 +115,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       location: "Blitar, East Java",
       locationSub: "Currently in Semarang, Central Java",
       educationShort: "Civil Engineering (S.T.) — UNISSULA",
-      educationSub: "Completed in 3.5 Years · GPA 3.26 / 4.00",
+      educationSub: "Completed in 3.5 Years · Sep 2022 – Mar 2026",
       availability: "6 QHSE & ISO Training Certificates",
       availabilitySub: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
       email: "mmiftahuddinzuhri@gmail.com",
@@ -128,8 +128,8 @@ window.PORTFOLIO_BILINGUAL_DATA = {
 
     metrics: [
       {
-        number: "3.5 Yrs",
-        label: "Completed Civil Engineering (S.T.) at UNISSULA (GPA 3.26/4.00)"
+        number: "GPA 3.26",
+        label: "Bachelor of Engineering (S.T.) in Civil Engineering — UNISSULA (Scale 4.00)"
       },
       {
         number: "KM 409–410",
@@ -165,7 +165,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         tags: [
           "Geotechnical QC",
           "Spun Pile & Calendering",
-          "Sheet Pile & Gabion",
+          "Gabion & Subdrain",
           "Pouring Permit & Slump Test",
           "S-Curve & Document Control",
           "Garmin GPS"
@@ -228,53 +228,57 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "OCT 2026 — PRESENT",
         title: "Batang–Semarang Toll Road Landslide Mitigation (KM 409 & KM 410 Lane B)",
         client: "PT Geo-Fondasi Multi Konsultan · Project Owner: JMTM",
-        role: "Junior Engineer — Supervision, QC & Document Control",
+        role: "Junior Engineer — Field Supervision, QC & Document Control",
         image: "assets/real-km409-pancang.jpg",
         gallery: [
           {
             src: "assets/real-km409-pancang.jpg",
-            caption: "01 / Spun Pile Hoisting & Diesel Hammer Driving Rig along KM 409 Lane B"
+            caption: "01 / Spun Pile Driving Supervision with Crawler Crane & Diesel Hammer at KM 409 Lane B"
           },
           {
             src: "assets/real-km409-kalender.jpg",
-            caption: "02 / On-Site Spun Pile Calendering Test & Final Set Rebound Measurement"
+            caption: "02 / On-Site Spun Pile Calendering Test & Final Set Bearing Verification"
           },
           {
             src: "assets/real-km409-pilehead.jpg",
-            caption: "03 / Driven Spun Pile Cut-Off Heads & Starter Rebar Cage Alignment"
+            caption: "03 / Spun Pile Cut-Off Head Trimming & Starter Rebar Preparation over Lean Concrete"
           },
           {
             src: "assets/real-km409-rebar-full.jpg",
-            caption: "04 / Full-Length Capping Beam Structural Rebar Cage on Lean Concrete (KM 409–410)"
-          },
-          {
-            src: "assets/real-km409-formwork-dusk.jpg",
-            caption: "05 / Capping Beam Timber Formwork Assembly Ready for Pouring Permit Inspection"
+            caption: "04 / Full-Length Capping Beam Reinforcement Verification over Lean Concrete (KM 409–410 B)"
           },
           {
             src: "assets/real-km409-capping.jpg",
-            caption: "06 / Capping Beam Final Reinforcement & Formwork Alignment Check at KM 409 B"
+            caption: "05 / Final Capping Beam Formwork & Reinforcement Pre-Pour Inspection (Pouring Permit)"
           },
           {
             src: "assets/real-km409-slump.jpg",
-            caption: "07 / Pre-Concreting Slump Cone Measurement & Structural Concrete Pouring QC"
+            caption: "06 / Fresh Concrete Slump Test & Structural Concrete Pouring Quality Control"
           },
           {
-            src: "assets/real-km409-ccsp.jpg",
-            caption: "08 / Corrugated Concrete Sheet Pile (CCSP) Retaining Wall & Subdrain Outlet"
+            src: "assets/real-km409-subdrain-galian.jpg",
+            caption: "07 / Subdrain Trench Earthwork Excavation Using Hydraulic Excavator"
           },
           {
-            src: "assets/real-km409-bronjong.jpg",
-            caption: "09 / Cast Capping Beam, Highway Drainage & Gabion (Bronjong) Wire Basket Staging"
+            src: "assets/real-km409-pasir-urug.jpg",
+            caption: "08 / QC Thickness Check of 10 cm Sand Bedding Layer at Subdrain Trench Base"
+          },
+          {
+            src: "assets/real-km409-bronjong-pasang.jpg",
+            caption: "09 / Gabion (Bronjong) Wire Basket Assembly & Stone Filling Along Toll Corridor"
+          },
+          {
+            src: "assets/real-km409-bronjong-subdrain.jpg",
+            caption: "10 / Installed Gabion Structure Integrated with Geotextile-Wrapped Subdrain Channel"
           }
         ],
         summary:
-          "Daily field supervision and geotechnical Quality Control (QC) along KM 409 & KM 410 Lane B of the Batang–Semarang Toll Road—covering spun pile driving & calendering, CCSP sheet piles, capping beams, gabion (bronjong) baskets, and subdrain systems.",
-        tags: ["Spun Pile & Calendering", "Capping Beam & Slump QC", "CCSP & Gabion", "S-Curve & SOP"],
+          "Daily field supervision and geotechnical Quality Control (QC) along KM 409 & KM 410 Lane B of the Batang–Semarang Toll Road—covering spun pile driving & calendering, capping beam rebar & concreting QC, subdrain trench excavation & 10 cm sand bedding checks, and gabion (bronjong) slope structures.",
+        tags: ["Spun Pile & Calendering", "Capping Beam & Slump QC", "Subdrain & 10 cm Sand Bedding", "Gabion & S-Curve"],
         challenge:
-          "Stabilizing active landslide-prone highway slopes along KM 409 & KM 410 Lane B of the Batang–Semarang Toll Road while enforcing strict pile-driving tolerances, concrete quality control, earthwork volume accuracy, and multi-party document traceability.",
+          "Stabilizing active landslide-prone highway slopes along KM 409 & KM 410 Lane B of the Batang–Semarang Toll Road while enforcing strict pile-driving tolerances, concrete quality control, subsurface drainage accuracy, and multi-party document traceability.",
         solution:
-          "Supervised spun pile driving and calendering tests, CCSP sheet pile and subdrain installation, capping beam rebar/formwork checks, pouring permits, slump tests, cylinder sampling, Garmin GPS coordinate mapping, and cut-and-fill opname—backed by custom Document Control SOPs, Master Document Lists, and Transmittals.",
+          "Supervised spun pile driving and calendering tests, capping beam rebar/formwork checks, pouring permits, slump tests & cylinder sampling, subdrain trench excavation & 10 cm sand bedding thickness QC, gabion structure installation, Garmin GPS mapping, and cut-and-fill opname—backed by Document Control SOPs.",
         impact:
           "Ensured full field compliance with approved shop drawings and structural specs while delivering accurate weekly planned-vs-actual S-Curve progress tracking across consultants, contractors, and JMTM."
       },
@@ -569,7 +573,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         id: "c-pesantren",
         cat: "acad",
         year: "16 JUL 2024",
-        title: "Sultan Agung Student Boarding Program (Grade: A)",
+        title: "Student Islamic Boarding Program (Pesantren Mahasiswa) — Grade: A",
         issuer: "LKPI — Universitas Islam Sultan Agung",
         regNo: "Official LKPI UNISSULA Program · Privacy Protected",
         image: "assets/cert-pesantren-unissula.jpg?v=priv2",
@@ -667,13 +671,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Portfolio Book — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv2",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Portfolio Book — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv2",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv3",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
@@ -698,7 +702,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       themeDarkLabel: "Terang",
       themeLightLabel: "Gelap",
       downloadPdfBtn: "CV ATS (PDF)",
-      heroKicker: "Junior Civil Engineer | Geotechnical Field Supervision & QC",
+      heroKicker: "Junior Civil Engineer | Supervisi Lapangan Geoteknik & QC",
       ctaExplore: "Lihat Dokumentasi Proyek",
       ctaDownloadCv: "Unduh CV Resmi (PDF)",
       ctaPrintCv: "Lihat Lembar CV ATS",
@@ -748,7 +752,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         titleHtml: "Perangkat Lunak, Kontrol Lapangan &amp; Bahasa",
         subtitle:
           "Penguasaan software BIM/CAD & analisis struktur, supervisi & kendali mutu lapangan, pemahaman K3/QHSE & ISO, serta komunikasi tim.",
-        langLabel: "BAHASA & SOFT SKILLS",
+        langLabel: "BAHASA & KEAHLIAN INTERPERSONAL",
         langNote: "Kepemimpinan · Pemecahan Masalah · Manajemen Waktu · Kerja Tim · Ketelitian"
       },
       contactSection: {
@@ -787,7 +791,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       name: "M. Miftahuddin Zuhri",
       monogram: "M. Miftahuddin Zuhri",
       shortRole: "Junior Civil Engineer",
-      role: "Junior Civil Engineer | Geotechnical Field Supervision & QC",
+      role: "Junior Civil Engineer | Supervisi Lapangan Geoteknik & QC",
       headlineHtml:
         "Supervisi lapangan, kendali mutu geoteknik, &amp; rekayasa infrastruktur.",
       summary:
@@ -795,7 +799,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       location: "Blitar, Jawa Timur",
       locationSub: "Domisili Semarang, Jawa Tengah",
       educationShort: "S.T. Teknik Sipil — UNISSULA",
-      educationSub: "Lulus 3,5 Tahun · IPK 3,26 / 4,00",
+      educationSub: "Lulus 3,5 Tahun · Sep 2022 – Mar 2026",
       availability: "6 Sertifikat Pelatihan QHSE & ISO",
       availabilitySub: "ISO 9001 · 14001 · 45001 · 31000 · LOTO · HSE Plan",
       email: "mmiftahuddinzuhri@gmail.com",
@@ -808,8 +812,8 @@ window.PORTFOLIO_BILINGUAL_DATA = {
 
     metrics: [
       {
-        number: "3,5 Thn",
-        label: "Lulus Sarjana Teknik Sipil (S.T.) UNISSULA (IPK 3,26/4,00)"
+        number: "IPK 3,26",
+        label: "Sarjana Teknik Sipil (S.T.) — UNISSULA Semarang (Skala 4,00)"
       },
       {
         number: "KM 409–410",
@@ -820,7 +824,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         label: "6 Sertifikat Pelatihan QHSE & ISO (ISO 9001, 14001, 45001, 31000, LOTO & HSE Plan)"
       },
       {
-        number: "10+ Tools",
+        number: "10+ Aplikasi",
         label: "AutoCAD, Civil 3D, Revit 2023, ETABS, SAP2000, SketchUp & MS Project"
       }
     ],
@@ -845,9 +849,9 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         tags: [
           "QC Geoteknik",
           "Spun Pile & Kalendering",
-          "Sheet Pile & Bronjong",
+          "Bronjong & Subdrain",
           "Pouring Permit & Uji Slump",
-          "Kurva-S & Document Control",
+          "Kurva-S & Pengendalian Dokumen",
           "Garmin GPS"
         ]
       },
@@ -856,7 +860,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         type: "work",
         typeLabel: "Magang Konstruksi",
         period: "MARET 2025 — JUNI 2025",
-        role: "Internship – Civil Engineering",
+        role: "Magang Teknik Sipil",
         company: "PT Silkar National",
         projectTitle: "Proyek Pembangunan Club House & Driving Range, BSB City Semarang",
         location: "Semarang, Jawa Tengah, Indonesia",
@@ -869,8 +873,8 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         ],
         tags: [
           "Supervisi Gedung",
-          "Shop Drawing AutoCAD 2D",
-          "Quantity Checking",
+          "Gambar Kerja AutoCAD 2D",
+          "Pemeriksaan Kuantitas",
           "Log Progres Harian",
           "Koordinasi Lapangan"
         ]
@@ -908,55 +912,59 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "OKT 2026 — SEKARANG",
         title: "Mitigasi Longsor Jalan Tol Batang–Semarang (KM 409 & KM 410 Jalur B)",
         client: "PT Geo-Fondasi Multi Konsultan · Pemilik Proyek: JMTM",
-        role: "Junior Engineer — Supervisi, QC & Document Control",
+        role: "Junior Engineer — Supervisi Lapangan, QC & Pengendalian Dokumen",
         image: "assets/real-km409-pancang.jpg",
         gallery: [
           {
             src: "assets/real-km409-pancang.jpg",
-            caption: "01 / Pengangkatan & Pemancangan Spun Pile dengan Rig Diesel Hammer di KM 409 Jalur B"
+            caption: "01 / Supervisi Pemancangan Spun Pile dengan Crawler Crane & Diesel Hammer di KM 409 Jalur B"
           },
           {
             src: "assets/real-km409-kalender.jpg",
-            caption: "02 / Pelaksanaan Uji Kalendering Spun Pile & Pencatatan Grafik Rebound QC"
+            caption: "02 / Pengujian Kalendering Spun Pile & Pencatatan Final Set Daya Dukung Tiang"
           },
           {
             src: "assets/real-km409-pilehead.jpg",
-            caption: "03 / Kepala Spun Pile Terpancang & Pembesian Tulangan Starter Capping Beam"
+            caption: "03 / Pemotongan Kepala Spun Pile & Persiapan Stek Tulangan di atas Lean Concrete"
           },
           {
             src: "assets/real-km409-rebar-full.jpg",
-            caption: "04 / Perakitan Penuh Tulangan Capping Beam di atas Lean Concrete (KM 409–410)"
-          },
-          {
-            src: "assets/real-km409-formwork-dusk.jpg",
-            caption: "05 / Pemasangan Bekisting Kayu Capping Beam Siap Pemeriksaan Ijin Cor"
+            caption: "04 / Verifikasi Perakitan Tulangan Capping Beam Memanjang di atas Lean Concrete (KM 409–410 B)"
           },
           {
             src: "assets/real-km409-capping.jpg",
-            caption: "06 / Verifikasi Akhir Tulangan & Bekisting Capping Beam KM 409 Jalur B"
+            caption: "05 / Inspeksi Akhir Bekisting & Tulangan Capping Beam Pra-Pengecoran (Pouring Permit)"
           },
           {
             src: "assets/real-km409-slump.jpg",
-            caption: "07 / Pengujian Slump Beton Pra-Pengecoran (Pouring Permit & Concrete QC)"
+            caption: "06 / Pengujian Slump Beton Segar & Kendali Mutu Pengecoran Struktural"
           },
           {
-            src: "assets/real-km409-ccsp.jpg",
-            caption: "08 / Dinding Penahan Tanah Sheet Pile Beton (CCSP) & Pipa Outlet Subdrain"
+            src: "assets/real-km409-subdrain-galian.jpg",
+            caption: "07 / Penggalian Tanah Saluran Subdrain Menggunakan Excavator"
           },
           {
-            src: "assets/real-km409-bronjong.jpg",
-            caption: "09 / Capping Beam Selesai Cor, Drainase Tepi Tol & Perakitan Kawat Bronjong (Gabion)"
+            src: "assets/real-km409-pasir-urug.jpg",
+            caption: "08 / Pemeriksaan QC Ketebalan Hamparan Pasir Urug 10 cm Dasar Saluran Subdrain"
+          },
+          {
+            src: "assets/real-km409-bronjong-pasang.jpg",
+            caption: "09 / Perakitan Kawat & Penyusunan Batu Struktur Bronjong (Gabion) di Koridor Tol"
+          },
+          {
+            src: "assets/real-km409-bronjong-subdrain.jpg",
+            caption: "10 / Struktur Bronjong Terpasang Terintegrasi Saluran Subdrain Lapis Geotekstil"
           }
         ],
         summary:
-          "Dokumentasi lapangan asli supervisi dan Quality Control (QC) perkuatan lereng di KM 409 & KM 410 Jalur B Tol Batang–Semarang—mencakup pemancangan spun pile, uji kalendering, sheet pile CCSP, capping beam, uji slump beton, subdrain, dan struktur bronjong (gabion).",
-        tags: ["Spun Pile & Kalendering", "Capping Beam & Uji Slump", "CCSP & Bronjong", "Kurva-S & SOP"],
+          "Dokumentasi lapangan asli supervisi dan Quality Control (QC) perkuatan lereng di KM 409 & KM 410 Jalur B Tol Batang–Semarang—mencakup pemancangan spun pile, uji kalendering, pembesian & pengecoran capping beam, uji slump beton, penggalian saluran subdrain & hamparan pasir urug 10 cm, hingga pemasangan struktur bronjong (gabion).",
+        tags: ["Spun Pile & Kalendering", "Capping Beam & Uji Slump", "Subdrain & Pasir Urug 10 cm", "Struktur Bronjong & Kurva-S"],
         challenge:
-          "Menstabilkan lereng koridor jalan tol aktif pada KM 409 & KM 410 Jalur B Tol Batang–Semarang dengan toleransi mutu pemancangan ketat, kontrol mutu pengecoran beton, akurasi opname tanah, serta ketertelusuran dokumen multi-pihak.",
+          "Menstabilkan lereng koridor jalan tol aktif pada KM 409 & KM 410 Jalur B Tol Batang–Semarang dengan toleransi mutu pemancangan ketat, kontrol mutu pengecoran beton, drainase bawah permukaan (subdrain), serta ketertelusuran dokumen multi-pihak.",
         solution:
-          "Menjalankan supervisi & QC harian pada pemancangan spun pile dan uji kalendering, instalasi sheet pile CCSP & subdrain, pemeriksaan bekisting/tulangan capping beam, pouring permit, uji slump & sampel silinder beton, pemetaan Garmin GPS, opname cut-and-fill, serta penyusunan SOP Document Control & Master Document List.",
+          "Menjalankan supervisi & QC harian pada pemancangan spun pile dan uji kalendering, pemeriksaan bekisting/tulangan capping beam, uji slump & sampel silinder beton, penggalian saluran subdrain & QC ketebalan pasir urug 10 cm, pemasangan struktur bronjong, pemetaan Garmin GPS, opname galian-timbunan, serta penyusunan SOP Pengendalian Dokumen.",
         impact:
-          "Menjaga kepatuhan penuh terhadap shop drawing dan spesifikasi teknis sekaligus memperlancar pelaporan progres Kurva-S mingguan antara konsultan pengawas, kontraktor, dan JMTM."
+          "Menjaga kepatuhan penuh terhadap gambar kerja (shop drawing) dan spesifikasi teknis sekaligus memperlancar pelaporan progres Kurva-S mingguan antara konsultan pengawas, kontraktor, dan JMTM."
       },
       {
         id: "proj-bsb",
@@ -966,7 +974,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "MAR — JUN 2025",
         title: "Pembangunan Club House & Driving Range, BSB City Semarang",
         client: "PT Silkar National · Kawasan BSB City Semarang",
-        role: "Civil Engineering Supervision Intern",
+        role: "Magang Supervisi Teknik Sipil",
         image: "assets/real-bsb-site.jpg",
         gallery: [
           {
@@ -1301,7 +1309,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           { name: "ISO 9001 (Mutu) & ISO 14001 (Lingkungan)", level: "Pelatihan", percent: 92 },
           { name: "ISO 45001 (K3 / OHS), LOTO & HSE Plan", level: "Pelatihan", percent: 93 },
           { name: "ISO 31000 (Manajemen Risiko) & Dokumentasi Teknis", level: "Pelatihan", percent: 90 },
-          { name: "Leadership, Problem Solving, Adaptability & Ketelitian", level: "Kuat", percent: 95 }
+          { name: "Kepemimpinan, Pemecahan Masalah, Adaptabilitas & Ketelitian", level: "Kuat", percent: 95 }
         ]
       }
     ],
@@ -1309,15 +1317,15 @@ window.PORTFOLIO_BILINGUAL_DATA = {
     languages: [
       {
         name: "Bahasa Indonesia",
-        fluency: "Penutur Jati (Native)"
+        fluency: "Penutur Asli"
       },
       {
         name: "Bahasa Inggris",
-        fluency: "Professional Working Proficiency (Skor EPT: 520)"
+        fluency: "Kemampuan Kerja Profesional (Skor EPT: 520)"
       },
       {
-        name: "Soft Skills Utama",
-        fluency: "Leadership · Problem Solving · Attention to Detail"
+        name: "Keahlian Interpersonal",
+        fluency: "Kepemimpinan · Pemecahan Masalah · Ketelitian"
       }
     ],
 
@@ -1347,13 +1355,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Buku Portofolio — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv2",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv3",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Buku Portofolio — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv2",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {

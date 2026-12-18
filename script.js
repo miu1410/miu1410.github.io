@@ -103,8 +103,8 @@
 
     const portfolioHref =
       currentLang === "en"
-        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv2"
-        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv2";
+        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3"
+        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv3";
     const portfolioDl =
       currentLang === "en"
         ? "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
