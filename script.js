@@ -1206,69 +1206,29 @@
       }
 
       try {
-        const web3Key = (window.WEB3FORMS_ACCESS_KEY || "").trim();
-        let response;
-        if (web3Key) {
-          response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              Accept: "application/json"
-            },
-            body: JSON.stringify({
-              access_key: web3Key,
-              name: senderName,
-              email: senderEmail,
-              subject: `[Portfolio Web] ${subject}`,
-              message: body,
-              from_name: "Portfolio Website — M. Miftahuddin Zuhri",
-              botcheck: ""
-            })
-          });
-        } else {
-          response = await fetch(`https://formsubmit.co/ajax/${targetEmail.trim()}`, {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              Accept: "application/json"
-            },
-            body: JSON.stringify({
-              name: senderName,
-              email: senderEmail,
-              subject: subject,
-              _subject: `[Portfolio Web] ${subject}`,
-              message: body,
-              _template: "table",
-              _captcha: "false",
-              _honey: ""
-            })
-          });
-        }
+        const web3Key =
+          (window.WEB3FORMS_ACCESS_KEY || "").trim() ||
+          "b3f1f851-5860-4b18-bf75-8faae0cf6195";
+
+        const formData = new FormData();
+        formData.append("access_key", web3Key);
+        formData.append("from_name", "Portfolio Web — M. Miftahuddin Zuhri");
+        formData.append("name", senderName);
+        formData.append("email", senderEmail);
+        formData.append("subject", `[Portfolio Web] ${subject}`);
+        formData.append("message", body);
+        formData.append("botcheck", "");
+
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData
+        });
 
         const resJson = await response.json().catch(() => ({}));
         const rawMsg = String(resJson.message || "");
-        const needsActivation = /needs\s+activation|activate\s+form/i.test(rawMsg);
         const isOk =
           response.ok &&
           (resJson.success === true || resJson.success === "true" || !("success" in resJson));
-
-        if (needsActivation) {
-          const actMsg =
-            currentLang === "en"
-              ? `One-time activation email sent to ${targetEmail}! Open Gmail (check Inbox or Spam) and click "Activate Form" once — after that, every message arrives directly in your inbox.`
-              : `Email aktivasi 1 kali baru saja dikirim ke ${targetEmail}! Buka Gmail (cek Inbox atau folder Spam) lalu klik tombol "Activate Form" sekali saja — setelah itu semua pesan langsung masuk otomatis ke Gmail.`;
-          if (statusNote) {
-            statusNote.className = "form-status-note is-success";
-            statusNote.textContent = actMsg;
-          }
-          showToast(
-            currentLang === "en"
-              ? "Check Gmail & click 'Activate Form' once ✓"
-              : "Cek Gmail & klik 'Activate Form' 1x ✓"
-          );
-          formEl.reset();
-          return;
-        }
 
         if (!isOk) {
           throw new Error(rawMsg || `HTTP ${response.status}`);
@@ -1276,16 +1236,16 @@
 
         const okMsg =
           currentLang === "en"
-            ? `Thank you, ${senderName}! Your message has been sent directly to ${targetEmail}.`
-            : `Terima kasih, ${senderName}! Pesan Anda telah terkirim langsung ke ${targetEmail}.`;
+            ? `Thank you, ${senderName}! Your message has been sent directly to M. Miftahuddin Zuhri.`
+            : `Terima kasih, ${senderName}! Pesan Anda telah terkirim langsung ke email M. Miftahuddin Zuhri.`;
         if (statusNote) {
           statusNote.className = "form-status-note is-success";
           statusNote.textContent = okMsg;
         }
         showToast(
           currentLang === "en"
-            ? "Message sent directly to inbox ✓"
-            : "Pesan berhasil dikirim langsung ✓"
+            ? "Message sent directly ✓"
+            : "Pesan berhasil terkirim ✓"
         );
         formEl.reset();
       } catch (err) {
