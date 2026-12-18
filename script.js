@@ -87,8 +87,8 @@
     if (hdrCvBtn) {
       const targetPdf =
         currentLang === "en"
-          ? "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
-          : "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf";
+          ? "assets/CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf?v=ats2"
+          : "assets/CV_ATS_INDO_M_Miftahuddin_Zuhri.pdf?v=ats2";
       const targetDlName =
         currentLang === "en"
           ? "CV_ATS_ENGLISH_M_Miftahuddin_Zuhri.pdf"
