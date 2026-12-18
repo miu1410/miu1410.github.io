@@ -62,8 +62,18 @@
       "QHSE Management System Training"
     ],
     "sameAs": [
-      "https://www.linkedin.com/in/mmiftahuddinzuhri/"
-    ]
+      "https://www.linkedin.com/in/mmiftahuddinzuhri/",
+      "https://cibangsa.com/index.php/kohesi/article/view/8037"
+    ],
+    "subjectOf": {
+      "@type": "ScholarlyArticle",
+      "name": "1:1 Physical Model of Series Retaining Basin Flood Control System (Bak Berangkai Penahan Banjir)",
+      "url": "https://cibangsa.com/index.php/kohesi/article/view/8037",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Jurnal Kohesi"
+      }
+    }
   }
   </script>
   <link
@@ -77,7 +87,7 @@
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=20261218a" />
+  <link rel="stylesheet" href="styles.css?v=20261218b" />
 </head>
 <body>
   <div id="top" aria-hidden="true"></div>
@@ -169,7 +179,7 @@
           </a>
         </div>
         <a
-          href="assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3"
+          href="assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4"
           download="Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
           class="btn-editorial-outline"
           id="mobile-portfolio-pdf-btn"
@@ -227,7 +237,7 @@
                 </a>
               </div>
               <a
-                href="assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3"
+                href="assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4"
                 download="Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
                 class="btn-editorial-outline"
                 id="cta-download-portfolio"
@@ -266,6 +276,8 @@
                 alt="M. Miftahuddin Zuhri, S.T. — Junior Civil Engineer | Geotechnical Field Supervision & QC"
                 width="900"
                 height="1200"
+                fetchpriority="high"
+                decoding="async"
               />
             </div>
             <div class="visual-caption">
@@ -613,10 +625,20 @@
                 required
               ></textarea>
             </div>
+            <input
+              type="text"
+              name="_honey"
+              id="contact-honeypot"
+              class="sr-honeypot"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
             <button type="submit" class="btn-editorial" id="submit-inquiry-btn">
               <span id="form-submit-label">Send Message</span>
               <span class="arrow" aria-hidden="true">↗</span>
             </button>
+            <p class="form-status-note" id="form-status-note" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
@@ -693,7 +715,8 @@
           <p id="modal-project-impact"></p>
         </div>
 
-        <div class="tag-cluster" id="modal-project-tags" style="margin-top: 1.5rem;"></div>
+        <div class="modal-external-wrap" id="modal-external-link-wrap"></div>
+        <div class="tag-cluster" id="modal-project-tags" style="margin-top: 1.25rem;"></div>
       </div>
     </div>
   </div>
@@ -737,7 +760,7 @@
   <!-- Toast Feedback -->
   <div class="toast-notice" id="toast-notice" role="status" aria-live="polite"></div>
 
-  <script src="data.js?v=20261218a"></script>
-  <script src="script.js?v=20261218a"></script>
+  <script src="data.js?v=20261218b"></script>
+  <script src="script.js?v=20261218b"></script>
 </body>
 </html>

@@ -2489,3 +2489,68 @@ button:active,
     page-break-inside: avoid;
   }
 }
+
+/* Published Journal Link Pills & Direct Email Form Feedback */
+.sr-honeypot {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+.project-actions-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.journal-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.78rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: rgba(207, 176, 132, 0.1);
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.journal-link-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #141210;
+  transform: translateY(-1px);
+}
+
+.ledger-ext-wrap {
+  margin-top: 0.85rem;
+}
+
+.modal-external-wrap {
+  margin-top: 1.15rem;
+}
+
+.form-status-note {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.form-status-note.is-success {
+  color: var(--accent);
+}
+
+.form-status-note.is-error {
+  color: #e5988b;
+}
+
+.btn-editorial[disabled] {
+  opacity: 0.68;
+  cursor: wait;
+}
+

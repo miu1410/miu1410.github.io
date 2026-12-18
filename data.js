@@ -215,7 +215,9 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           "Sliding, Overturning & Piping",
           "Clay Soil Mechanics",
           "Published Research"
-        ]
+        ],
+        externalUrl: "https://cibangsa.com/index.php/kohesi/article/view/8037",
+        externalLabel: "Read Published Journal (Kohesi) ↗"
       }
     ],
 
@@ -320,7 +322,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "SEP 2025 — FEB 2026",
         title: "1:1 Physical Model of Series Retaining Basin Flood Control System",
         client: "Sultan Agung Islamic University (UNISSULA) · Hydraulics Lab",
-        role: "Lead Researcher — Published Scientific Research",
+        role: "Lead Researcher — Published in Jurnal Kohesi",
         image: "assets/real-flood-flume.jpg",
         gallery: [
           {
@@ -345,14 +347,17 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           }
         ],
         summary:
-          "Full-scale (1:1) laboratory hydraulic flume testing, AutoCAD/SketchUp 3D modeling, and residential doorway field validation of a modular series retaining basin flood barrier system.",
-        tags: ["1:1 Flume Experiment", "AutoCAD & SketchUp 3D", "Sliding & Piping Analysis", "Published Research"],
+          "Full-scale (1:1) laboratory hydraulic flume testing, AutoCAD/SketchUp 3D modeling, and residential doorway field validation of a modular series retaining basin flood barrier system—published in Jurnal Kohesi.",
+        tags: ["1:1 Flume Experiment", "AutoCAD & SketchUp 3D", "Sliding & Piping Analysis", "Jurnal Kohesi"],
         challenge:
           "Designing an economical, portable 1:1 modular flood retaining basin capable of resisting hydrostatic sliding, overturning, joint crossing leakage, and clay-bed piping erosion during overtopping flood events.",
         solution:
           "Modeled single-tier, vertical-stacked, and tandem configurations in AutoCAD 2D & SketchUp 3D; tested physical modules on a compacted clay flume bed loaded with 6 paving blocks (18 kg) and 30L water ballast sealed with plasticine; and validated real-world installation across residential house doorways.",
         impact:
-          "Identified the optimal stable modular configuration against flood overtopping, resulting in published scientific research and 3.5-year Civil Engineering (S.T.) graduation."
+          "Identified the optimal stable modular configuration against flood overtopping, resulting in peer-reviewed publication in Jurnal Kohesi and 3.5-year Civil Engineering (S.T.) graduation.",
+        externalUrl: "https://cibangsa.com/index.php/kohesi/article/view/8037",
+        externalLabel: "Journal Paper ↗",
+        modalExternalLabel: "Read Published Paper in Jurnal Kohesi ↗"
       },
       {
         id: "proj-cad-qhse",
@@ -652,6 +657,11 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://www.linkedin.com/in/mmiftahuddinzuhri/"
       },
       {
+        label: "Published Research — Jurnal Kohesi",
+        handle: "cibangsa.com/index.php/kohesi/article/view/8037",
+        url: "https://cibangsa.com/index.php/kohesi/article/view/8037"
+      },
+      {
         label: "WhatsApp / Phone",
         handle: "+62 821-3276-6428",
         url: "https://wa.me/6282132766428"
@@ -671,13 +681,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Portfolio Book — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Portfolio Book — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv3",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv4",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
@@ -899,7 +909,9 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           "Stabilitas Geser, Guling & Piping",
           "Mekanika Tanah Lempung",
           "Publikasi Ilmiah"
-        ]
+        ],
+        externalUrl: "https://cibangsa.com/index.php/kohesi/article/view/8037",
+        externalLabel: "Baca Publikasi Jurnal (Kohesi) ↗"
       }
     ],
 
@@ -1004,7 +1016,7 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         year: "SEP 2025 — FEB 2026",
         title: "Uji Model Fisik Skala 1:1 Bak Berangkai Penahan Banjir",
         client: "Universitas Islam Sultan Agung (UNISSULA) · Lab Hidraulika",
-        role: "Peneliti Utama — Publikasi Ilmiah",
+        role: "Peneliti Utama — Publikasi Jurnal Kohesi",
         image: "assets/real-flood-flume.jpg",
         gallery: [
           {
@@ -1029,14 +1041,17 @@ window.PORTFOLIO_BILINGUAL_DATA = {
           }
         ],
         summary:
-          "Riset eksperimental skala penuh (1:1) di saluran hidraulika laboratorium, pemodelan AutoCAD 2D & SketchUp 3D, serta uji aplikasi nyata sistem bak berangkai penahan banjir.",
-        tags: ["Uji Flume Skala 1:1", "AutoCAD & SketchUp 3D", "Analisis Geser & Piping", "Publikasi Ilmiah"],
+          "Riset eksperimental skala penuh (1:1) di saluran hidraulika laboratorium, pemodelan AutoCAD 2D & SketchUp 3D, serta uji aplikasi nyata sistem bak berangkai penahan banjir—terpublikasi di Jurnal Kohesi.",
+        tags: ["Uji Flume Skala 1:1", "AutoCAD & SketchUp 3D", "Analisis Geser & Piping", "Jurnal Kohesi"],
         challenge:
           "Merancang konfigurasi bak berangkai penahan banjir skala 1:1 yang ekonomis, mudah dirakit, dan stabil menahan gaya geser, guling, rembesan celah (crossing), serta erosi dasar tanah lempung (piping).",
         solution:
           "Memodelkan skema konfigurasi modular di AutoCAD 2D & SketchUp 3D, menguji model fisik di atas media tanah lempung dengan pemberat 18 kg paving block + 30 liter air bersekat plastisin, serta memvalidasi pemasangan langsung di pintu hunian warga.",
         impact:
-          "Menemukan konfigurasi modular paling stabil menahan luapan air (overtopping), menghasilkan publikasi ilmiah, dan mengantarkan kelulusan S1 Teknik Sipil dalam 3,5 tahun."
+          "Menemukan konfigurasi modular paling stabil menahan luapan air (overtopping), dipublikasikan secara resmi di Jurnal Kohesi, dan mengantarkan kelulusan S1 Teknik Sipil dalam 3,5 tahun.",
+        externalUrl: "https://cibangsa.com/index.php/kohesi/article/view/8037",
+        externalLabel: "Jurnal Ilmiah ↗",
+        modalExternalLabel: "Baca Publikasi Resmi di Jurnal Kohesi ↗"
       },
       {
         id: "proj-cad-qhse",
@@ -1336,6 +1351,11 @@ window.PORTFOLIO_BILINGUAL_DATA = {
         url: "https://www.linkedin.com/in/mmiftahuddinzuhri/"
       },
       {
+        label: "Publikasi Jurnal Ilmiah — Kohesi",
+        handle: "cibangsa.com/index.php/kohesi/article/view/8037",
+        url: "https://cibangsa.com/index.php/kohesi/article/view/8037"
+      },
+      {
         label: "WhatsApp / Telepon",
         handle: "+62 821-3276-6428",
         url: "https://wa.me/6282132766428"
@@ -1355,13 +1375,13 @@ window.PORTFOLIO_BILINGUAL_DATA = {
       {
         label: "Buku Portofolio — Indonesia",
         handle: "Portofolio_Teknik_Sipil.pdf",
-        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv3",
+        url: "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv4",
         downloadName: "Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf"
       },
       {
         label: "Buku Portofolio — English",
         handle: "Engineering_Portfolio.pdf",
-        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3",
+        url: "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4",
         downloadName: "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
       },
       {

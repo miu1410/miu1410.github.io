@@ -103,8 +103,8 @@
 
     const portfolioHref =
       currentLang === "en"
-        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv3"
-        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv3";
+        ? "assets/Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf?v=priv4"
+        : "assets/Portofolio_Teknik_Sipil_M_Miftahuddin_Zuhri.pdf?v=priv4";
     const portfolioDl =
       currentLang === "en"
         ? "Engineering_Portfolio_M_Miftahuddin_Zuhri.pdf"
@@ -321,6 +321,18 @@
             <div class="tag-cluster">
               ${exp.tags.map((t) => `<span class="tech-tag">${escapeHtml(t)}</span>`).join("")}
             </div>
+            ${
+              exp.externalUrl
+                ? `<div class="ledger-ext-wrap">
+                    <a
+                      href="${escapeHtml(exp.externalUrl)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="journal-link-btn"
+                    >${escapeHtml(exp.externalLabel || "Published Paper ↗")}</a>
+                  </div>`
+                : ""
+            }
           </div>
         </article>`
       )
@@ -359,13 +371,25 @@
                   data-card-slide="${gIdx}"
                   title="${escapeHtml(g.caption)}"
                 >
-                  <img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.caption)}" />
+                  <img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.caption)}" loading="lazy" decoding="async" />
                 </button>`
               )
               .join("")}
           </div>
           <div class="active-photo-caption">${escapeHtml(activePhoto.caption)}</div>`
             : "";
+
+        const extBtnHtml = proj.externalUrl
+          ? `<a
+              href="${escapeHtml(proj.externalUrl)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="journal-link-btn"
+              id="btn-ext-${escapeHtml(proj.id)}"
+            >
+              <span>${escapeHtml(proj.externalLabel || "Journal ↗")}</span>
+            </a>`
+          : "";
 
         return `
         <article class="project-card reveal is-visible" data-project-id="${escapeHtml(proj.id)}">
@@ -383,6 +407,8 @@
             <img
               src="${escapeHtml(activePhoto.src)}"
               alt="${escapeHtml(activePhoto.caption)}"
+              loading="lazy"
+              decoding="async"
             />
             <button
               type="button"
@@ -410,15 +436,18 @@
                 .map((t) => `<span class="tech-tag">${escapeHtml(t)}</span>`)
                 .join("")}
             </div>
-            <button
-              type="button"
-              class="case-study-btn"
-              id="btn-case-${escapeHtml(proj.id)}"
-              data-open-case="${escapeHtml(proj.id)}"
-            >
-              <span>${escapeHtml(caseBtnText)}</span>
-              <span class="diag-arrow" aria-hidden="true">↗</span>
-            </button>
+            <div class="project-actions-cluster">
+              ${extBtnHtml}
+              <button
+                type="button"
+                class="case-study-btn"
+                id="btn-case-${escapeHtml(proj.id)}"
+                data-open-case="${escapeHtml(proj.id)}"
+              >
+                <span>${escapeHtml(caseBtnText)}</span>
+                <span class="diag-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
           </div>
         </article>`;
       })
@@ -499,7 +528,7 @@
               data-open-cert="${cIdx}"
               title="${escapeHtml(cert.title)}"
             >
-              <img src="${escapeHtml(cert.image)}" alt="${escapeHtml(cert.title)}" />
+              <img src="${escapeHtml(cert.image)}" alt="${escapeHtml(cert.title)}" loading="lazy" decoding="async" />
             </div>
             <div>
               <h4 class="cert-card-title">${escapeHtml(cert.title)}</h4>
@@ -625,7 +654,7 @@
           data-modal-slide="${gIdx}"
           title="${escapeHtml(g.caption)}"
         >
-          <img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.caption)}" />
+          <img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.caption)}" loading="lazy" decoding="async" />
         </button>`
       )
       .join("");
@@ -652,6 +681,18 @@
     document.getElementById("modal-project-challenge").textContent = project.challenge;
     document.getElementById("modal-project-solution").textContent = project.solution;
     document.getElementById("modal-project-impact").textContent = project.impact;
+
+    const extWrap = document.getElementById("modal-external-link-wrap");
+    if (extWrap) {
+      extWrap.innerHTML = project.externalUrl
+        ? `<a
+            href="${escapeHtml(project.externalUrl)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="journal-link-btn"
+          >${escapeHtml(project.modalExternalLabel || project.externalLabel || "Published Paper ↗")}</a>`
+        : "";
+    }
 
     document.getElementById("modal-project-tags").innerHTML = project.tags
       .map((t) => `<span class="tech-tag">${escapeHtml(t)}</span>`)
@@ -1132,29 +1173,127 @@
       }, 2400);
     });
 
-    document.getElementById("contact-form").addEventListener("submit", (e) => {
+    document.getElementById("contact-form").addEventListener("submit", async (e) => {
       e.preventDefault();
+      const formEl = e.target;
+      const honeypot = document.getElementById("contact-honeypot");
+      if (honeypot && honeypot.value.trim() !== "") {
+        formEl.reset();
+        return;
+      }
+
       const senderName = document.getElementById("sender-name").value.trim();
       const senderEmail = document.getElementById("sender-email").value.trim();
       const subject = document.getElementById("sender-subject").value.trim();
       const body = document.getElementById("sender-message").value.trim();
       const targetEmail = getCurrentDataset().profile.email;
 
-      showToast(
-        currentLang === "en"
-          ? `Thank you ${senderName}, opening email draft...`
-          : `Terima kasih ${senderName}, membuka draf email...`
-      );
-      const formattedBody = `${body}\n\n— ${senderName}\nEmail: ${senderEmail}`;
-      const mailtoUrl = `mailto:${encodeURIComponent(targetEmail)}?subject=${encodeURIComponent(
-        subject
-      )}&body=${encodeURIComponent(formattedBody)}`;
-      const mailLink = document.createElement("a");
-      mailLink.href = mailtoUrl;
-      document.body.appendChild(mailLink);
-      mailLink.click();
-      document.body.removeChild(mailLink);
-      e.target.reset();
+      const submitBtn = document.getElementById("submit-inquiry-btn");
+      const submitLabel = document.getElementById("form-submit-label");
+      const statusNote = document.getElementById("form-status-note");
+      const originalBtnText = getCurrentDataset().ui.contactSection.formSubmit;
+
+      if (submitBtn) submitBtn.disabled = true;
+      if (submitLabel) {
+        submitLabel.textContent = currentLang === "en" ? "Sending..." : "Mengirim...";
+      }
+      if (statusNote) {
+        statusNote.className = "form-status-note";
+        statusNote.textContent =
+          currentLang === "en"
+            ? "Sending your message directly to M. Miftahuddin Zuhri..."
+            : "Mengirim pesan langsung ke email M. Miftahuddin Zuhri...";
+      }
+
+      try {
+        const web3Key = (window.WEB3FORMS_ACCESS_KEY || "").trim();
+        let response;
+        if (web3Key) {
+          response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json"
+            },
+            body: JSON.stringify({
+              access_key: web3Key,
+              name: senderName,
+              email: senderEmail,
+              subject: `[Portfolio Web] ${subject}`,
+              message: body,
+              from_name: "Portfolio Website — M. Miftahuddin Zuhri",
+              botcheck: ""
+            })
+          });
+        } else {
+          response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(targetEmail)}`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json"
+            },
+            body: JSON.stringify({
+              name: senderName,
+              email: senderEmail,
+              _replyto: senderEmail,
+              _subject: `[Portfolio Web] ${subject}`,
+              message: body,
+              _template: "table",
+              _captcha: "false",
+              _honey: ""
+            })
+          });
+        }
+
+        const resJson = await response.json().catch(() => ({}));
+        const isOk =
+          response.ok &&
+          (resJson.success === true || resJson.success === "true" || !("success" in resJson));
+
+        if (!isOk) {
+          throw new Error(resJson.message || `HTTP ${response.status}`);
+        }
+
+        const okMsg =
+          currentLang === "en"
+            ? `Thank you, ${senderName}! Your message has been delivered directly to ${targetEmail}.`
+            : `Terima kasih, ${senderName}! Pesan Anda telah terkirim langsung ke ${targetEmail}.`;
+        if (statusNote) {
+          statusNote.className = "form-status-note is-success";
+          statusNote.textContent = okMsg;
+        }
+        showToast(
+          currentLang === "en"
+            ? "Message sent directly to inbox ✓"
+            : "Pesan berhasil dikirim langsung ✓"
+        );
+        formEl.reset();
+      } catch (_) {
+        const formattedBody = `${body}\n\n— ${senderName}\nEmail: ${senderEmail}`;
+        const mailtoUrl = `mailto:${encodeURIComponent(targetEmail)}?subject=${encodeURIComponent(
+          subject
+        )}&body=${encodeURIComponent(formattedBody)}`;
+        if (statusNote) {
+          statusNote.className = "form-status-note is-error";
+          statusNote.textContent =
+            currentLang === "en"
+              ? "Direct connection blocked by browser/network — opening your email app as backup..."
+              : "Koneksi langsung diblokir jaringan/browser — membuka aplikasi email sebagai cadangan...";
+        }
+        showToast(
+          currentLang === "en"
+            ? `Opening backup email draft to ${targetEmail}...`
+            : `Membuka draf email cadangan ke ${targetEmail}...`
+        );
+        const mailLink = document.createElement("a");
+        mailLink.href = mailtoUrl;
+        document.body.appendChild(mailLink);
+        mailLink.click();
+        document.body.removeChild(mailLink);
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+        if (submitLabel) submitLabel.textContent = originalBtnText;
+      }
     });
   }
 
